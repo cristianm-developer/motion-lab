@@ -1,0 +1,12 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "# Excalimate MCP V2 Examples\n\n## 1. Create a scene with nested data\n```json\n{\n  \"elements\": [\n    {\"id\":\"service-a\",\"type\":\"rectangle\",\"x\":100,\"y\":100,\"width\":180,\"height\":90},\n    {\"id\":\"flow\",\"type\":\"arrow\",\"x\":280,\"y\":145,\"width\":220,\"height\":0,\"points\":[[0,0],[220,0]],\"endArrowhead\":\"arrow\"},\n    {\"id\":\"service-b\",\"type\":\"rectangle\",\"x\":500,\"y\":100,\"width\":180,\"height\":90}\n  ]\n}\n```\n\n## 2. Let the shared topology analyzer choose a deterministic recipe\n```json\n{\n  \"scope\": {\"elementIds\":[\"service-a\",\"flow\",\"service-b\"]},\n  \"style\": {\"intensity\":\"balanced\"}\n}\n```\n\n## 3. Apply an explicit preset\n```json\n{\n  \"preset\": {\n    \"name\": \"draw\",\n    \"targetIds\": [\"flow\"],\n    \"timing\": {\n      \"startMs\": 600,\n      \"durationMs\": 900,\n      \"staggerMs\": 0,\n      \"startMode\": \"absolute\"\n    }\n  }\n}\n```\n\n## 4. Upsert a deterministic action sequence\n```json\n{\n  \"sequence\": {\n    \"actions\": [\n      {\n        \"id\": \"services-reveal\",\n        \"type\": \"sequence\",\n        \"targetIds\": [\"service-a\",\"service-b\"],\n        \"timing\": {\n          \"startMs\": 0,\n          \"durationMs\": 500,\n          \"staggerMs\": 300,\n          \"startMode\": \"absolute\"\n        },\n        \"easing\": \"easeOut\",\n        \"parameters\": {\"property\":\"opacity\"}\n      }\n    ]\n  }\n}\n```\n\n## 5. Add low-level keyframes only when needed\n```json\n{\n  \"keyframes\": [\n    {\"targetId\":\"service-a\",\"property\":\"rotation\",\"time\":1800,\"value\":0},\n    {\"targetId\":\"service-a\",\"property\":\"rotation\",\"time\":2200,\"value\":5,\"easing\":\"easeInOut\"},\n    {\"targetId\":\"service-a\",\"property\":\"rotation\",\"time\":2600,\"value\":0,\"easing\":\"easeInOut\"}\n  ]\n}\n```\n\nFinish with validate_project, set_clip_range, inspection tools, and save_checkpoint.\n"
+      }
+    ]
+  },
+  "jsonrpc": "2.0",
+  "id": 4
+}

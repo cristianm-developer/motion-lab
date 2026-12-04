@@ -1,0 +1,25 @@
+{
+  "id": "flair-asset-0779ee44",
+  "kind": "seekable-hyperframes-asset",
+  "name": "Aurora",
+  "effects": {
+    "background": {
+      "id": "aurora",
+      "name": "Aurora"
+    },
+    "vector": {
+      "id": "blob-morph",
+      "name": "Blob morph"
+    },
+    "overlay": {
+      "id": "bokeh",
+      "name": "Bokeh"
+    }
+  },
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "durationSeconds": 18,
+  "accent": "#c89b3c",
+  "integration": "Mount with mountFlairAsset(element); the existing HyperFrames root timeline remains the authority for video timing."
+}

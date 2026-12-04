@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="pt-BR" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <meta name="color-scheme" content="dark" />
+    <title>Minha Pasta — seus documentos, sempre à mão</title>
+    <script src="./assets/vendor/gsap.min.js"></script>
+    <script src="./assets/library/ported-motion-effects/effects.js"></script>
+    <script src="./assets/library/opus-motion-library/hyperframes/opus-motion.element.js"></script>
+    <script src="./assets/library/opus-motion-library/hyperframes/seek-adapter.js"></script>
+    <link rel="stylesheet" href="./assets/css/ad.css" />
+    <link rel="stylesheet" href="./assets/library/ported-motion-effects/effects.css" />
+  </head>
+  <body>
+    <main id="root" class="clip" data-composition-id="main" data-start="0" data-duration="18" data-width="1080" data-height="1920">
+      <div class="clip" id="flair-asset-0779ee44" data-flair-asset="flair-asset-0779ee44" data-start="0" data-duration="18" data-width="1280" data-height="720" data-layout-allow-overflow="true" style="--flair-accent:#c89b3c">
+        <canvas class="flair-asset-0779ee44__background" data-flair-background aria-hidden="true"></canvas>
+        <canvas class="flair-asset-0779ee44__overlay" data-flair-overlay aria-hidden="true"></canvas>
+        <div class="flair-asset-0779ee44__vector" data-flair-vector aria-hidden="true"></div>
+        <div class="flair-asset-0779ee44__copy" data-flair-copy><h2 data-flair-title></h2><p data-flair-subtitle></p></div>
+      </div>
+      <div id="ambient-a" class="ambient"></div>
+      <div id="ambient-b" class="ambient"></div>
+      <div id="ambient-c" class="ambient"></div>
+      <div id="studio-floor" class="clip" data-start="0" data-duration="18" aria-hidden="true">
+      <div class="floor-pool" id="floor-pool-a" data-layout-allow-overflow="true"></div>
+        <div class="floor-pool" id="floor-pool-b" data-layout-allow-overflow="true"></div>
+        <div class="floor-sheen clip" id="floor-sheen" data-start="0.2" data-duration="17.5" data-effect-duration="2.7" data-motion-effect="light-sweep" data-fx-sheen="foil">
+          <span data-fx-sheen-band></span>
+        </div>
+      </div>
+      <div class="brand" data-layout-allow-safe-zone="true">
+        <div class="brand-mark">
+          <svg class="brand-icon" viewBox="0 0 32 30" fill="none" aria-hidden="true">
+            <path d="M3 8.2A3.2 3.2 0 0 1 6.2 5h8.1l3 3.6h8.5A3.2 3.2 0 0 1 29 11.8v11A3.2 3.2 0 0 1 25.8 26H6.2A3.2 3.2 0 0 1 3 22.8V8.2Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M3.5 11.5h25" stroke="currentColor" stroke-width="1.6" opacity=".7"/>
+          </svg>
+          <span data-layout-ignore="true">Minha Pasta</span>
+        </div>
+        <span class="brand-side" data-layout-ignore="true">Seus documentos, em ordem</span>
+      </div>
+      <div class="top-rule"></div>
+
+      <section class="headline" id="headline-1" data-layout-allow-safe-zone="true">
+        <div class="eyebrow" data-layout-ignore="true"><span>01</span><span>O momento que você já conhece</span></div>
+        <h1><span class="line">De novo</span><span class="line">procurando esse</span><span class="line"><em>documento?</em></span></h1>
+        <p>Ele nunca está onde você precisa.</p>
+      </section>
+      <section class="headline align-right" id="headline-2" data-layout-allow-safe-zone="true">
+        <div class="eyebrow" data-layout-ignore="true"><span>02</span><span>Tudo no seu lugar</span></div>
+        <h1><span class="line">Guarde</span><span class="line">na Minha</span><span class="line"><em>Pasta.</em></span></h1>
+        <p>Envie o arquivo. Seu espaço para encontrá-lo de novo.</p>
+      </section>
+      <section class="headline" id="headline-3" data-layout-allow-safe-zone="true">
+        <div class="eyebrow" data-layout-ignore="true"><span>03</span><span>Organização inteligente</span></div>
+        <h1><span class="line">A IA</span><span class="line">organiza suas</span><span class="line"><em>informações.</em></span></h1>
+        <p>Os dados importantes ficam prontos para buscar.</p>
+      </section>
+      <section class="headline align-right" id="headline-4" data-layout-allow-safe-zone="true">
+        <div class="eyebrow" data-layout-ignore="true"><span>04</span><span>Pergunte do seu jeito</span></div>
+        <h1><span class="line">Busque pelo</span><span class="line">que você</span><span class="line"><em>lembra.</em></span></h1>
+        <p>Encontre o documento pelo dado que você tem em mente.</p>
+      </section>
+      <section class="headline" id="headline-5" data-layout-allow-safe-zone="true">
+        <div class="eyebrow" data-layout-ignore="true"><span>05</span><span>Uma resposta na hora</span></div>
+        <h1><span class="line">E lá</span><span class="line"><em>está.</em></span></h1>
+        <p>O valor e o arquivo, a um toque de distância.</p>
+      </section>
+      <section class="headline" id="headline-6" data-layout-allow-safe-zone="true">
+        <div class="eyebrow" data-layout-ignore="true"><span>06</span><span>Mais tranquilidade</span></div>
+        <h1><span class="line">Pare de</span><span class="line">procurar seus</span><span class="line"><em>documentos.</em></span></h1>
+        <p>Guarde uma vez. Encontre quando precisar.</p>
+      </section>
+
+      <svg class="orbit-line" viewBox="0 0 1080 1920" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="route-gold" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#f9df9a" stop-opacity=".9"/>
+            <stop offset=".45" stop-color="#e4a32e"/>
+            <stop offset="1" stop-color="#eab74c" stop-opacity=".1"/>
+          </linearGradient>
+        </defs>
+        <path id="route-path" pathLength="1" d="M 48 1078 C 270 890, 438 1002, 555 1097 S 772 1192, 1030 936"/>
+      </svg>
+      <div id="route-dot" class="route-dot"></div>
+
+      <div class="phone" id="phone" aria-label="Celular com o aplicativo Minha Pasta">
+        <div class="phone-glow"></div>
+        <div class="screen" data-layout-allow-safe-zone="true" data-layout-ignore="true">
+          <div class="screen-glint" id="screen-glint" data-layout-allow-overflow="true"></div>
+          <section class="screen-state" id="screen-1">
+            <div class="status"><span>10:24</span><span class="status-icons">
+              <svg class="signal" viewBox="0 0 24 16" fill="#f7f7ef" aria-hidden="true"><path d="M1 14h3V9H1zm5 0h3V6H6zm5 0h3V3h-3zm5 0h3V1h-3z"/></svg>
+              <svg viewBox="0 0 19 16" width="19" height="16" fill="none" aria-hidden="true"><path d="M2 6.4a11 11 0 0 1 15 0M5 9.6a6.6 6.6 0 0 1 9 0M8 12.7a2.2 2.2 0 0 1 3 0" stroke="#f7f7ef" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <svg class="battery" viewBox="0 0 25 16" fill="none" aria-hidden="true"><rect x="1" y="2" width="20" height="12" rx="3" stroke="#f7f7ef" stroke-width="1.5"/><path d="M23 6v4" stroke="#f7f7ef" stroke-width="2" stroke-linecap="round"/><rect x="3.5" y="4.5" width="14" height="7" rx="1.7" fill="#f7f7ef"/></svg>
+            </span></div>
+            <div class="island"></div>
+            <div class="app-heading"><svg class="folder-icon" viewBox="0 0 30 27" fill="none"><path d="M2.5 7A3.5 3.5 0 0 1 6 3.5h7l3 3h8A3.5 3.5 0 0 1 27.5 10v11A3.5 3.5 0 0 1 24 24.5H6A3.5 3.5 0 0 1 2.5 21V7Z" stroke="currentColor" stroke-width="2"/></svg><span data-layout-ignore="true">Minha Pasta</span></div>
+            <div class="folder-stack"><i></i><i></i><i></i></div>
+            <p class="app-caption">Seus documentos<br/>em um só lugar</p>
+            <div class="upload-button"><svg viewBox="0 0 28 28" fill="none"><path d="M14 19V4m0 0L8.5 9.5M14 4l5.5 5.5M5 18.5v4A2.5 2.5 0 0 0 7.5 25h13a2.5 2.5 0 0 0 2.5-2.5v-4" stroke="#17200f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Enviar documento</span></div>
+            <div class="nav-list">
+              <div class="nav-row"><span class="nav-left"><svg viewBox="0 0 24 24" fill="none"><path d="M5 3.5h9l5 5V21H5z" stroke="currentColor" stroke-width="1.7"/><path d="M14 3.5V9h5M8 13h8M8 17h7" stroke="currentColor" stroke-width="1.5"/></svg>Documentos</span><span class="nav-chevron">›</span></div>
+              <div class="nav-row"><span class="nav-left"><svg viewBox="0 0 24 24" fill="none"><path d="M5 3.5h9l5 5V21H5z" stroke="currentColor" stroke-width="1.7"/><path d="M14 3.5V9h5M8 13h8M8 17h7" stroke="currentColor" stroke-width="1.5"/></svg>Faturas</span><span class="nav-chevron">›</span></div>
+              <div class="nav-row"><span class="nav-left"><svg viewBox="0 0 24 24" fill="none"><path d="M5 3.5h9l5 5V21H5z" stroke="currentColor" stroke-width="1.7"/><path d="M14 3.5V9h5M8 13h8M8 17h7" stroke="currentColor" stroke-width="1.5"/></svg>Recibos</span><span class="nav-chevron">›</span></div>
+            </div>
+          </section>
+          <section class="screen-state" id="screen-2">
+            <div class="status"><span>10:24</span><span class="status-icons"><svg viewBox="0 0 19 16" width="19" height="16" fill="none"><path d="M2 6.4a11 11 0 0 1 15 0M5 9.6a6.6 6.6 0 0 1 9 0M8 12.7a2.2 2.2 0 0 1 3 0" stroke="#f7f7ef" stroke-width="1.8" stroke-linecap="round"/></svg><svg class="battery" viewBox="0 0 25 16" fill="none"><rect x="1" y="2" width="20" height="12" rx="3" stroke="#f7f7ef" stroke-width="1.5"/><path d="M23 6v4" stroke="#f7f7ef" stroke-width="2" stroke-linecap="round"/><rect x="3.5" y="4.5" width="14" height="7" rx="1.7" fill="#f7f7ef"/></svg></span></div>
+            <div class="island"></div>
+            <div class="app-heading"><svg class="folder-icon" viewBox="0 0 30 27" fill="none"><path d="M2.5 7A3.5 3.5 0 0 1 6 3.5h7l3 3h8A3.5 3.5 0 0 1 27.5 10v11A3.5 3.5 0 0 1 24 24.5H6A3.5 3.5 0 0 1 2.5 21V7Z" stroke="currentColor" stroke-width="2"/></svg><span data-layout-ignore="true">Minha Pasta</span></div>
+            <p class="screen-subtitle" style="margin-top:56px;font-size:26px">Adicione um documento</p>
+            <div style="display:grid;place-items:center;margin:32px auto 22px;width:164px;height:180px;border:1px solid rgba(255,230,166,.62);border-radius:24px;background:linear-gradient(145deg,rgba(243,201,113,.19),rgba(19,52,33,.54));box-shadow:0 0 34px rgba(239,175,59,.13)">
+              <svg viewBox="0 0 100 112" width="102" height="113" fill="none"><path d="M20 7h42l20 20v75H20z" stroke="#f4d58f" stroke-width="3" stroke-linejoin="round"/><path d="M62 7v22h20" stroke="#f4d58f" stroke-width="3" stroke-linejoin="round"/><path d="M51 42 38 68h14l-4 21 18-31H52l7-16z" fill="#e2a42c"/></svg>
+            </div>
+            <p class="screen-subtitle">Fatura de Luz<br/>Outubro.pdf</p>
+            <div class="upload-button" style="height:74px;margin-top:28px;font-size:22px"><svg viewBox="0 0 28 28" fill="none"><path d="M14 19V4m0 0L8.5 9.5M14 4l5.5 5.5M5 18.5v4A2.5 2.5 0 0 0 7.5 25h13a2.5 2.5 0 0 0 2.5-2.5v-4" stroke="#17200f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Enviar</span></div>
+            <div class="progress-track" style="margin-top:18px"><div class="progress-fill" style="width:0%" id="upload-progress"></div></div>
+            <p class="screen-subtitle" style="font-size:15px;color:rgba(255,245,222,.73)">Seu arquivo fica salvo com segurança</p>
+          </section>
+          <section class="screen-state" id="screen-3">
+            <div class="status"><span>10:24</span><span class="status-icons"><svg viewBox="0 0 19 16" width="19" height="16" fill="none"><path d="M2 6.4a11 11 0 0 1 15 0M5 9.6a6.6 6.6 0 0 1 9 0M8 12.7a2.2 2.2 0 0 1 3 0" stroke="#f7f7ef" stroke-width="1.8" stroke-linecap="round"/></svg><svg class="battery" viewBox="0 0 25 16" fill="none"><rect x="1" y="2" width="20" height="12" rx="3" stroke="#f7f7ef" stroke-width="1.5"/><path d="M23 6v4" stroke="#f7f7ef" stroke-width="2" stroke-linecap="round"/><rect x="3.5" y="4.5" width="14" height="7" rx="1.7" fill="#f7f7ef"/></svg></span></div>
+            <div class="island"></div>
+            <div class="app-heading"><svg class="folder-icon" viewBox="0 0 30 27" fill="none"><path d="M2.5 7A3.5 3.5 0 0 1 6 3.5h7l3 3h8A3.5 3.5 0 0 1 27.5 10v11A3.5 3.5 0 0 1 24 24.5H6A3.5 3.5 0 0 1 2.5 21V7Z" stroke="currentColor" stroke-width="2"/></svg><span data-layout-ignore="true">Minha Pasta</span></div>
+            <div class="ai-orb" id="ai-orb">IA</div>
+            <p class="screen-subtitle" style="font-size:23px">Analisando documento...</p>
+            <div class="progress-track"><div class="progress-fill" id="ai-progress"></div></div>
+            <div class="checklist">
+              <div class="check-row"><span class="check-dot">✓</span><span>Lendo dados...</span></div>
+              <div class="check-row"><span class="check-dot">✓</span><span>Identificando o tipo...</span></div>
+              <div class="check-row"><span class="check-dot pending"></span><span>Organizando...</span></div>
+            </div>
+          </section>
+          <section class="screen-state" id="screen-4">
+            <div class="status"><span>10:24</span><span class="status-icons"><svg viewBox="0 0 19 16" width="19" height="16" fill="none"><path d="M2 6.4a11 11 0 0 1 15 0M5 9.6a6.6 6.6 0 0 1 9 0M8 12.7a2.2 2.2 0 0 1 3 0" stroke="#f7f7ef" stroke-width="1.8" stroke-linecap="round"/></svg><svg class="battery" viewBox="0 0 25 16" fill="none"><rect x="1" y="2" width="20" height="12" rx="3" stroke="#f7f7ef" stroke-width="1.5"/><path d="M23 6v4" stroke="#f7f7ef" stroke-width="2" stroke-linecap="round"/><rect x="3.5" y="4.5" width="14" height="7" rx="1.7" fill="#f7f7ef"/></svg></span></div>
+            <div class="island"></div>
+            <div class="app-heading"><svg class="folder-icon" viewBox="0 0 30 27" fill="none"><path d="M2.5 7A3.5 3.5 0 0 1 6 3.5h7l3 3h8A3.5 3.5 0 0 1 27.5 10v11A3.5 3.5 0 0 1 24 24.5H6A3.5 3.5 0 0 1 2.5 21V7Z" stroke="currentColor" stroke-width="2"/></svg><span data-layout-ignore="true">Minha Pasta</span></div>
+            <div class="search-field"><svg viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.8" stroke="#e9c45f" stroke-width="2"/><path d="m16 16 5 5" stroke="#e9c45f" stroke-width="2" stroke-linecap="round"/></svg><span>valor da conta de luz</span></div>
+            <div class="screen-section-label">Resultados (1)</div>
+            <div class="result-row" style="margin-top:16px;opacity:.8"><span class="pdf-mark">PDF</span><span class="result-title">Fatura de Luz<br/>Outubro.pdf<div class="result-meta">Corresponde à sua busca</div></span></div>
+            <div class="nav-list" style="margin-top:57px">
+              <div class="nav-row"><span class="nav-left"><span class="pdf-mark" style="width:26px;height:31px">F</span>Documentos</span><span class="nav-chevron">›</span></div>
+              <div class="nav-row"><span class="nav-left"><span class="pdf-mark" style="width:26px;height:31px">F</span>Faturas</span><span class="nav-chevron">›</span></div>
+              <div class="nav-row"><span class="nav-left"><span class="pdf-mark" style="width:26px;height:31px">R</span>Recibos</span><span class="nav-chevron">›</span></div>
+            </div>
+          </section>
+          <section class="screen-state" id="screen-5">
+            <div class="status"><span>10:24</span><span class="status-icons"><svg viewBox="0 0 19 16" width="19" height="16" fill="none"><path d="M2 6.4a11 11 0 0 1 15 0M5 9.6a6.6 6.6 0 0 1 9 0M8 12.7a2.2 2.2 0 0 1 3 0" stroke="#f7f7ef" stroke-width="1.8" stroke-linecap="round"/></svg><svg class="battery" viewBox="0 0 25 16" fill="none"><rect x="1" y="2" width="20" height="12" rx="3" stroke="#f7f7ef" stroke-width="1.5"/><path d="M23 6v4" stroke="#f7f7ef" stroke-width="2" stroke-linecap="round"/><rect x="3.5" y="4.5" width="14" height="7" rx="1.7" fill="#f7f7ef"/></svg></span></div>
+            <div class="island"></div>
+            <div class="app-heading"><svg class="folder-icon" viewBox="0 0 30 27" fill="none"><path d="M2.5 7A3.5 3.5 0 0 1 6 3.5h7l3 3h8A3.5 3.5 0 0 1 27.5 10v11A3.5 3.5 0 0 1 24 24.5H6A3.5 3.5 0 0 1 2.5 21V7Z" stroke="currentColor" stroke-width="2"/></svg><span data-layout-ignore="true">Minha Pasta</span></div>
+            <div class="search-field"><svg viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.8" stroke="#e9c45f" stroke-width="2"/><path d="m16 16 5 5" stroke="#e9c45f" stroke-width="2" stroke-linecap="round"/></svg><span>valor da conta de luz</span></div>
+            <div class="screen-section-label">Documento encontrado</div>
+            <div class="result-row" id="result-highlight" style="min-height:111px;margin-top:18px">
+              <span class="pdf-mark">PDF</span>
+              <span class="result-title">Fatura de Luz<br/>Outubro.pdf<div class="result-meta">Fatura · Outubro</div></span>
+              <span style="margin-left:auto;color:#f5df9c;font-size:24px">›</span>
+            </div>
+            <div style="margin-top:52px;padding:23px 20px;border:1px solid rgba(242,205,120,.34);border-radius:18px;background:rgba(216,166,67,.1)">
+              <div style="color:rgba(255,246,223,.7);font-size:14px;letter-spacing:.1em;text-transform:uppercase">Valor identificado</div>
+              <div style="margin-top:10px;color:#a5ee89;font-size:36px;font-weight:750">R$ 87,50</div>
+            </div>
+            <div class="nav-list" style="margin-top:48px">
+              <div class="nav-row"><span class="nav-left">Documentos</span><span class="nav-chevron">›</span></div>
+              <div class="nav-row"><span class="nav-left">Faturas</span><span class="nav-chevron">›</span></div>
+            </div>
+          </section>
+          <section class="screen-state" id="screen-6">
+            <div class="status"><span>10:24</span><span class="status-icons"><svg viewBox="0 0 19 16" width="19" height="16" fill="none"><path d="M2 6.4a11 11 0 0 1 15 0M5 9.6a6.6 6.6 0 0 1 9 0M8 12.7a2.2 2.2 0 0 1 3 0" stroke="#f7f7ef" stroke-width="1.8" stroke-linecap="round"/></svg><svg class="battery" viewBox="0 0 25 16" fill="none"><rect x="1" y="2" width="20" height="12" rx="3" stroke="#f7f7ef" stroke-width="1.5"/><path d="M23 6v4" stroke="#f7f7ef" stroke-width="2" stroke-linecap="round"/><rect x="3.5" y="4.5" width="14" height="7" rx="1.7" fill="#f7f7ef"/></svg></span></div>
+            <div class="island"></div>
+            <div class="app-heading"><svg class="folder-icon" viewBox="0 0 30 27" fill="none"><path d="M2.5 7A3.5 3.5 0 0 1 6 3.5h7l3 3h8A3.5 3.5 0 0 1 27.5 10v11A3.5 3.5 0 0 1 24 24.5H6A3.5 3.5 0 0 1 2.5 21V7Z" stroke="currentColor" stroke-width="2"/></svg><span data-layout-ignore="true">Minha Pasta</span></div>
+            <div class="saved-banner"><span class="saved-folder"><svg viewBox="0 0 52 48" fill="none"><path d="M3 12a5 5 0 0 1 5-5h13l5 6h18a5 5 0 0 1 5 5v19a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V12Z" fill="url(#gold-folder)" stroke="#fbe19c" stroke-width="1.5"/><defs><linearGradient id="gold-folder" x1="7" y1="9" x2="42" y2="42"><stop stop-color="#f7ce6c"/><stop offset="1" stop-color="#bc771e"/></linearGradient></defs></svg></span><span>Documento salvo</span><span style="margin-left:auto;color:#94e879;font-size:26px">✓</span></div>
+            <p class="screen-subtitle" style="margin-top:33px;text-align:left;font-size:17px">Suas pastas, sempre prontas.</p>
+            <div class="saved-grid">
+              <div class="saved-tile"><span class="tile-icon">▤</span>Documentos</div>
+              <div class="saved-tile"><span class="tile-icon">▧</span>Faturas</div>
+              <div class="saved-tile"><span class="tile-icon">▤</span>Recibos</div>
+              <div class="saved-tile"><span class="tile-icon">＋</span>Outra pasta</div>
+            </div>
+            <div style="position:absolute;left:32px;right:32px;bottom:45px;height:1px;background:rgba(251,233,194,.17)"></div>
+          </section>
+        </div>
+        <svg class="phone-shell" viewBox="0 0 430 900" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="phone-frame" x1="8" y1="13" x2="421" y2="880" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#f6e9c7"/><stop offset=".12" stop-color="#75694c"/><stop offset=".31" stop-color="#e1c582"/>
+              <stop offset=".55" stop-color="#3a3325"/><stop offset=".79" stop-color="#d6bd82"/><stop offset="1" stop-color="#f7eac5"/>
+            </linearGradient>
+            <linearGradient id="phone-glass" x1="0" y1="0" x2="1" y2="1">
+              <stop stop-color="#fff" stop-opacity=".2"/><stop offset=".28" stop-color="#fff" stop-opacity=".015"/><stop offset=".8" stop-color="#fff" stop-opacity=".01"/><stop offset="1" stop-color="#f4c85c" stop-opacity=".18"/>
+            </linearGradient>
+          </defs>
+          <rect x="3.5" y="3.5" width="423" height="893" rx="68" fill="none" stroke="url(#phone-frame)" stroke-width="5"/>
+          <rect x="10" y="10" width="410" height="880" rx="63" stroke="#fff6dd" stroke-opacity=".4" stroke-width="1.4"/>
+          <rect x="13" y="13" width="404" height="874" rx="60" fill="url(#phone-glass)" stroke="#e6d8b3" stroke-opacity=".56" stroke-width="1.4"/>
+          <path d="M427 194v83M427 299v123" stroke="#ead8ae" stroke-width="4" stroke-linecap="round"/>
+          <path d="M3 218v65M3 306v73" stroke="#c8b77f" stroke-width="3" stroke-linecap="round"/>
+          <path d="M64 16c75-9 223-10 299 2" stroke="#fff" stroke-opacity=".38" stroke-width="1.2"/>
+          <path d="M42 868c78 8 260 9 346-1" stroke="#fff" stroke-opacity=".32" stroke-width="1.2"/>
+        </svg>
+      </div>
+
+      <div id="document-card">
+        <div class="paper" data-layout-ignore="true">
+          <div class="paper-bolt">ϟ</div>
+          <p class="paper-title">Fatura de Luz</p>
+          <p class="paper-subtitle">Outubro · PDF</p>
+          <div class="paper-rule"></div>
+          <p class="paper-row">Período: <b>Outubro</b></p>
+          <div class="paper-rule"></div>
+          <p class="paper-row">Total: <b>R$ 87,50</b></p>
+          <div class="paper-barcode"></div>
+          <div class="paper-sheen clip" id="paper-sheen" data-start="0.7" data-duration="2.4" data-effect-duration="1.7" data-motion-effect="light-sweep" data-fx-sheen="foil"><span data-fx-sheen-band></span></div>
+        </div>
+      </div>
+
+      <div id="chips" aria-label="Etiquetas do documento" data-layout-allow-safe-zone="true">
+        <div class="chip"><svg viewBox="0 0 24 26" fill="none"><path d="M13 1 4 14h7l-1 11 10-15h-7l1-9Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round"/></svg><span>luz</span></div>
+        <div class="chip"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="17" rx="3" stroke="currentColor" stroke-width="2"/><path d="M7 2v6M17 2v6M3 10h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>outubro</span></div>
+        <div class="chip"><svg viewBox="0 0 24 24" fill="none"><path d="m20.5 13-8.9 8.9a2.1 2.1 0 0 1-3 0L2 15.3a2.1 2.1 0 0 1 0-3L10.9 3h8.6a1 1 0 0 1 1 1v9Z" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="8" r="1.7" fill="currentColor"/></svg><span>valor</span></div>
+      </div>
+      <div id="question" data-layout-allow-safe-zone="true">
+        <div class="question-top">
+          <svg viewBox="0 0 38 38" fill="none"><circle cx="16" cy="16" r="10.5" stroke="currentColor" stroke-width="2.7"/><path d="m24 24 9 9" stroke="currentColor" stroke-width="2.7" stroke-linecap="round"/></svg>
+          <span class="question-text">Qual foi o valor da conta de luz?</span>
+        </div>
+      </div>
+      <div id="folder-success" data-layout-allow-safe-zone="true">
+        <div class="success-folder"><div class="success-check">✓</div></div>
+        <p>Guarde e encontre quando precisar.</p>
+      </div>
+      <div id="cta"><span>Comece grátis</span><svg viewBox="0 0 28 28" fill="none"><path d="M5 14h17m0 0-7-7m7 7-7 7" stroke="#142016" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="button-sheen clip" id="button-sheen" data-start="16.1" data-duration="1.5" data-effect-duration="0.9" data-motion-effect="light-sweep" data-fx-sheen="foil"><span data-fx-sheen-band></span></div></div>
+      <svg class="spark" id="spark-a" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0 14.8 9.2 24 12l-9.2 2.8L12 24l-2.8-9.2L0 12l9.2-2.8L12 0Z"/></svg>
+      <svg class="spark" id="spark-b" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0 14.8 9.2 24 12l-9.2 2.8L12 24l-2.8-9.2L0 12l9.2-2.8L12 0Z"/></svg>
+      <svg class="spark" id="spark-c" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0 14.8 9.2 24 12l-9.2 2.8L12 24l-2.8-9.2L0 12l9.2-2.8L12 0Z"/></svg>
+      <div class="grain"></div>
+      <div class="opus-glint clip" id="opus-glint" data-opus-motion data-start="14.95" data-duration="2.7" data-track-index="9">
+        <opus-motion motion="star-glint" format="portrait" width="1080" height="1920" fps="30" duration="81" autoplay="false" play-on-view="false" loop="false" overlay props='{"background":"transparent","x":0.81,"y":0.43,"delay":0,"style":"twinkle","size":0.62,"hold":0,"inFrames":3,"outFrames":6,"color":"#FFF3C2","bloomColor":"#E8AB3C","spikeAngles":[45,135,0,90,22,158],"shimmer":0.4,"to":[],"repeat":4,"every":18,"showSubject":false,"ink":"#2D3A6F","seed":31,"trail":0,"trailSpacing":0.025,"trailAngle":125,"trailCurve":0.3,"trailStagger":4,"lens":0}'></opus-motion>
+      </div>
+      <div id="bottom-caption" data-layout-allow-safe-zone="true" data-layout-ignore="true">Tudo em um só lugar · Sempre à mão</div>
+      <audio id="music" class="clip" data-start="0" data-duration="18" data-track-index="0" data-volume="0.34" data-fade-in="0.8" data-fade-out="1.5" data-playback-rate="0.88" preload="auto" src="./assets/audio/tema.wav"></audio>
+      <audio id="sfx-upload-tap" class="clip" data-start="3.02" data-duration="0.101" data-track-index="1" data-volume="0.43" data-fade-in="0.01" data-fade-out="0.035" preload="auto" src="./assets/audio/sfx/click_001.ogg"></audio>
+      <audio id="sfx-file-drop" class="clip" data-start="3.72" data-duration="0.11" data-track-index="2" data-volume="0.48" data-fade-in="0.01" data-fade-out="0.045" preload="auto" src="./assets/audio/sfx/drop_001.ogg"></audio>
+      <audio id="sfx-ai-select" class="clip" data-start="6.28" data-duration="0.383" data-track-index="3" data-volume="0.25" data-fade-in="0.01" data-fade-out="0.08" preload="auto" src="./assets/audio/sfx/select_003.ogg"></audio>
+      <audio id="sfx-search-open" class="clip" data-start="9.16" data-duration="0.148" data-track-index="4" data-volume="0.36" data-fade-in="0.01" data-fade-out="0.06" preload="auto" src="./assets/audio/sfx/open_001.ogg"></audio>
+      <audio id="sfx-result-glass" class="clip" data-start="12.05" data-duration="0.279" data-track-index="5" data-volume="0.34" data-fade-in="0.01" data-fade-out="0.08" preload="auto" src="./assets/audio/sfx/glass_001.ogg"></audio>
+      <audio id="sfx-save-confirmation" class="clip" data-start="15.06" data-duration="0.491" data-track-index="6" data-volume="0.42" data-fade-in="0.01" data-fade-out="0.1" preload="auto" src="./assets/audio/sfx/confirmation_004.ogg"></audio>
+    </main>
+
+    <script type="module">
+      import { mountFlairAsset } from "./assets/generated/flair/flair-asset-0779ee44/flair-asset.js";
+
+      await mountFlairAsset(document.querySelector("#flair-asset-0779ee44"));
+
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const phone = document.querySelector("#phone");
+
+      tl.set("#phone", { x: 532, y: 700, rotation: -5, rotationY: -3, scaleX: .96, scaleY: .98, transformPerspective: 1200 }, 0);
+      tl.set(".screen-state", { autoAlpha: 0 }, 0);
+      tl.set("#document-card", { autoAlpha: 0, x: -120, y: 16, rotation: -14, scale: .9 }, 0);
+      tl.set("#chips", { autoAlpha: 0 }, 0);
+      tl.set("#question", { autoAlpha: 0, x: 58, y: 25, scale: .94, rotation: 3 }, 0);
+      tl.set("#folder-success", { autoAlpha: 0, x: 90, y: 30, scale: .86, rotation: 3 }, 0);
+      tl.set("#cta", { autoAlpha: 0, y: 32, scale: .9 }, 0);
+      tl.set("#route-dot", { autoAlpha: 0, x: 0, y: 0, scale: .6 }, 0);
+      tl.set(["#spark-a", "#spark-b", "#spark-c"], { autoAlpha: 0, scale: .4, rotation: -25 }, 0);
+      tl.set("#screen-glint", { autoAlpha: 0, x: -110 }, 0);
+
+      const headlineTimes = [.18, 3.03, 5.91, 8.79, 11.63, 14.42];
+      const screenTimes = [.1, 2.92, 5.78, 8.65, 11.51, 14.3];
+      const headlineIds = ["#headline-1", "#headline-2", "#headline-3", "#headline-4", "#headline-5", "#headline-6"];
+      const screenIds = ["#screen-1", "#screen-2", "#screen-3", "#screen-4", "#screen-5", "#screen-6"];
+
+      headlineIds.forEach((selector, index) => {
+        const at = headlineTimes[index];
+        const exitAt = index === headlineIds.length - 1 ? 18 : at + 2.43;
+        tl.fromTo(selector,
+          { autoAlpha: 0, y: 45, scale: .965, filter: "blur(14px)" },
+          { autoAlpha: 1, y: 0, scale: 1, filter: "blur(0px)", duration: .68, ease: "expo.out" },
+          at);
+        if (index < headlineIds.length - 1) {
+          tl.to(selector, { autoAlpha: 0, y: -24, scale: .99, filter: "blur(8px)", duration: .43, ease: "power2.in" }, exitAt);
+        }
+      });
+
+      screenIds.forEach((selector, index) => {
+        const at = screenTimes[index];
+        tl.fromTo(selector,
+          { autoAlpha: 0, x: index % 2 === 0 ? -13 : 13, scale: .985, filter: "blur(9px)" },
+          { autoAlpha: 1, x: 0, scale: 1, filter: "blur(0px)", duration: .49, ease: "power3.out" },
+          at);
+        if (index < screenIds.length - 1) {
+        tl.to(selector, { autoAlpha: 0, x: index % 2 === 0 ? 12 : -12, scale: .99, filter: "blur(6px)", duration: .32, ease: "power2.in" }, screenTimes[index + 1] - .35);
+        }
+      });
+
+      const poses = [
+        { at: .1, x: 532, y: 700, rotation: -5, rotationY: -3 },
+        { at: 2.75, x: 90, y: 726, rotation: 4.2, rotationY: 2.2 },
+        { at: 5.62, x: 540, y: 690, rotation: -4.6, rotationY: -2.5 },
+        { at: 8.48, x: 75, y: 734, rotation: 4.7, rotationY: 2.7 },
+        { at: 11.34, x: 540, y: 679, rotation: -4, rotationY: -2.4 },
+        { at: 14.12, x: 90, y: 692, rotation: 3.6, rotationY: 1.7 }
+      ];
+      poses.forEach((pose, index) => {
+        if (index === 0) return;
+        const start = pose.at;
+        tl.to(phone, { scaleX: .91, scaleY: 1.035, rotationY: pose.rotationY * 1.65, duration: .19, ease: "power1.in" }, start);
+        tl.to(phone, {
+          x: pose.x, y: pose.y, rotation: pose.rotation, rotationY: pose.rotationY,
+          scaleX: 1.025, scaleY: .985, duration: .78, ease: "power3.inOut"
+        }, start + .13);
+        tl.to(phone, { scaleX: 1, scaleY: 1, rotationY: pose.rotationY * .55, duration: .3, ease: "elastic.out(1,.55)" }, start + .82);
+        tl.to("#screen-glint", { autoAlpha: .68, x: 630, duration: .76, ease: "power2.inOut" }, start + .36);
+        tl.to("#screen-glint", { autoAlpha: 0, duration: .2 }, start + 1.02);
+      });
+
+      tl.to("#phone", { y: 675, rotation: 1.2, scaleX: 1.015, scaleY: 1.015, duration: 1.2, ease: "sine.inOut" }, 15.65);
+      tl.to("#phone", { y: 688, rotation: 0, scaleX: 1, scaleY: 1, duration: 1.15, ease: "sine.inOut" }, 16.85);
+
+      tl.fromTo("#document-card",
+        { autoAlpha: 0, x: -125, y: 22, rotation: -16, scale: .84 },
+        { autoAlpha: 1, x: 0, y: 0, rotation: -7, scale: 1, duration: .78, ease: "back.out(1.55)" }, .62);
+      tl.to("#document-card", { y: -19, rotation: -5, duration: 1.08, ease: "sine.inOut" }, 1.4);
+      tl.to("#document-card", { y: 2, rotation: -8, duration: .52, ease: "sine.inOut" }, 2.48);
+      tl.to("#document-card", { x: 646, y: -98, rotation: 9, scale: .69, duration: .68, ease: "power3.inOut" }, 3.08);
+      tl.to("#document-card", { autoAlpha: 0, scale: .48, rotation: 13, duration: .35, ease: "power2.in" }, 3.76);
+      tl.fromTo("#document-card",
+        { autoAlpha: 0, x: -96, y: 44, rotation: -12, scale: .84 },
+        { autoAlpha: 1, x: 0, y: 0, rotation: -5, scale: .96, duration: .7, ease: "back.out(1.4)" }, 11.74);
+      tl.to("#document-card", { y: -12, rotation: -2, duration: .65, ease: "sine.inOut" }, 12.48);
+      tl.to("#document-card", { x: -105, y: -40, rotation: -19, scale: .76, autoAlpha: 0, duration: .61, ease: "power2.in" }, 13.34);
+
+      tl.fromTo("#chips",
+        { autoAlpha: 0, x: -36, scale: .94 },
+        { autoAlpha: 1, x: 0, scale: 1, duration: .44, ease: "power3.out" }, 6.19);
+      tl.fromTo("#chips .chip",
+        { autoAlpha: 0, x: -28, y: 13, scale: .82, rotation: -4 },
+        { autoAlpha: 1, x: 0, y: 0, scale: 1, rotation: 0, duration: .51, stagger: .13, ease: "back.out(1.8)" }, 6.23);
+      tl.fromTo("#ai-progress", { width: "36%" }, { width: "76%", duration: 2.05, ease: "power2.out" }, 6.08);
+      tl.fromTo("#upload-progress", { width: "0%" }, { width: "100%", duration: .92, ease: "power2.inOut" }, 3.78);
+      tl.to("#chips .chip", { y: -10, duration: .8, stagger: .07, ease: "sine.inOut" }, 7.55);
+      tl.to("#chips .chip", { y: 0, duration: .72, stagger: .07, ease: "sine.inOut" }, 8.35);
+      tl.to("#chips", { autoAlpha: 0, x: 16, y: 14, scale: .8, duration: .39, ease: "power2.in" }, 8.57);
+
+      tl.fromTo("#question",
+        { autoAlpha: 0, x: 64, y: 36, scale: .9, rotation: 4 },
+        { autoAlpha: 1, x: 0, y: 0, scale: 1, rotation: 0, duration: .7, ease: "back.out(1.5)" }, 9.14);
+      tl.to("#question", { y: -10, rotation: -.8, duration: .68, ease: "sine.inOut" }, 10.01);
+      tl.to("#question", { y: 0, rotation: 0, duration: .68, ease: "sine.inOut" }, 10.69);
+      tl.to("#question", { autoAlpha: 0, x: 78, y: -16, scale: .95, duration: .39, ease: "power2.in" }, 11.42);
+
+      tl.fromTo("#folder-success",
+        { autoAlpha: 0, x: 104, y: 38, scale: .77, rotation: 4 },
+        { autoAlpha: 1, x: 0, y: 0, scale: 1, rotation: 0, duration: .83, ease: "back.out(1.55)" }, 14.77);
+      tl.fromTo(".success-check", { scale: .4, rotation: -35 }, { scale: 1, rotation: 0, duration: .64, ease: "elastic.out(1,.4)" }, 15.12);
+      tl.to(".success-folder", { y: -12, rotationY: 3, duration: .8, ease: "sine.inOut" }, 15.86);
+      tl.to(".success-folder", { y: 0, rotationY: -7, duration: .8, ease: "sine.inOut" }, 16.66);
+
+      tl.fromTo("#cta", { autoAlpha: 0, y: 30, scale: .88, filter: "blur(8px)" },
+        { autoAlpha: 1, y: 0, scale: 1, filter: "blur(0px)", duration: .5, ease: "back.out(1.45)" }, 15.18);
+      tl.to("#cta", { scale: 1.025, duration: .48, ease: "sine.inOut" }, 16.4);
+      tl.to("#cta", { scale: 1, duration: .54, ease: "sine.inOut" }, 16.88);
+
+      tl.fromTo("#route-path", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.55, ease: "power2.inOut" }, .58);
+      tl.to("#route-path", { autoAlpha: .16, duration: .35 }, 2.3);
+      tl.fromTo("#route-path", { strokeDashoffset: 1, autoAlpha: 0 }, { strokeDashoffset: 0, autoAlpha: .8, duration: .95, ease: "power2.out", immediateRender: false }, 3.15);
+      tl.to("#route-path", { strokeDashoffset: 1, autoAlpha: 0, duration: .45 }, 4.18);
+      tl.fromTo("#route-path", { strokeDashoffset: 1, autoAlpha: 0 }, { strokeDashoffset: 0, autoAlpha: .63, duration: 1.2, ease: "power2.inOut", immediateRender: false }, 6.23);
+      tl.to("#route-path", { strokeDashoffset: 1, autoAlpha: 0, duration: .5 }, 8.1);
+      tl.fromTo("#route-path", { strokeDashoffset: 1, autoAlpha: 0 }, { strokeDashoffset: 0, autoAlpha: .78, duration: 1.05, ease: "power2.out", immediateRender: false }, 9.2);
+      tl.to("#route-path", { strokeDashoffset: 1, autoAlpha: 0, duration: .5 }, 10.55);
+      tl.fromTo("#route-path", { strokeDashoffset: 1, autoAlpha: 0 }, { strokeDashoffset: 0, autoAlpha: .83, duration: .9, ease: "power2.inOut", immediateRender: false }, 12.03);
+      tl.to("#route-path", { strokeDashoffset: 1, autoAlpha: 0, duration: .54 }, 13.3);
+      tl.fromTo("#route-dot", { autoAlpha: 0, scale: .6, x: 0 }, { autoAlpha: 1, scale: 1, x: 465, duration: .85, ease: "power2.out" }, .62);
+      tl.to("#route-dot", { x: 770, y: -131, duration: .72, ease: "power2.inOut" }, 1.48);
+      tl.to("#route-dot", { autoAlpha: 0, scale: .3, duration: .2 }, 2.2);
+      tl.to("#route-dot", { autoAlpha: 0, x: 0, y: 0 }, 2.4);
+
+      tl.to("#ambient-a", { x: 185, y: -112, scale: 1.18, opacity: .57, duration: 8.4, ease: "sine.inOut" }, 0);
+      tl.to("#ambient-a", { x: 286, y: 78, scale: .91, opacity: .34, duration: 9.2, ease: "sine.inOut" }, 8.4);
+      tl.to("#ambient-b", { x: -116, y: 142, scale: 1.12, opacity: .32, duration: 9, ease: "sine.inOut" }, 0);
+      tl.to("#ambient-b", { x: -258, y: -48, scale: .94, opacity: .2, duration: 9, ease: "sine.inOut" }, 9);
+      tl.to("#ambient-c", { x: 0, y: -72, scale: 1.1, opacity: .42, duration: 8.7, ease: "sine.inOut" }, 0);
+      tl.to("#ambient-c", { x: -85, y: -18, scale: .93, opacity: .25, duration: 9, ease: "sine.inOut" }, 8.7);
+
+      tl.fromTo("#spark-a", { autoAlpha: 0, scale: .35, rotation: -35 }, { autoAlpha: .95, scale: 1, rotation: 0, duration: .45, ease: "back.out(2)" }, 6.35);
+      tl.to("#spark-a", { x: 42, y: -37, scale: .4, autoAlpha: 0, rotation: 62, duration: .8, ease: "power2.out" }, 7.19);
+      tl.fromTo("#spark-b", { autoAlpha: 0, scale: .3, rotation: -20 }, { autoAlpha: .94, scale: 1, rotation: 12, duration: .42, ease: "back.out(2)" }, 12.18);
+      tl.to("#spark-b", { x: -38, y: -43, scale: .35, autoAlpha: 0, rotation: 89, duration: .72, ease: "power2.out" }, 12.79);
+      tl.fromTo("#spark-c", { autoAlpha: 0, scale: .4, rotation: -30 }, { autoAlpha: .82, scale: 1, rotation: 6, duration: .36, ease: "back.out(2)" }, 15.19);
+      tl.to("#spark-c", { x: 22, y: -23, scale: .35, autoAlpha: 0, rotation: 75, duration: .65, ease: "power2.out" }, 15.8);
+
+      tl.to("#floor-pool-a", { x: 130, scaleX: 1.15, opacity: .82, duration: 6.4, ease: "sine.inOut" }, 0);
+      tl.to("#floor-pool-a", { x: -65, scaleX: .94, opacity: .56, duration: 7.4, ease: "sine.inOut" }, 6.4);
+      tl.to("#floor-pool-b", { x: -122, scaleX: 1.2, opacity: .58, duration: 8.7, ease: "sine.inOut" }, 0);
+      tl.to("#floor-pool-b", { x: 142, scaleX: .9, opacity: .76, duration: 8.4, ease: "sine.inOut" }, 8.7);
+      tl.to("#studio-floor", { filter: "brightness(1.08)", duration: 2.1, ease: "sine.inOut" }, 3.25);
+      tl.to("#studio-floor", { filter: "brightness(1)", duration: 2.4, ease: "sine.inOut" }, 5.35);
+      tl.to({}, { duration: 18 }, 0);
+
+      window.__timelines["main"] = tl;
+      window.mountMotionEffects(tl);
+      window.mountOpusMotionTracks(tl);
+      tl.seek(0);
+    </script>
+  </body>
+</html>

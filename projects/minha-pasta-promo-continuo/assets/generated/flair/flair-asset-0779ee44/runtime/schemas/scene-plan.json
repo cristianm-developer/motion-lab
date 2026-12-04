@@ -1,0 +1,573 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pixerate.github.io/flair/schemas/scene-plan.json",
+  "title": "Flair scene plan",
+  "description": "A scene with everything a player needs worked out: shots, the camera at every frame, elements as they change, and layers and transitions with their shaders or pictures and values. Times are ms on the scene timeline; board units are the stage's.",
+  "type": "object",
+  "required": [
+    "version",
+    "name",
+    "stage",
+    "durationMs",
+    "fps",
+    "shots",
+    "camera",
+    "elements",
+    "layers",
+    "transitions",
+    "notes"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "name": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "stage": {
+      "type": "object",
+      "required": [
+        "width",
+        "height"
+      ],
+      "properties": {
+        "width": {
+          "type": "number"
+        },
+        "height": {
+          "type": "number"
+        },
+        "caption": {
+          "type": "number"
+        }
+      }
+    },
+    "durationMs": {
+      "type": "number"
+    },
+    "fps": {
+      "type": "number"
+    },
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "index",
+          "startMs",
+          "moveMs",
+          "holdMs"
+        ],
+        "properties": {
+          "index": {
+            "type": "integer"
+          },
+          "startMs": {
+            "type": "number"
+          },
+          "moveMs": {
+            "type": "number"
+          },
+          "holdMs": {
+            "type": "number"
+          },
+          "title": {
+            "type": "string"
+          },
+          "caption": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "camera": {
+      "type": "array",
+      "description": "The view at each frame: hold each to the next.",
+      "items": {
+        "type": "object",
+        "required": [
+          "ms",
+          "view"
+        ],
+        "properties": {
+          "ms": {
+            "type": "number"
+          },
+          "view": {
+            "type": "object",
+            "required": [
+              "zoom",
+              "scrollX",
+              "scrollY"
+            ],
+            "properties": {
+              "zoom": {
+                "type": "number"
+              },
+              "scrollX": {
+                "type": "number"
+              },
+              "scrollY": {
+                "type": "number"
+              },
+              "tilt": {
+                "type": "number"
+              },
+              "turn": {
+                "type": "number"
+              },
+              "roll": {
+                "type": "number"
+              },
+              "perspective": {
+                "type": "number"
+              },
+              "blur": {
+                "type": "number"
+              },
+              "blurAngle": {
+                "type": "number"
+              }
+            }
+          }
+        }
+      }
+    },
+    "elements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "keys"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "keys": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "ms",
+                "element"
+              ],
+              "properties": {
+                "ms": {
+                  "type": "number"
+                },
+                "element": {
+                  "type": [
+                    "object",
+                    "null"
+                  ],
+                  "required": [
+                    "id",
+                    "type",
+                    "x",
+                    "y",
+                    "width",
+                    "height"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "layers": {
+      "type": "array",
+      "description": "Bottom of the stack first.",
+      "items": {
+        "type": "object",
+        "required": [
+          "key",
+          "shot",
+          "role",
+          "startMs",
+          "endMs",
+          "opacity",
+          "fade",
+          "place",
+          "draw"
+        ],
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "shot": {
+            "type": "integer"
+          },
+          "role": {
+            "enum": [
+              "background",
+              "subject",
+              "overlay"
+            ]
+          },
+          "startMs": {
+            "type": "number"
+          },
+          "endMs": {
+            "type": "number"
+          },
+          "opacity": {
+            "type": "number"
+          },
+          "fade": {
+            "type": "number"
+          },
+          "place": {
+            "oneOf": [
+              {
+                "type": "object",
+                "required": [
+                  "screen"
+                ],
+                "properties": {
+                  "screen": {
+                    "const": true
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "required": [
+                  "rect"
+                ],
+                "properties": {
+                  "rect": {
+                    "type": "object",
+                    "required": [
+                      "x",
+                      "y",
+                      "width",
+                      "height"
+                    ],
+                    "properties": {
+                      "x": {
+                        "type": "number"
+                      },
+                      "y": {
+                        "type": "number"
+                      },
+                      "width": {
+                        "type": "number"
+                      },
+                      "height": {
+                        "type": "number"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "required": [
+                  "ids",
+                  "padding"
+                ],
+                "properties": {
+                  "ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "padding": {
+                    "type": "number"
+                  }
+                }
+              }
+            ]
+          },
+          "draw": {
+            "oneOf": [
+              {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "source",
+                  "values",
+                  "transparent"
+                ],
+                "properties": {
+                  "kind": {
+                    "const": "shader"
+                  },
+                  "effect": {
+                    "type": "string"
+                  },
+                  "source": {
+                    "type": "string",
+                    "description": "GLSL ES 3.00 with void mainImage(out vec4 fragColor, in vec2 fragCoord), its uniforms declared with // @control."
+                  },
+                  "values": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": [
+                        "number",
+                        "boolean",
+                        "string",
+                        "array"
+                      ]
+                    }
+                  },
+                  "transparent": {
+                    "type": "boolean"
+                  },
+                  "subjectControl": {
+                    "type": "string"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "effect",
+                  "motion",
+                  "holdMs"
+                ],
+                "properties": {
+                  "kind": {
+                    "const": "vector"
+                  },
+                  "effect": {
+                    "type": "string"
+                  },
+                  "motion": {
+                    "type": "object",
+                    "required": [
+                      "svg"
+                    ]
+                  },
+                  "holdMs": {
+                    "type": "number"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "required": [
+                  "kind"
+                ],
+                "properties": {
+                  "kind": {
+                    "const": "picture"
+                  }
+                }
+              }
+            ]
+          },
+          "subject": {
+            "type": "object",
+            "description": "A picture, video URL, SVG (markup or URL) or words; or { slot } when the player fills it.",
+            "oneOf": [
+              {
+                "required": [
+                  "image"
+                ],
+                "properties": {
+                  "image": {
+                    "type": "string"
+                  }
+                }
+              },
+              {
+                "required": [
+                  "video"
+                ],
+                "properties": {
+                  "video": {
+                    "type": "string"
+                  }
+                }
+              },
+              {
+                "required": [
+                  "svg"
+                ],
+                "properties": {
+                  "svg": {
+                    "type": "string"
+                  }
+                }
+              },
+              {
+                "required": [
+                  "text"
+                ],
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  },
+                  "font": {
+                    "type": "string"
+                  },
+                  "weight": {
+                    "type": [
+                      "number",
+                      "string"
+                    ]
+                  }
+                }
+              },
+              {
+                "required": [
+                  "slot"
+                ],
+                "properties": {
+                  "slot": {
+                    "type": "string"
+                  }
+                }
+              }
+            ]
+          },
+          "timing": {
+            "type": "object",
+            "description": "A timing effect retiming the subject's video: draw the footage frames its sample names for each moment, blended, looping over its length.",
+            "required": [
+              "effect",
+              "values"
+            ],
+            "properties": {
+              "effect": {
+                "type": "string"
+              },
+              "values": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": [
+                    "number",
+                    "boolean",
+                    "string",
+                    "array"
+                  ]
+                }
+              }
+            }
+          },
+          "tracks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "ms",
+                "values"
+              ],
+              "properties": {
+                "ms": {
+                  "type": "number"
+                },
+                "values": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "number"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "transitions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "shot",
+          "startMs",
+          "ms",
+          "draw",
+          "controls"
+        ],
+        "properties": {
+          "shot": {
+            "type": "integer"
+          },
+          "startMs": {
+            "type": "number"
+          },
+          "ms": {
+            "type": "number"
+          },
+          "draw": {
+            "type": "object",
+            "required": [
+              "kind",
+              "source",
+              "values",
+              "transparent"
+            ],
+            "properties": {
+              "kind": {
+                "const": "shader"
+              },
+              "effect": {
+                "type": "string"
+              },
+              "source": {
+                "type": "string",
+                "description": "GLSL ES 3.00 with void mainImage(out vec4 fragColor, in vec2 fragCoord), its uniforms declared with // @control."
+              },
+              "values": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": [
+                    "number",
+                    "boolean",
+                    "string",
+                    "array"
+                  ]
+                }
+              },
+              "transparent": {
+                "type": "boolean"
+              },
+              "subjectControl": {
+                "type": "string"
+              }
+            }
+          },
+          "controls": {
+            "type": "object",
+            "required": [
+              "from",
+              "to",
+              "progress",
+              "animate"
+            ],
+            "properties": {
+              "from": {
+                "type": "string"
+              },
+              "to": {
+                "type": "string"
+              },
+              "progress": {
+                "type": "string"
+              },
+              "animate": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

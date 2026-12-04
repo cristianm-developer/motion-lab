@@ -1,0 +1,37 @@
+{
+  "voices": [
+    {
+      "path": ".media/audio/voice/vo-01.wav",
+      "id": "vo-01",
+      "duration_s": 2.090667
+    },
+    {
+      "path": ".media/audio/voice/vo-02.wav",
+      "id": "vo-02",
+      "duration_s": 1.493333
+    },
+    {
+      "path": ".media/audio/voice/vo-03.wav",
+      "id": "vo-03",
+      "duration_s": 2.005333
+    },
+    {
+      "path": ".media/audio/voice/vo-04.wav",
+      "id": "vo-04",
+      "duration_s": 1.6
+    },
+    {
+      "path": ".media/audio/voice/vo-05.wav",
+      "id": "vo-05",
+      "duration_s": 1.834667
+    },
+    {
+      "path": ".media/audio/voice/vo-06.wav",
+      "id": "vo-06",
+      "duration_s": 3.264
+    }
+  ],
+  "tts_provider": "kokoro",
+  "voice_credit": "Kokoro-82M local on-device voice ef_dora",
+  "total_duration_s": 12.287999999999998
+}

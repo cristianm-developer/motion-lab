@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flair seek capture test</title>
+  <style>
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #090b12; }
+    #root { position: absolute; inset: 0; overflow: hidden; background-color: #101522;
+      background-image: linear-gradient(45deg,#293248 25%,transparent 25%),linear-gradient(-45deg,#293248 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#293248 75%),linear-gradient(-45deg,transparent 75%,#293248 75%);
+      background-size: 40px 40px; background-position: 0 0,0 20px,20px -20px,-20px 0; }
+    #flair-background, #flair-alpha { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    #flair-background { z-index: 0; }
+    #flair-alpha { z-index: 1; }
+    #seek-indicator { position: absolute; left: 18px; bottom: 18px; margin: 0; padding: 6px 10px;
+      border-radius: 6px; color: #f5f3ff; background: rgba(5,8,14,.86); font: 700 14px/1.4 monospace; }
+  </style>
+</head>
+<body>
+  <div id="root" data-composition-id="flair-seek-test" data-start="0" data-duration="2" data-width="640" data-height="360">
+    <canvas id="flair-background" class="clip" data-start="0" data-duration="2" data-track-index="0" data-layout-allow-overflow="intentional full-bleed render layer" aria-label="Flair time-varying shader"></canvas>
+    <canvas id="flair-alpha" class="clip" data-start="0" data-duration="2" data-track-index="1" data-layout-allow-overflow="intentional full-bleed transparency layer" aria-label="Flair alpha overlay"></canvas>
+    <div id="seek-indicator" class="clip" data-start="0" data-duration="2" data-track-index="2">awaiting seek</div>
+  </div>
+  <script src="./assets/gsap/gsap.min.js"></script>
+  <script type="module">
+    import { ShaderFrames } from './assets/flair/index.js';
+    import { EFFECTS, effectDefaults } from './assets/flair/catalog/index.js';
+    import { bindFlairToHyperFrames } from './bridge.js';
+
+    const backgroundEffect = EFFECTS.find((entry) => entry.id === 'aurora');
+    const alphaEffect = EFFECTS.find((entry) => entry.id === 'bokeh');
+    const backgroundFrames = new ShaderFrames({
+      source: backgroundEffect.source,
+      values: effectDefaults(backgroundEffect),
+      width: 640,
+      height: 360,
+      canvas: document.getElementById('flair-background'),
+      alpha: false,
+    });
+    const alphaFrames = new ShaderFrames({
+      source: alphaEffect.source,
+      values: effectDefaults(alphaEffect),
+      width: 640,
+      height: 360,
+      canvas: document.getElementById('flair-alpha'),
+      alpha: true,
+    });
+    const ready = Promise.all([backgroundFrames.ready(), alphaFrames.ready()]).then(() => {
+      const timeLabel = document.getElementById('seek-indicator');
+      const makeRenderFrame = (frames) => (seconds, options) => {
+          frames.render(seconds, options);
+          // Readback is a synchronous GPU barrier before a screenshot is captured.
+          frames.readPixels();
+          timeLabel.textContent = `seek ${seconds.toFixed(2)}s · frame ${options.frame}`;
+        };
+      const backgroundBridge = bindFlairToHyperFrames({
+        renderFrame: makeRenderFrame(backgroundFrames),
+        durationSeconds: 2,
+        fps: 30,
+      });
+      const alphaBridge = bindFlairToHyperFrames({
+        renderFrame: makeRenderFrame(alphaFrames),
+        durationSeconds: 2,
+        fps: 30,
+      });
+      backgroundBridge.renderAt(0);
+      alphaBridge.renderAt(0);
+      const hashes = new Map();
+      for (const seconds of [0, 1.5, 0, 0.5]) {
+        window.dispatchEvent(new CustomEvent('hf-seek', { detail: { time: seconds } }));
+        const bytes = backgroundFrames.readPixels();
+        let hash = 2166136261;
+        for (const byte of bytes) hash = Math.imul(hash ^ byte, 16777619);
+        const signature = (hash >>> 0).toString(16).padStart(8, '0');
+        (hashes.get(seconds) || hashes.set(seconds, []).get(seconds)).push(signature);
+      }
+      const differentTimes = [...hashes].filter(([, values]) => new Set(values).size > 1).map(([time]) => time);
+      if (differentTimes.length) throw new Error(`Non-deterministic seeks at ${differentTimes.join(', ')}`);
+      if (new Set([...hashes.values()].map((values) => values[0])).size < 2) {
+        throw new Error('Aurora produced identical pixels at every sample time; the seek clock is not driving the shader.');
+      }
+      window.__flairSeekTest = {
+        effects: [backgroundEffect.id, alphaEffect.id],
+        order: [0, 1.5, 0, 0.5],
+        hashes: Object.fromEntries([...hashes].map(([time, values]) => [time, values])),
+        deterministicRepeatedSeek: true,
+        renderer: backgroundFrames.canvas.getContext('webgl2')?.getParameter(backgroundFrames.canvas.getContext('webgl2').RENDERER),
+        backgroundFrames,
+        alphaFrames,
+        backgroundBridge,
+        alphaBridge,
+      };
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines['flair-seek-test'] = gsap.timeline({ paused: true }).to({}, { duration: 2 });
+    });
+    window.__hf = window.__hf || {};
+    window.__hf.buildReady = window.__hf.buildReady || {};
+    window.__hf.buildReady['flair-seek-test'] = ready;
+  </script>
+</body>
+</html>

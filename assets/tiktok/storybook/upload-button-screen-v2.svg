@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 100" fill="none">
+  <defs>
+    <linearGradient id="gold" x1="230" y1="7" x2="230" y2="93" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE6A0"/>
+      <stop offset=".32" stop-color="#FFD071"/>
+      <stop offset="1" stop-color="#E99434"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-35%" width="120%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="blur"/>
+      <feOffset dy="3" result="offset"/>
+      <feFlood flood-color="#E89B37" flood-opacity=".34"/>
+      <feComposite in2="offset" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <rect x="7" y="7" width="446" height="86" rx="43" fill="url(#gold)" stroke="#FFF1C8" stroke-width="3"/>
+    <path d="M36 22C121 11 337 11 424 22" stroke="#FFF9E4" stroke-opacity=".65" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="59" cy="50" r="24" fill="#FFF4D4" fill-opacity=".55"/>
+    <path d="M59 60V39m-8 8 8-8 8 8M47 62h24" stroke="#4D3418" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="228" y="62" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="29" font-weight="750" letter-spacing="-.35" fill="#30200F">Enviar</text>
+    <path d="M386 50h25m-10-10 10 10-10 10" stroke="#60401E" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

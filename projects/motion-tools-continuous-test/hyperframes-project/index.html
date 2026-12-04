@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es" data-resolution="landscape">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Una idea en movimiento</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #0b1734;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html,
+      body {
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--ground);
+      }
+
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--ground);
+      }
+
+      video.clip,
+      .composition-clip {
+        position: absolute;
+        inset: 0;
+        display: block;
+        width: 1920px;
+        height: 1080px;
+        background: var(--ground);
+      }
+
+      video.clip { object-fit: contain; }
+    </style>
+  </head>
+  <body>
+    <main
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="12"
+      data-width="1920"
+      data-height="1080"
+    >
+      <video
+        id="segment-mografy"
+        class="clip"
+        data-start="0"
+        data-duration="2.533333"
+        data-track-index="0"
+        data-playback-rate="0.9473684211"
+        src="assets/generated/mografy/spark-to-bird.mp4"
+        aria-label="Mografy: una chispa dibuja un pájaro"
+        muted
+        playsinline
+        preload="auto"
+      ></video>
+      <div
+        id="segment-excalimate"
+        class="clip composition-clip"
+        data-start="2.366667"
+        data-duration="2.533333"
+        data-composition-id="excalimate-route-instance"
+        data-track-index="1"
+        data-composition-src="compositions/excalimate-route.html"
+        aria-label="Excalimate: el pájaro sigue una ruta"
+      ></div>
+      <video
+        id="segment-dtly"
+        class="clip"
+        data-start="4.733333"
+        data-duration="2.533333"
+        data-track-index="0"
+        data-playback-rate="0.9473684211"
+        src="assets/generated/dtly/route-to-rhythm.mp4"
+        aria-label="DT.ly: la ruta se convierte en ritmo"
+        muted
+        playsinline
+        preload="auto"
+      ></video>
+      <video
+        id="segment-motion-canvas"
+        class="clip"
+        data-start="7.1"
+        data-duration="2.533333"
+        data-track-index="1"
+        data-playback-rate="0.9473684211"
+        src="assets/generated/motion-canvas/rhythm-to-bloom.mp4"
+        aria-label="Motion Canvas: el ritmo florece en una órbita"
+        muted
+        playsinline
+        preload="auto"
+      ></video>
+      <video
+        id="segment-anicraft"
+        class="clip"
+        data-start="9.466667"
+        data-duration="2.533333"
+        data-track-index="0"
+        data-playback-rate="0.9473684211"
+        src="assets/generated/anicraft/bird-to-flower.mp4"
+        aria-label="AniCraft: el pájaro se transforma en flor"
+        muted
+        playsinline
+        preload="auto"
+      ></video>
+    </main>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({paused: true});
+      const handoffDuration = 5 / 30;
+      const starts = [2.366667, 4.733333, 7.1, 9.466667];
+      const clips = [
+        "#segment-mografy",
+        "#segment-excalimate",
+        "#segment-dtly",
+        "#segment-motion-canvas",
+        "#segment-anicraft",
+      ];
+
+      for (let index = 0; index < starts.length; index += 1) {
+        const incoming = clips[index + 1];
+        const outgoing = clips[index];
+        const at = starts[index];
+        tl.fromTo(
+          incoming,
+          {opacity: 0},
+          {opacity: 1, duration: handoffDuration, ease: "power1.inOut"},
+          at,
+        );
+        tl.to(
+          outgoing,
+          {opacity: 0, duration: handoffDuration, ease: "power1.inOut"},
+          at,
+        );
+      }
+
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

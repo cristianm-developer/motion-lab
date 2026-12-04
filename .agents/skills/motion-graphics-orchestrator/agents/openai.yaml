@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Graphics Orchestrator"
+  short_description: "Build local motion graphics with Flair and HyperFrames"
+  default_prompt: "Use $motion-graphics-orchestrator to turn my idea into a motion graphic using the lab's local assets and workflow."

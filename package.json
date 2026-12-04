@@ -1,0 +1,21 @@
+{
+  "name": "motion-lab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "hyperframes preview",
+    "check": "hyperframes check",
+    "render": "hyperframes render",
+    "publish": "hyperframes publish",
+    "build:motion-test": "node scripts/build-continuous-story.mjs",
+    "index:opus-motions": "node scripts/index-opus-motion-library.mjs",
+    "search:opus-motions": "node scripts/search-opus-motion-library.mjs",
+    "index:motion-assets": "node scripts/index-motion-assets.mjs",
+    "search:motion-assets": "node scripts/search-motion-assets.mjs"
+  },
+  "devDependencies": {
+    "@hyperframes/core": "^0.9.100",
+    "hyperframes": "0.9.104"
+  },
+  "packageManager": "pnpm@12.23.0"
+}

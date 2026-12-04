@@ -1,0 +1,2357 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "ai-chat-stream",
+      "name": "AI chat stream",
+      "category": "screen",
+      "aspect": "9:16",
+      "pair": "ai-chat-stream-wide",
+      "summary": "A chat set like a printed interview: the prompt rises, dots think, and the reply streams in word by word.",
+      "principles": [
+        "timing",
+        "staging",
+        "anticipation",
+        "slow in and slow out"
+      ],
+      "look": "editorial",
+      "duration": 6,
+      "width": 1080,
+      "height": 1920,
+      "params": [
+        {
+          "key": "prompt",
+          "name": "Prompt",
+          "type": "string",
+          "default": "Write a launch post for our new planner"
+        },
+        {
+          "key": "reply",
+          "name": "Reply",
+          "type": "string",
+          "default": "Meet the planner your team will actually open. Northwind turns scattered tasks into one calm week, so you spend less time planning and more time shipping."
+        },
+        {
+          "key": "theme",
+          "name": "Theme",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "accent",
+          "name": "Accent",
+          "type": "color",
+          "default": "#D4643A"
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "ai-chat-stream-wide",
+      "name": "AI chat stream",
+      "category": "screen",
+      "aspect": "16:9",
+      "pair": "ai-chat-stream",
+      "summary": "A prompt types into the glass pill, the pill rises into a chat window as the user message, and the reply streams in with a teal caret.",
+      "principles": [
+        "anticipation",
+        "timing",
+        "staging",
+        "slow in and slow out"
+      ],
+      "look": "montage",
+      "duration": 6,
+      "width": 1920,
+      "height": 1080,
+      "params": [
+        {
+          "key": "prompt",
+          "name": "Prompt",
+          "type": "string",
+          "default": "Write a launch post for our new planner"
+        },
+        {
+          "key": "reply",
+          "name": "Reply",
+          "type": "string",
+          "default": "Meet the planner your team will actually open. Northwind turns scattered tasks into one calm week, so you spend less time planning and more time shipping."
+        },
+        {
+          "key": "theme",
+          "name": "Ground",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "night",
+            "light",
+            "neon"
+          ]
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "before-after",
+      "name": "Before and after",
+      "category": "explain",
+      "aspect": "9:16",
+      "pair": "before-after-wide",
+      "summary": "A grey half with twelve messy manual steps; an orange line wipes down into the white half and its one clean, checked line.",
+      "principles": [
+        "staging",
+        "timing",
+        "follow-through",
+        "exaggeration"
+      ],
+      "look": "editorial",
+      "duration": 5,
+      "width": 1080,
+      "height": 1920,
+      "params": [
+        {
+          "key": "before",
+          "name": "Before",
+          "type": "string",
+          "default": "BEFORE: 12 MANUAL STEPS"
+        },
+        {
+          "key": "after",
+          "name": "After",
+          "type": "string",
+          "default": "AFTER: ONE CLICK"
+        },
+        {
+          "key": "theme",
+          "name": "Theme",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "accent",
+          "name": "Accent",
+          "type": "color",
+          "default": "#D4643A"
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "before-after-wide",
+      "name": "Before and after",
+      "category": "explain",
+      "aspect": "16:9",
+      "pair": "before-after",
+      "summary": "Twelve crooked manual steps fill the left half, a comet draws the split, and one checked result lands on the right.",
+      "principles": [
+        "staging",
+        "timing",
+        "follow-through",
+        "exaggeration"
+      ],
+      "look": "montage",
+      "duration": 5,
+      "width": 1920,
+      "height": 1080,
+      "params": [
+        {
+          "key": "before",
+          "name": "Before",
+          "type": "string",
+          "default": "Before: 12 manual steps"
+        },
+        {
+          "key": "after",
+          "name": "After",
+          "type": "string",
+          "default": "After: [One click.]"
+        },
+        {
+          "key": "result",
+          "name": "Result",
+          "type": "string",
+          "default": "Report sent to the team"
+        },
+        {
+          "key": "theme",
+          "name": "Ground",
+          "type": "enum",
+          "default": "night",
+          "options": [
+            "night",
+            "light",
+            "neon"
+          ]
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "browser-window-wide",
+      "name": "Browser",
+      "category": "screen",
+      "aspect": "16:9",
+      "summary": "A URL types into a glass pill; the camera pulls back to reveal it is the address bar of a browser window, and the page builds inside.",
+      "principles": [
+        "staging",
+        "anticipation",
+        "slow in and slow out",
+        "overlapping action"
+      ],
+      "look": "montage",
+      "duration": 5,
+      "width": 1920,
+      "height": 1080,
+      "params": [
+        {
+          "key": "url",
+          "name": "URL",
+          "type": "string",
+          "default": "northwind.app"
+        },
+        {
+          "key": "theme",
+          "name": "Ground",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "night",
+            "light",
+            "neon"
+          ]
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "bullet-points-wide",
+      "name": "Morphing points",
+      "category": "slides",
+      "aspect": "16:9",
+      "summary": "One outline morphs pill → track → wave → ring under each point in big kinetic type; earlier points settle into a list on the left.",
+      "principles": [
+        "staging",
+        "timing",
+        "squash and stretch",
+        "follow-through"
+      ],
+      "look": "montage",
+      "duration": 6,
+      "width": 1920,
+      "height": 1080,
+      "params": [
+        {
+          "key": "points",
+          "name": "Points",
+          "type": "string",
+          "default": "Write the plan\nTune the timeline\nTrack the pulse\nPresent it"
+        },
+        {
+          "key": "theme",
+          "name": "Ground",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "night",
+            "light",
+            "neon"
+          ]
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "callout",
+      "name": "Callout",
+      "category": "explain",
+      "aspect": "9:16",
+      "pair": "callout-wide",
+      "summary": "An orange ring focuses one element of a dark product screen, the rest dims, and a leader runs out to a printed label.",
+      "principles": [
+        "staging",
+        "anticipation",
+        "follow-through",
+        "slow in and slow out"
+      ],
+      "look": "editorial",
+      "duration": 4.5,
+      "width": 1080,
+      "height": 1920,
+      "params": [
+        {
+          "key": "title",
+          "name": "Title",
+          "type": "string",
+          "default": "Live insights"
+        },
+        {
+          "key": "detail",
+          "name": "Detail",
+          "type": "string",
+          "default": "Updates the moment your team does."
+        },
+        {
+          "key": "theme",
+          "name": "Theme",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "accent",
+          "name": "Accent",
+          "type": "color",
+          "default": "#D4643A"
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "callout-wide",
+      "name": "Callout",
+      "category": "explain",
+      "aspect": "16:9",
+      "pair": "callout",
+      "summary": "A comet rings one element of a product window on a tilted plane, the rest dims, and a leader opens a glass label.",
+      "principles": [
+        "staging",
+        "anticipation",
+        "follow-through",
+        "slow in and slow out"
+      ],
+      "look": "montage",
+      "duration": 4.5,
+      "width": 1920,
+      "height": 1080,
+      "params": [
+        {
+          "key": "title",
+          "name": "Title",
+          "type": "string",
+          "default": "[Live] insights"
+        },
+        {
+          "key": "detail",
+          "name": "Detail",
+          "type": "string",
+          "default": "Updates the moment your team does."
+        },
+        {
+          "key": "theme",
+          "name": "Ground",
+          "type": "enum",
+          "default": "night",
+          "options": [
+            "night",
+            "light",
+            "neon"
+          ]
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "caption-highlight",
+      "name": "Highlight caption",
+      "category": "caption",
+      "aspect": "9:16",
+      "summary": "One big caption line rises under a picture window; the marked words are swept orange and underlined by hand.",
+      "principles": [
+        "staging",
+        "timing",
+        "follow-through",
+        "slow in and slow out"
+      ],
+      "look": "editorial",
+      "duration": 4,
+      "width": 1080,
+      "height": 1920,
+      "params": [
+        {
+          "key": "text",
+          "name": "Caption",
+          "type": "string",
+          "default": "Plan the week in [one view]."
+        },
+        {
+          "key": "kicker",
+          "name": "Header left",
+          "type": "string",
+          "default": "Feature notes"
+        },
+        {
+          "key": "label",
+          "name": "Header right",
+          "type": "string",
+          "default": "Northwind"
+        },
+        {
+          "key": "brand",
+          "name": "Footer brand",
+          "type": "string",
+          "default": "Northwind · Studio"
+        },
+        {
+          "key": "theme",
+          "name": "Theme",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "accent",
+          "name": "Accent",
+          "type": "color",
+          "default": "#D4643A"
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "caption-pop",
+      "name": "Pop captions",
+      "category": "caption",
+      "aspect": "9:16",
+      "summary": "Short-video captions: one or two words at a time pop into a white strip over the picture, the last group in orange.",
+      "principles": [
+        "squash and stretch",
+        "timing",
+        "follow-through",
+        "exaggeration"
+      ],
+      "look": "editorial",
+      "duration": 4,
+      "width": 1080,
+      "height": 1920,
+      "params": [
+        {
+          "key": "text",
+          "name": "Caption",
+          "type": "string",
+          "default": "Plan less ship more"
+        },
+        {
+          "key": "kicker",
+          "name": "Header left",
+          "type": "string",
+          "default": "Team notes"
+        },
+        {
+          "key": "label",
+          "name": "Header right",
+          "type": "string",
+          "default": "Northwind"
+        },
+        {
+          "key": "brand",
+          "name": "Footer brand",
+          "type": "string",
+          "default": "Northwind · Studio"
+        },
+        {
+          "key": "theme",
+          "name": "Theme",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "accent",
+          "name": "Accent",
+          "type": "color",
+          "default": "#D4643A"
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "caption-stack",
+      "name": "Stacked caption",
+      "category": "caption",
+      "aspect": "9:16",
+      "summary": "Tall words stack up line by line at the margin beside a growing orange rule; the last line lands in orange.",
+      "principles": [
+        "staging",
+        "timing",
+        "overlapping action",
+        "slow in and slow out"
+      ],
+      "look": "editorial",
+      "duration": 4,
+      "width": 1080,
+      "height": 1920,
+      "params": [
+        {
+          "key": "text",
+          "name": "Lines",
+          "type": "string",
+          "default": "PLAN\nLESS.\nSHIP\nMORE."
+        },
+        {
+          "key": "kicker",
+          "name": "Header left",
+          "type": "string",
+          "default": "Team notes"
+        },
+        {
+          "key": "label",
+          "name": "Header right",
+          "type": "string",
+          "default": "Northwind"
+        },
+        {
+          "key": "brand",
+          "name": "Footer brand",
+          "type": "string",
+          "default": "Northwind · Studio"
+        },
+        {
+          "key": "theme",
+          "name": "Theme",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "accent",
+          "name": "Accent",
+          "type": "color",
+          "default": "#D4643A"
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "caption-subtitle",
+      "name": "Speaker subtitle",
+      "category": "caption",
+      "aspect": "9:16",
+      "pair": "caption-subtitle-wide",
+      "summary": "A spoken line rises in white over a dark picture window, with the speaker named behind a short orange rule.",
+      "principles": [
+        "staging",
+        "timing",
+        "overlapping action",
+        "slow in and slow out"
+      ],
+      "look": "editorial",
+      "duration": 4.5,
+      "width": 1080,
+      "height": 1920,
+      "params": [
+        {
+          "key": "text",
+          "name": "Subtitle",
+          "type": "string",
+          "default": "We built Northwind for teams that ship."
+        },
+        {
+          "key": "speaker",
+          "name": "Speaker",
+          "type": "string",
+          "default": "Maya Chen · Founder, Northwind"
+        },
+        {
+          "key": "kicker",
+          "name": "Header left",
+          "type": "string",
+          "default": "In conversation"
+        },
+        {
+          "key": "label",
+          "name": "Header right",
+          "type": "string",
+          "default": "Northwind"
+        },
+        {
+          "key": "brand",
+          "name": "Footer brand",
+          "type": "string",
+          "default": "Northwind · Studio"
+        },
+        {
+          "key": "theme",
+          "name": "Theme",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "accent",
+          "name": "Accent",
+          "type": "color",
+          "default": "#D4643A"
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "caption-subtitle-wide",
+      "name": "Wide subtitle",
+      "category": "caption",
+      "aspect": "16:9",
+      "pair": "caption-subtitle",
+      "summary": "A subtitle sharpens in over the picture on a soft scrim, a short spectrum underline draws, and the speaker follows.",
+      "principles": [
+        "timing",
+        "staging",
+        "slow in and slow out",
+        "secondary action"
+      ],
+      "look": "montage",
+      "duration": 4,
+      "width": 1920,
+      "height": 1080,
+      "params": [
+        {
+          "key": "text",
+          "name": "Subtitle",
+          "type": "string",
+          "default": "We built Northwind for teams that ship."
+        },
+        {
+          "key": "speaker",
+          "name": "Speaker",
+          "type": "string",
+          "default": "Maya Chen · Founder, Northwind"
+        },
+        {
+          "key": "theme",
+          "name": "Ground",
+          "type": "enum",
+          "default": "night",
+          "options": [
+            "night",
+            "light",
+            "neon"
+          ]
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "caption-word",
+      "name": "Word captions",
+      "category": "caption",
+      "aspect": "9:16",
+      "summary": "A line opens into a picture window; below it the subtitles build word by word and each key word is swept in orange.",
+      "principles": [
+        "timing",
+        "staging",
+        "follow-through",
+        "slow in and slow out"
+      ],
+      "look": "editorial",
+      "duration": 5,
+      "width": 1080,
+      "height": 1920,
+      "params": [
+        {
+          "key": "text",
+          "name": "Caption",
+          "type": "string",
+          "default": "We built Northwind\nfor teams that ship\nwithout the busywork"
+        },
+        {
+          "key": "theme",
+          "name": "Theme",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "accent",
+          "name": "Accent",
+          "type": "color",
+          "default": "#D4643A"
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "chapter-title-wide",
+      "name": "Chapter title",
+      "category": "slides",
+      "aspect": "16:9",
+      "summary": "A falling comet leaves a thin spectrum line; a huge spectrum chapter number and the title sharpen in on either side.",
+      "principles": [
+        "staging",
+        "timing",
+        "overlapping action",
+        "slow in and slow out"
+      ],
+      "look": "montage",
+      "duration": 3.5,
+      "width": 1920,
+      "height": 1080,
+      "params": [
+        {
+          "key": "number",
+          "name": "Number",
+          "type": "string",
+          "default": "01"
+        },
+        {
+          "key": "title",
+          "name": "Title",
+          "type": "string",
+          "default": "Planning the quarter"
+        },
+        {
+          "key": "subtitle",
+          "name": "Subtitle",
+          "type": "string",
+          "default": "How three teams agree on goals in one afternoon"
+        },
+        {
+          "key": "theme",
+          "name": "Ground",
+          "type": "enum",
+          "default": "neon",
+          "options": [
+            "night",
+            "light",
+            "neon"
+          ]
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "click-zoom",
+      "name": "Click zoom",
+      "category": "screen",
+      "aspect": "9:16",
+      "summary": "A big cursor clicks a button in a dark product window, the camera pushes in on it and an orange label names it.",
+      "principles": [
+        "anticipation",
+        "squash and stretch",
+        "staging",
+        "slow in and slow out"
+      ],
+      "look": "editorial",
+      "duration": 4,
+      "width": 1080,
+      "height": 1920,
+      "params": [
+        {
+          "key": "label",
+          "name": "Label",
+          "type": "string",
+          "default": "Export in one click"
+        },
+        {
+          "key": "theme",
+          "name": "Theme",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "accent",
+          "name": "Accent",
+          "type": "color",
+          "default": "#D4643A"
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "cta-endcard",
+      "name": "Call to action",
+      "category": "end",
+      "aspect": "9:16",
+      "pair": "cta-endcard-wide",
+      "summary": "A paper sheet rises over the last picture; the call to action rises with a soft ring, and a search field types the name and is tapped.",
+      "principles": [
+        "staging",
+        "anticipation",
+        "follow-through",
+        "slow in and slow out"
+      ],
+      "look": "editorial",
+      "duration": 5,
+      "width": 1080,
+      "height": 1920,
+      "params": [
+        {
+          "key": "cta",
+          "name": "Call to action",
+          "type": "string",
+          "default": "Link in [bio]"
+        },
+        {
+          "key": "kicker",
+          "name": "Label",
+          "type": "string",
+          "default": "Try Northwind free"
+        },
+        {
+          "key": "or",
+          "name": "Search label",
+          "type": "string",
+          "default": "Or search"
+        },
+        {
+          "key": "search",
+          "name": "Search for",
+          "type": "string",
+          "default": "Northwind"
+        },
+        {
+          "key": "theme",
+          "name": "Theme",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "accent",
+          "name": "Accent",
+          "type": "color",
+          "default": "#D4643A"
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "cta-endcard-wide",
+      "name": "Website end card",
+      "category": "end",
+      "aspect": "16:9",
+      "pair": "cta-endcard",
+      "summary": "The headline sharpens in, a light arc draws a pill round the web address, and a cursor clicks the button beside a QR card.",
+      "principles": [
+        "anticipation",
+        "staging",
+        "arcs",
+        "follow-through"
+      ],
+      "look": "montage",
+      "duration": 4.5,
+      "width": 1920,
+      "height": 1080,
+      "params": [
+        {
+          "key": "headline",
+          "name": "Headline",
+          "type": "string",
+          "default": "Plan your next launch."
+        },
+        {
+          "key": "url",
+          "name": "Address",
+          "type": "string",
+          "default": "northwind.app"
+        },
+        {
+          "key": "button",
+          "name": "Button",
+          "type": "string",
+          "default": "Try it free"
+        },
+        {
+          "key": "theme",
+          "name": "Ground",
+          "type": "enum",
+          "default": "night",
+          "options": [
+            "night",
+            "light",
+            "neon"
+          ]
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "desktop-follow",
+      "name": "Desktop follow",
+      "category": "screen",
+      "aspect": "9:16",
+      "summary": "A window opens onto a wide desktop app; the camera follows the cursor and pushes in on each of two clicks.",
+      "principles": [
+        "staging",
+        "anticipation",
+        "slow in and slow out",
+        "follow-through"
+      ],
+      "look": "editorial",
+      "duration": 6,
+      "width": 1080,
+      "height": 1920,
+      "params": [
+        {
+          "key": "label",
+          "name": "Label",
+          "type": "string",
+          "default": "One click, [one report]"
+        },
+        {
+          "key": "theme",
+          "name": "Theme",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "accent",
+          "name": "Accent",
+          "type": "color",
+          "default": "#D4643A"
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "device-stack",
+      "name": "Device stack",
+      "category": "screen",
+      "aspect": "9:16",
+      "summary": "A flat laptop and a phone rise out of an orange rule in turn, both showing the same product counting up in step.",
+      "principles": [
+        "staging",
+        "overlapping action",
+        "slow in and slow out",
+        "follow-through"
+      ],
+      "look": "editorial",
+      "duration": 5,
+      "width": 1080,
+      "height": 1920,
+      "params": [
+        {
+          "key": "title",
+          "name": "Title",
+          "type": "string",
+          "default": "Desktop and [mobile]"
+        },
+        {
+          "key": "detail",
+          "name": "Detail",
+          "type": "string",
+          "default": "One account, every screen."
+        },
+        {
+          "key": "theme",
+          "name": "Theme",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "accent",
+          "name": "Accent",
+          "type": "color",
+          "default": "#D4643A"
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "feature-grid-wide",
+      "name": "Feature grid",
+      "category": "explain",
+      "aspect": "16:9",
+      "summary": "Quiet glass cards rise into a grid, then a comet runs around each in turn and lights it up in the spectrum.",
+      "principles": [
+        "staging",
+        "timing",
+        "overlapping action",
+        "secondary action"
+      ],
+      "look": "montage",
+      "duration": 5.5,
+      "width": 1920,
+      "height": 1080,
+      "params": [
+        {
+          "key": "title",
+          "name": "Headline",
+          "type": "string",
+          "default": "Everything your [week] needs."
+        },
+        {
+          "key": "features",
+          "name": "Features",
+          "type": "string",
+          "default": "Shared plans: One calm view of the week\nLive reports: Numbers that update themselves\nGoals: Progress the whole team can see\nTeam spaces: Every project in one place\nGentle alerts: Only what needs you today\nInsights: Patterns found for you"
+        },
+        {
+          "key": "theme",
+          "name": "Ground",
+          "type": "enum",
+          "default": "night",
+          "options": [
+            "night",
+            "light",
+            "neon"
+          ]
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "growth-bars-wide",
+      "name": "Growth bars",
+      "category": "data",
+      "aspect": "16:9",
+      "summary": "Bars rise one by one in soft spectrum gradients, then a comet runs along the trend and leaves a point at the last value.",
+      "principles": [
+        "staging",
+        "overlapping action",
+        "follow-through",
+        "arcs"
+      ],
+      "look": "montage",
+      "duration": 5,
+      "width": 1920,
+      "height": 1080,
+      "params": [
+        {
+          "key": "title",
+          "name": "Headline",
+          "type": "string",
+          "default": "Revenue, three times in a year"
+        },
+        {
+          "key": "theme",
+          "name": "Ground",
+          "type": "enum",
+          "default": "night",
+          "options": [
+            "night",
+            "light",
+            "neon"
+          ]
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "hook-impact",
+      "name": "Impact headline",
+      "category": "hook",
+      "aspect": "9:16",
+      "summary": "The page opens in orange, a quote mark drops and three tall lines rise letter by letter; one word is underlined.",
+      "principles": [
+        "anticipation",
+        "staging",
+        "follow-through",
+        "slow in and slow out"
+      ],
+      "look": "editorial",
+      "duration": 4,
+      "width": 1080,
+      "height": 1920,
+      "params": [
+        {
+          "key": "text",
+          "name": "Headline",
+          "type": "string",
+          "default": "Your product\ndeserves\nto be [seen.]"
+        },
+        {
+          "key": "kicker",
+          "name": "Header left",
+          "type": "string",
+          "default": "Launch notes"
+        },
+        {
+          "key": "label",
+          "name": "Header right",
+          "type": "string",
+          "default": "Why it matters"
+        },
+        {
+          "key": "brand",
+          "name": "Footer brand",
+          "type": "string",
+          "default": "Northwind · Studio"
+        },
+        {
+          "key": "more",
+          "name": "Footer link",
+          "type": "string",
+          "default": "See more"
+        },
+        {
+          "key": "theme",
+          "name": "Theme",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "accent",
+          "name": "Accent",
+          "type": "color",
+          "default": "#D4643A"
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "hook-number",
+      "name": "Number hook",
+      "category": "hook",
+      "aspect": "9:16",
+      "summary": "One huge figure rolls into place digit by digit like an odometer, its unit rises in orange and a caption follows.",
+      "principles": [
+        "anticipation",
+        "slow in and slow out",
+        "follow-through",
+        "staging"
+      ],
+      "look": "editorial",
+      "duration": 3.5,
+      "width": 1080,
+      "height": 1920,
+      "params": [
+        {
+          "key": "number",
+          "name": "Number",
+          "type": "string",
+          "default": "3"
+        },
+        {
+          "key": "unit",
+          "name": "Unit",
+          "type": "string",
+          "default": "MIN"
+        },
+        {
+          "key": "caption",
+          "name": "Caption",
+          "type": "string",
+          "default": "From link to launch film"
+        },
+        {
+          "key": "kicker",
+          "name": "Header left",
+          "type": "string",
+          "default": "Launch notes"
+        },
+        {
+          "key": "brand",
+          "name": "Footer brand",
+          "type": "string",
+          "default": "Northwind · Studio"
+        },
+        {
+          "key": "theme",
+          "name": "Theme",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "accent",
+          "name": "Accent",
+          "type": "color",
+          "default": "#D4643A"
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "hook-question",
+      "name": "Question hook",
+      "category": "hook",
+      "aspect": "9:16",
+      "summary": "A question rises in tall lines, an orange block sweeps the key words, and a huge question mark rises into place beside it.",
+      "principles": [
+        "anticipation",
+        "squash and stretch",
+        "staging",
+        "follow-through"
+      ],
+      "look": "editorial",
+      "duration": 3.5,
+      "width": 1080,
+      "height": 1920,
+      "params": [
+        {
+          "key": "text",
+          "name": "Question",
+          "type": "string",
+          "default": "STILL EDITING\nVIDEOS\n[BY HAND]?"
+        },
+        {
+          "key": "kicker",
+          "name": "Header left",
+          "type": "string",
+          "default": "Quick question"
+        },
+        {
+          "key": "label",
+          "name": "Header right",
+          "type": "string",
+          "default": "For product teams"
+        },
+        {
+          "key": "brand",
+          "name": "Footer brand",
+          "type": "string",
+          "default": "Northwind · Studio"
+        },
+        {
+          "key": "more",
+          "name": "Footer link",
+          "type": "string",
+          "default": "See more"
+        },
+        {
+          "key": "theme",
+          "name": "Theme",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "accent",
+          "name": "Accent",
+          "type": "color",
+          "default": "#D4643A"
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "laptop-frame-wide",
+      "name": "Laptop",
+      "category": "screen",
+      "aspect": "16:9",
+      "summary": "A minimal laptop rises, its lid swings open on the hinge and the screen lights from a glow into the product, beside a kinetic title.",
+      "principles": [
+        "anticipation",
+        "arcs",
+        "overlapping action",
+        "staging"
+      ],
+      "look": "montage",
+      "duration": 5,
+      "width": 1920,
+      "height": 1080,
+      "params": [
+        {
+          "key": "title",
+          "name": "Title",
+          "type": "string",
+          "default": "Your week, in one view"
+        },
+        {
+          "key": "theme",
+          "name": "Ground",
+          "type": "enum",
+          "default": "night",
+          "options": [
+            "night",
+            "light",
+            "neon"
+          ]
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "logo-tagline",
+      "name": "Logo and tagline",
+      "category": "end",
+      "aspect": "9:16",
+      "pair": "logo-tagline-wide",
+      "summary": "The mark builds stroke by stroke, the wordmark opens out of its centre as its spacing closes, and a tagline rises under a rule.",
+      "principles": [
+        "staging",
+        "anticipation",
+        "follow-through",
+        "slow in and slow out"
+      ],
+      "look": "editorial",
+      "duration": 5,
+      "width": 1080,
+      "height": 1920,
+      "params": [
+        {
+          "key": "brand",
+          "name": "Brand",
+          "type": "string",
+          "default": "Northwind"
+        },
+        {
+          "key": "tagline",
+          "name": "Tagline",
+          "type": "string",
+          "default": "Plan less. [Ship more.]"
+        },
+        {
+          "key": "link",
+          "name": "Link",
+          "type": "string",
+          "default": "northwind.app"
+        },
+        {
+          "key": "theme",
+          "name": "Theme",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "accent",
+          "name": "Accent",
+          "type": "color",
+          "default": "#D4643A"
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "logo-tagline-wide",
+      "name": "Logo and tagline",
+      "category": "end",
+      "aspect": "16:9",
+      "pair": "logo-tagline",
+      "summary": "A point of light glides in and traces the mark, the stroke fills, the wordmark rises in letter by letter and the tagline sharpens below.",
+      "principles": [
+        "follow-through",
+        "arcs",
+        "staging",
+        "anticipation"
+      ],
+      "look": "montage",
+      "duration": 4,
+      "width": 1920,
+      "height": 1080,
+      "params": [
+        {
+          "key": "brand",
+          "name": "Brand",
+          "type": "string",
+          "default": "Northwind"
+        },
+        {
+          "key": "tagline",
+          "name": "Tagline",
+          "type": "string",
+          "default": "Plan less. Ship more."
+        },
+        {
+          "key": "theme",
+          "name": "Ground",
+          "type": "enum",
+          "default": "night",
+          "options": [
+            "night",
+            "light",
+            "neon"
+          ]
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "logo-wall-wide",
+      "name": "Logo wall",
+      "category": "proof",
+      "aspect": "16:9",
+      "summary": "Partner names as glass chips with coloured dots float out of a soft light and settle into a loose grid under the headline.",
+      "principles": [
+        "staging",
+        "overlapping action",
+        "slow in and slow out",
+        "appeal"
+      ],
+      "look": "montage",
+      "duration": 4,
+      "width": 1920,
+      "height": 1080,
+      "params": [
+        {
+          "key": "title",
+          "name": "Headline",
+          "type": "string",
+          "default": "Trusted by 1,200 teams"
+        },
+        {
+          "key": "theme",
+          "name": "Ground",
+          "type": "enum",
+          "default": "night",
+          "options": [
+            "night",
+            "light",
+            "neon"
+          ]
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "multi-window-wide",
+      "name": "Multi-window",
+      "category": "screen",
+      "aspect": "16:9",
+      "summary": "Three windows of one board stand in depth; a card moves in the first and a comet of light carries the change to the others in turn.",
+      "principles": [
+        "overlapping action",
+        "follow-through",
+        "arcs",
+        "staging"
+      ],
+      "look": "montage",
+      "duration": 5,
+      "width": 1920,
+      "height": 1080,
+      "params": [
+        {
+          "key": "title",
+          "name": "Title",
+          "type": "string",
+          "default": "Everyone sees it at once"
+        },
+        {
+          "key": "theme",
+          "name": "Ground",
+          "type": "enum",
+          "default": "night",
+          "options": [
+            "night",
+            "light",
+            "neon"
+          ]
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "name-lower-wide",
+      "name": "Wide lower third",
+      "category": "caption",
+      "aspect": "16:9",
+      "summary": "A comet draws a line, the name sharpens in above it as the light passes, the role follows; it exits into a dot.",
+      "principles": [
+        "follow-through",
+        "staging",
+        "timing",
+        "secondary action"
+      ],
+      "look": "montage",
+      "duration": 4,
+      "width": 1920,
+      "height": 1080,
+      "params": [
+        {
+          "key": "name",
+          "name": "Name",
+          "type": "string",
+          "default": "Maya Chen"
+        },
+        {
+          "key": "role",
+          "name": "Role",
+          "type": "string",
+          "default": "Founder, Northwind"
+        },
+        {
+          "key": "theme",
+          "name": "Ground",
+          "type": "enum",
+          "default": "night",
+          "options": [
+            "night",
+            "light",
+            "neon"
+          ]
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "phone-recording",
+      "name": "Phone recording",
+      "category": "screen",
+      "aspect": "9:16",
+      "summary": "A flat black phone rises out of an orange rule under a tall title, and a touch checks off one task on its screen.",
+      "principles": [
+        "staging",
+        "anticipation",
+        "follow-through",
+        "slow in and slow out"
+      ],
+      "look": "editorial",
+      "duration": 5,
+      "width": 1080,
+      "height": 1920,
+      "params": [
+        {
+          "key": "title",
+          "name": "Title",
+          "type": "string",
+          "default": "See it in action"
+        },
+        {
+          "key": "theme",
+          "name": "Theme",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "accent",
+          "name": "Accent",
+          "type": "color",
+          "default": "#D4643A"
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "product-hero-wide",
+      "name": "Product hero",
+      "category": "hook",
+      "aspect": "16:9",
+      "summary": "The name sharpens out of a spectrum blur, two pills land, and the product window swings in on a tilted plane.",
+      "principles": [
+        "staging",
+        "overlapping action",
+        "slow in and slow out",
+        "appeal"
+      ],
+      "look": "montage",
+      "duration": 5,
+      "width": 1920,
+      "height": 1080,
+      "params": [
+        {
+          "key": "name",
+          "name": "Product name",
+          "type": "string",
+          "default": "Northwind"
+        },
+        {
+          "key": "tagline",
+          "name": "Tagline",
+          "type": "string",
+          "default": "Your whole week in one calm view."
+        },
+        {
+          "key": "kicker",
+          "name": "Kicker",
+          "type": "string",
+          "default": "New · Version 2"
+        },
+        {
+          "key": "primary",
+          "name": "Primary button",
+          "type": "string",
+          "default": "Start free"
+        },
+        {
+          "key": "secondary",
+          "name": "Secondary button",
+          "type": "string",
+          "default": "Watch the film"
+        },
+        {
+          "key": "theme",
+          "name": "Ground",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "night",
+            "light",
+            "neon"
+          ]
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "push-transition",
+      "name": "Vertical push",
+      "category": "transition",
+      "aspect": "9:16",
+      "pair": "push-transition-wide",
+      "summary": "The next picture pushes the last one up out of frame, with a page gap and an orange leading edge between them; its title rises in.",
+      "principles": [
+        "anticipation",
+        "follow-through",
+        "overlapping action",
+        "slow in and slow out"
+      ],
+      "look": "editorial",
+      "duration": 2.6,
+      "width": 1080,
+      "height": 1920,
+      "params": [
+        {
+          "key": "from",
+          "name": "From title",
+          "type": "string",
+          "default": "Plan the sprint"
+        },
+        {
+          "key": "to",
+          "name": "To title",
+          "type": "string",
+          "default": "Ship on Friday"
+        },
+        {
+          "key": "theme",
+          "name": "Theme",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "accent",
+          "name": "Accent",
+          "type": "color",
+          "default": "#D4643A"
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "push-transition-wide",
+      "name": "Push transition",
+      "category": "transition",
+      "aspect": "16:9",
+      "pair": "push-transition",
+      "summary": "An edge of spectrum light wipes right to left: the old picture is pushed away, the new one slides in and holds.",
+      "principles": [
+        "timing",
+        "slow in and slow out",
+        "overlapping action",
+        "staging"
+      ],
+      "look": "montage",
+      "duration": 2.4,
+      "width": 1920,
+      "height": 1080,
+      "params": [
+        {
+          "key": "from",
+          "name": "Outgoing title",
+          "type": "string",
+          "default": "This week at a glance"
+        },
+        {
+          "key": "to",
+          "name": "Incoming title",
+          "type": "string",
+          "default": "Reports that [write themselves]."
+        },
+        {
+          "key": "theme",
+          "name": "Ground",
+          "type": "enum",
+          "default": "night",
+          "options": [
+            "night",
+            "light",
+            "neon"
+          ]
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "quote-wide",
+      "name": "Quote pill",
+      "category": "slides",
+      "aspect": "16:9",
+      "summary": "A light arc draws a wide neon pill, the quote types itself inside, and the attribution sharpens in below.",
+      "principles": [
+        "staging",
+        "arcs",
+        "timing",
+        "anticipation"
+      ],
+      "look": "montage",
+      "duration": 5.5,
+      "width": 1920,
+      "height": 1080,
+      "params": [
+        {
+          "key": "quote",
+          "name": "Quote",
+          "type": "string",
+          "default": "The best plan is the one your whole team can see."
+        },
+        {
+          "key": "author",
+          "name": "Author",
+          "type": "string",
+          "default": "Maya Chen, Northwind"
+        },
+        {
+          "key": "theme",
+          "name": "Ground",
+          "type": "enum",
+          "default": "neon",
+          "options": [
+            "night",
+            "light",
+            "neon"
+          ]
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "review-cards",
+      "name": "Review carousel",
+      "category": "proof",
+      "aspect": "9:16",
+      "summary": "Three reviews swipe past like a carousel, each with a big orange quote mark, the quote, a rule and the reviewer.",
+      "principles": [
+        "staging",
+        "follow-through",
+        "overlapping action",
+        "slow in and slow out"
+      ],
+      "look": "editorial",
+      "duration": 6.5,
+      "width": 1080,
+      "height": 1920,
+      "params": [
+        {
+          "key": "heading",
+          "name": "Headline",
+          "type": "string",
+          "default": "What teams say"
+        },
+        {
+          "key": "reviews",
+          "name": "Reviews (quote | name | role)",
+          "type": "string",
+          "default": "We cut weekly planning from two hours to twenty minutes. | Priya Nair | Head of Operations, Fernhill\nEveryone sees the same plan now. Our stand-ups got shorter overnight. | Tom Okafor | Engineering Lead, Brightline\nThe first tool our whole team opened without being asked. | Lena Vogel | Product Manager, Harbor & Co."
+        },
+        {
+          "key": "kicker",
+          "name": "Header left",
+          "type": "string",
+          "default": "Reviews"
+        },
+        {
+          "key": "label",
+          "name": "Header right",
+          "type": "string",
+          "default": "Northwind"
+        },
+        {
+          "key": "brand",
+          "name": "Footer brand",
+          "type": "string",
+          "default": "Northwind · Studio"
+        },
+        {
+          "key": "theme",
+          "name": "Theme",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "accent",
+          "name": "Accent",
+          "type": "color",
+          "default": "#D4643A"
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "stat-count",
+      "name": "Numbers table",
+      "category": "data",
+      "aspect": "9:16",
+      "pair": "stat-count-wide",
+      "summary": "Three figures count up in an editorial table, each row drawn in under a thin rule with its label in caps.",
+      "principles": [
+        "timing",
+        "slow in and slow out",
+        "staging",
+        "overlapping action"
+      ],
+      "look": "editorial",
+      "duration": 4.5,
+      "width": 1080,
+      "height": 1920,
+      "params": [
+        {
+          "key": "title",
+          "name": "Headline",
+          "type": "string",
+          "default": "The numbers so far"
+        },
+        {
+          "key": "stats",
+          "name": "Figures (value | label)",
+          "type": "string",
+          "default": "12,480 | Teams\n4.9/5 | Average rating\n3 MIN | To first film"
+        },
+        {
+          "key": "kicker",
+          "name": "Header left",
+          "type": "string",
+          "default": "Launch notes"
+        },
+        {
+          "key": "label",
+          "name": "Header right",
+          "type": "string",
+          "default": "Northwind"
+        },
+        {
+          "key": "brand",
+          "name": "Footer brand",
+          "type": "string",
+          "default": "Northwind · Studio"
+        },
+        {
+          "key": "theme",
+          "name": "Theme",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "accent",
+          "name": "Accent",
+          "type": "color",
+          "default": "#D4643A"
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "stat-count-wide",
+      "name": "Wide numbers",
+      "category": "data",
+      "aspect": "16:9",
+      "pair": "stat-count",
+      "summary": "Three numbers count up in a row in kinetic type, each landing on a short spectrum line with its label.",
+      "principles": [
+        "timing",
+        "staging",
+        "overlapping action",
+        "slow in and slow out"
+      ],
+      "look": "montage",
+      "duration": 4.5,
+      "width": 1920,
+      "height": 1080,
+      "params": [
+        {
+          "key": "title",
+          "name": "Headline",
+          "type": "string",
+          "default": "The numbers so far"
+        },
+        {
+          "key": "stats",
+          "name": "Figures (value | label)",
+          "type": "string",
+          "default": "12,480 | teams\n4.9 | average rating\n3 min | to first film"
+        },
+        {
+          "key": "theme",
+          "name": "Ground",
+          "type": "enum",
+          "default": "night",
+          "options": [
+            "night",
+            "light",
+            "neon"
+          ]
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "terminal-wide",
+      "name": "Terminal",
+      "category": "screen",
+      "aspect": "16:9",
+      "summary": "A light traces a terminal window into a neon rim; a command types, output lines tick off and the success line lands in the spectrum.",
+      "principles": [
+        "timing",
+        "staging",
+        "follow-through",
+        "secondary action"
+      ],
+      "look": "montage",
+      "duration": 5,
+      "width": 1920,
+      "height": 1080,
+      "params": [
+        {
+          "key": "command",
+          "name": "Command",
+          "type": "string",
+          "default": "npx northwind init"
+        },
+        {
+          "key": "theme",
+          "name": "Ground",
+          "type": "enum",
+          "default": "neon",
+          "options": [
+            "night",
+            "light",
+            "neon"
+          ]
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "three-steps",
+      "name": "Three steps",
+      "category": "explain",
+      "aspect": "9:16",
+      "summary": "A line opens into a window and three step cards swipe through it like a carousel, each with its title above.",
+      "principles": [
+        "staging",
+        "follow-through",
+        "overlapping action",
+        "slow in and slow out"
+      ],
+      "look": "editorial",
+      "duration": 7,
+      "width": 1080,
+      "height": 1920,
+      "params": [
+        {
+          "key": "kicker",
+          "name": "Band label",
+          "type": "string",
+          "default": "How it works"
+        },
+        {
+          "key": "step1",
+          "name": "Step 1",
+          "type": "string",
+          "default": "Paste a link"
+        },
+        {
+          "key": "step2",
+          "name": "Step 2",
+          "type": "string",
+          "default": "Pick a style"
+        },
+        {
+          "key": "step3",
+          "name": "Step 3",
+          "type": "string",
+          "default": "Export the film"
+        },
+        {
+          "key": "details",
+          "name": "Details (one per line)",
+          "type": "string",
+          "default": "Drop in your product page.\nChoose the look and the pace.\nMP4, ready to post."
+        },
+        {
+          "key": "hint",
+          "name": "Swipe hint",
+          "type": "string",
+          "default": "Swipe for the next step"
+        },
+        {
+          "key": "theme",
+          "name": "Theme",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "accent",
+          "name": "Accent",
+          "type": "color",
+          "default": "#D4643A"
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "title-wide",
+      "name": "Wide headline",
+      "category": "hook",
+      "aspect": "16:9",
+      "summary": "A comet of light runs in under the headline and writes its second line as it passes, then rests as a point.",
+      "principles": [
+        "follow-through",
+        "arcs",
+        "staging",
+        "secondary action"
+      ],
+      "look": "montage",
+      "duration": 5,
+      "width": 1920,
+      "height": 1080,
+      "params": [
+        {
+          "key": "line1",
+          "name": "Line 1",
+          "type": "string",
+          "default": "Every product deserves"
+        },
+        {
+          "key": "line2",
+          "name": "Line 2",
+          "type": "string",
+          "default": "a [launch film]."
+        },
+        {
+          "key": "eyebrow",
+          "name": "Eyebrow",
+          "type": "string",
+          "default": "Northwind Studio"
+        },
+        {
+          "key": "theme",
+          "name": "Ground",
+          "type": "enum",
+          "default": "night",
+          "options": [
+            "night",
+            "light",
+            "neon"
+          ]
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "type-input",
+      "name": "Typed input",
+      "category": "screen",
+      "aspect": "9:16",
+      "summary": "A flat input box draws itself, a query types behind an orange caret, send presses and three results rise below.",
+      "principles": [
+        "timing",
+        "anticipation",
+        "staging",
+        "follow-through"
+      ],
+      "look": "editorial",
+      "duration": 4.5,
+      "width": 1080,
+      "height": 1920,
+      "params": [
+        {
+          "key": "query",
+          "name": "Query",
+          "type": "string",
+          "default": "Make a 30-second launch film for Northwind"
+        },
+        {
+          "key": "kicker",
+          "name": "Label",
+          "type": "string",
+          "default": "Ask Northwind"
+        },
+        {
+          "key": "theme",
+          "name": "Theme",
+          "type": "enum",
+          "default": "light",
+          "options": [
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "accent",
+          "name": "Accent",
+          "type": "color",
+          "default": "#D4643A"
+        },
+        {
+          "key": "safeGuide",
+          "name": "Safe-area guide",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    }
+  ]
+}

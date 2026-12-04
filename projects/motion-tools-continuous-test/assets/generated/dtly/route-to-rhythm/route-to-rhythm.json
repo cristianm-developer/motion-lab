@@ -1,0 +1,1733 @@
+{
+  "dtly": 1,
+  "name": "Route to Rhythm — segment 3",
+  "root": "main",
+  "comps": [
+    {
+      "id": "main",
+      "name": "Main",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration": 2.4,
+      "background": "#0D1933",
+      "layers": [
+        {
+          "type": "text",
+          "id": "rhythm-word",
+          "name": "RITMO — route becomes type",
+          "text": "RITMO",
+          "inPoint": 0.34,
+          "outPoint": 2.18,
+          "size": 276,
+          "weight": 800,
+          "fontFamily": "Baloo 2",
+          "color": "#F2E5CB",
+          "align": "center",
+          "maxWidth": 1420,
+          "transform": {
+            "position": [
+              960,
+              535
+            ],
+            "scale": {
+              "keyframes": [
+                {
+                  "t": 0.34,
+                  "v": [
+                    84,
+                    84
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 0.98,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "easyEase"
+                },
+                {
+                  "t": 1.38,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "easyEase"
+                },
+                {
+                  "t": 2.18,
+                  "v": [
+                    82,
+                    82
+                  ],
+                  "ease": "easeIn"
+                }
+              ]
+            }
+          },
+          "animators": [
+            {
+              "unit": "grapheme",
+              "stagger": 0.105,
+              "duration": 0.38,
+              "delay": 0.02,
+              "ease": "expoOut",
+              "from": {
+                "opacity": 0,
+                "x": -42,
+                "y": 72,
+                "scale": 56,
+                "rotation": -12
+              }
+            },
+            {
+              "unit": "grapheme",
+              "mode": "out",
+              "order": "ascending",
+              "stagger": 0.075,
+              "duration": 0.28,
+              "delay": 0.02,
+              "ease": "easeIn",
+              "from": {
+                "opacity": 0,
+                "x": 75,
+                "y": -46,
+                "scale": 42,
+                "rotation": 18
+              }
+            }
+          ]
+        },
+        {
+          "type": "shape",
+          "name": "spark-core",
+          "shape": "path",
+          "path": "M-715 -59 C-710.58 -59 -707 -55.42 -707 -51 C-707 -46.58 -710.58 -43 -715 -43 C-719.42 -43 -723 -46.58 -723 -51 C-723 -55.42 -719.42 -59 -715 -59 Z",
+          "parent": "route-to-rhythm",
+          "transform": {
+            "anchor": [
+              0,
+              0
+            ],
+            "position": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "v": [
+                    0,
+                    0
+                  ],
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.4,
+                  "v": [
+                    95,
+                    6
+                  ],
+                  "ease": "easyEase"
+                },
+                {
+                  "t": 0.8,
+                  "v": [
+                    319,
+                    121
+                  ],
+                  "ease": "easyEase"
+                },
+                {
+                  "t": 1.2,
+                  "v": [
+                    599,
+                    3
+                  ],
+                  "ease": "easyEase"
+                },
+                {
+                  "t": 1.6,
+                  "v": [
+                    893,
+                    111
+                  ],
+                  "ease": "easyEase"
+                },
+                {
+                  "t": 2,
+                  "v": [
+                    1186,
+                    -9
+                  ],
+                  "ease": "easyEase"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    1570,
+                    55
+                  ],
+                  "ease": "linear"
+                }
+              ]
+            }
+          },
+          "fill": "#FFF0C7",
+          "id": "spark-core",
+          "inPoint": 0,
+          "outPoint": 2.4
+        },
+        {
+          "type": "shape",
+          "name": "spark-middle",
+          "shape": "path",
+          "path": "M-715 -68 C-705.61 -68 -698 -60.39 -698 -51 C-698 -41.61 -705.61 -34 -715 -34 C-724.39 -34 -732 -41.61 -732 -51 C-732 -60.39 -724.39 -68 -715 -68 Z",
+          "parent": "route-to-rhythm",
+          "transform": {
+            "anchor": [
+              0,
+              0
+            ],
+            "position": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "v": [
+                    0,
+                    0
+                  ],
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.4,
+                  "v": [
+                    95,
+                    6
+                  ],
+                  "ease": "easyEase"
+                },
+                {
+                  "t": 0.8,
+                  "v": [
+                    319,
+                    121
+                  ],
+                  "ease": "easyEase"
+                },
+                {
+                  "t": 1.2,
+                  "v": [
+                    599,
+                    3
+                  ],
+                  "ease": "easyEase"
+                },
+                {
+                  "t": 1.6,
+                  "v": [
+                    893,
+                    111
+                  ],
+                  "ease": "easyEase"
+                },
+                {
+                  "t": 2,
+                  "v": [
+                    1186,
+                    -9
+                  ],
+                  "ease": "easyEase"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    1570,
+                    55
+                  ],
+                  "ease": "linear"
+                }
+              ]
+            }
+          },
+          "fill": "rgba(245,190,75,0.3200)",
+          "id": "spark-middle",
+          "inPoint": 0,
+          "outPoint": 2.4
+        },
+        {
+          "type": "shape",
+          "name": "spark-halo",
+          "shape": "path",
+          "path": "M-715 -89 C-694.01 -89 -677 -71.99 -677 -51 C-677 -30.01 -694.01 -13 -715 -13 C-735.99 -13 -753 -30.01 -753 -51 C-753 -71.99 -735.99 -89 -715 -89 Z",
+          "parent": "route-to-rhythm",
+          "transform": {
+            "anchor": [
+              0,
+              0
+            ],
+            "position": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "v": [
+                    0,
+                    0
+                  ],
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.4,
+                  "v": [
+                    95,
+                    6
+                  ],
+                  "ease": "easyEase"
+                },
+                {
+                  "t": 0.8,
+                  "v": [
+                    319,
+                    121
+                  ],
+                  "ease": "easyEase"
+                },
+                {
+                  "t": 1.2,
+                  "v": [
+                    599,
+                    3
+                  ],
+                  "ease": "easyEase"
+                },
+                {
+                  "t": 1.6,
+                  "v": [
+                    893,
+                    111
+                  ],
+                  "ease": "easyEase"
+                },
+                {
+                  "t": 2,
+                  "v": [
+                    1186,
+                    -9
+                  ],
+                  "ease": "easyEase"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    1570,
+                    55
+                  ],
+                  "ease": "linear"
+                }
+              ]
+            }
+          },
+          "fill": "rgba(245,190,75,0.1200)",
+          "id": "spark-halo",
+          "inPoint": 0,
+          "outPoint": 2.4
+        },
+        {
+          "type": "shape",
+          "name": "paper shard 12",
+          "shape": "path",
+          "path": "M548 31 L598 20 L570 65 Z",
+          "parent": "route-to-rhythm",
+          "transform": {
+            "anchor": [
+              0,
+              0
+            ],
+            "position": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    0,
+                    0
+                  ],
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.46,
+                  "v": [
+                    37.92,
+                    22.56
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    158,
+                    94
+                  ],
+                  "ease": "easyEase"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.39,
+                  "v": 100,
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": 100,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "scale": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    8,
+                    8
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 1.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "backOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "linear"
+                }
+              ]
+            },
+            "rotation": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.4,
+                  "v": -28,
+                  "ease": "easyEase"
+                }
+              ]
+            }
+          },
+          "fill": "#F5BE4B",
+          "id": "fragment-12",
+          "inPoint": 1.12,
+          "outPoint": 2.4
+        },
+        {
+          "type": "shape",
+          "name": "paper shard 11",
+          "shape": "path",
+          "path": "M520 13 L566 -13 L557 41 Z",
+          "parent": "route-to-rhythm",
+          "transform": {
+            "anchor": [
+              0,
+              0
+            ],
+            "position": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    0,
+                    0
+                  ],
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.46,
+                  "v": [
+                    19.68,
+                    30.72
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    82,
+                    128
+                  ],
+                  "ease": "easyEase"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.39,
+                  "v": 100,
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": 100,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "scale": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    8,
+                    8
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 1.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "backOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "linear"
+                }
+              ]
+            },
+            "rotation": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.4,
+                  "v": 34,
+                  "ease": "easyEase"
+                }
+              ]
+            }
+          },
+          "fill": "#55B9BE",
+          "id": "fragment-11",
+          "inPoint": 1.12,
+          "outPoint": 2.4
+        },
+        {
+          "type": "shape",
+          "name": "paper shard 10",
+          "shape": "path",
+          "path": "M385 -79 L437 -92 L416 -46 Z",
+          "parent": "route-to-rhythm",
+          "transform": {
+            "anchor": [
+              0,
+              0
+            ],
+            "position": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    0,
+                    0
+                  ],
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.46,
+                  "v": [
+                    44.64,
+                    -6.24
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    186,
+                    -26
+                  ],
+                  "ease": "easyEase"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.39,
+                  "v": 100,
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": 100,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "scale": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    8,
+                    8
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 1.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "backOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "linear"
+                }
+              ]
+            },
+            "rotation": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.4,
+                  "v": -41,
+                  "ease": "easyEase"
+                }
+              ]
+            }
+          },
+          "fill": "#F2E5CB",
+          "id": "fragment-10",
+          "inPoint": 1.12,
+          "outPoint": 2.4
+        },
+        {
+          "type": "shape",
+          "name": "paper shard 09",
+          "shape": "path",
+          "path": "M354 -105 L400 -127 L387 -73 Z",
+          "parent": "route-to-rhythm",
+          "transform": {
+            "anchor": [
+              0,
+              0
+            ],
+            "position": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    0,
+                    0
+                  ],
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.46,
+                  "v": [
+                    27.599999999999998,
+                    -35.519999999999996
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    115,
+                    -148
+                  ],
+                  "ease": "easyEase"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.39,
+                  "v": 100,
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": 100,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "scale": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    8,
+                    8
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 1.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "backOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "linear"
+                }
+              ]
+            },
+            "rotation": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.4,
+                  "v": 22,
+                  "ease": "easyEase"
+                }
+              ]
+            }
+          },
+          "fill": "#E0644F",
+          "id": "fragment-09",
+          "inPoint": 1.12,
+          "outPoint": 2.4
+        },
+        {
+          "type": "shape",
+          "name": "paper shard 08",
+          "shape": "path",
+          "path": "M179 -23 L229 -39 L208 8 Z",
+          "parent": "route-to-rhythm",
+          "transform": {
+            "anchor": [
+              0,
+              0
+            ],
+            "position": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    0,
+                    0
+                  ],
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.46,
+                  "v": [
+                    45.12,
+                    12.48
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    188,
+                    52
+                  ],
+                  "ease": "easyEase"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.39,
+                  "v": 100,
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": 100,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "scale": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    8,
+                    8
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 1.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "backOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "linear"
+                }
+              ]
+            },
+            "rotation": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.4,
+                  "v": -33,
+                  "ease": "easyEase"
+                }
+              ]
+            }
+          },
+          "fill": "#55B9BE",
+          "id": "fragment-08",
+          "inPoint": 1.12,
+          "outPoint": 2.4
+        },
+        {
+          "type": "shape",
+          "name": "paper shard 07",
+          "shape": "path",
+          "path": "M155 -49 L204 -92 L208 -32 Z",
+          "parent": "route-to-rhythm",
+          "transform": {
+            "anchor": [
+              0,
+              0
+            ],
+            "position": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    0,
+                    0
+                  ],
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.46,
+                  "v": [
+                    36.96,
+                    -18.24
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    154,
+                    -76
+                  ],
+                  "ease": "easyEase"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.39,
+                  "v": 100,
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": 100,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "scale": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    8,
+                    8
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 1.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "backOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "linear"
+                }
+              ]
+            },
+            "rotation": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.4,
+                  "v": 44,
+                  "ease": "easyEase"
+                }
+              ]
+            }
+          },
+          "fill": "#F5BE4B",
+          "id": "fragment-07",
+          "inPoint": 1.12,
+          "outPoint": 2.4
+        },
+        {
+          "type": "shape",
+          "name": "paper shard 06",
+          "shape": "path",
+          "path": "M-34 -85 L20 -109 L2 -56 Z",
+          "parent": "route-to-rhythm",
+          "transform": {
+            "anchor": [
+              0,
+              0
+            ],
+            "position": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    0,
+                    0
+                  ],
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.46,
+                  "v": [
+                    27.36,
+                    -24.72
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    114,
+                    -103
+                  ],
+                  "ease": "easyEase"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.39,
+                  "v": 100,
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": 100,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "scale": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    8,
+                    8
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 1.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "backOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "linear"
+                }
+              ]
+            },
+            "rotation": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.4,
+                  "v": 27,
+                  "ease": "easyEase"
+                }
+              ]
+            }
+          },
+          "fill": "#E0644F",
+          "id": "fragment-06",
+          "inPoint": 1.12,
+          "outPoint": 2.4
+        },
+        {
+          "type": "shape",
+          "name": "paper shard 05",
+          "shape": "path",
+          "path": "M-66 -122 L-19 -92 L-71 -74 Z",
+          "parent": "route-to-rhythm",
+          "transform": {
+            "anchor": [
+              0,
+              0
+            ],
+            "position": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    0,
+                    0
+                  ],
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.46,
+                  "v": [
+                    10.559999999999999,
+                    -34.08
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    44,
+                    -142
+                  ],
+                  "ease": "easyEase"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.39,
+                  "v": 100,
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": 100,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "scale": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    8,
+                    8
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 1.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "backOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "linear"
+                }
+              ]
+            },
+            "rotation": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.4,
+                  "v": -38,
+                  "ease": "easyEase"
+                }
+              ]
+            }
+          },
+          "fill": "#F2E5CB",
+          "id": "fragment-05",
+          "inPoint": 1.12,
+          "outPoint": 2.4
+        },
+        {
+          "type": "shape",
+          "name": "paper shard 04",
+          "shape": "path",
+          "path": "M-262 -36 L-222 -54 L-243 -10 Z",
+          "parent": "route-to-rhythm",
+          "transform": {
+            "anchor": [
+              0,
+              0
+            ],
+            "position": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    0,
+                    0
+                  ],
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.46,
+                  "v": [
+                    -20.16,
+                    31.2
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    -84,
+                    130
+                  ],
+                  "ease": "easyEase"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.39,
+                  "v": 100,
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": 100,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "scale": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    8,
+                    8
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 1.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "backOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "linear"
+                }
+              ]
+            },
+            "rotation": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.4,
+                  "v": 38,
+                  "ease": "easyEase"
+                }
+              ]
+            }
+          },
+          "fill": "#F5BE4B",
+          "id": "fragment-04",
+          "inPoint": 1.12,
+          "outPoint": 2.4
+        },
+        {
+          "type": "shape",
+          "name": "paper shard 03",
+          "shape": "path",
+          "path": "M-285 -54 L-246 -97 L-239 -42 Z",
+          "parent": "route-to-rhythm",
+          "transform": {
+            "anchor": [
+              0,
+              0
+            ],
+            "position": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    0,
+                    0
+                  ],
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.46,
+                  "v": [
+                    -35.519999999999996,
+                    17.28
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    -148,
+                    72
+                  ],
+                  "ease": "easyEase"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.39,
+                  "v": 100,
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": 100,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "scale": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    8,
+                    8
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 1.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "backOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "linear"
+                }
+              ]
+            },
+            "rotation": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.4,
+                  "v": -22,
+                  "ease": "easyEase"
+                }
+              ]
+            }
+          },
+          "fill": "#55B9BE",
+          "id": "fragment-03",
+          "inPoint": 1.12,
+          "outPoint": 2.4
+        },
+        {
+          "type": "shape",
+          "name": "paper shard 02",
+          "shape": "path",
+          "path": "M-454 -110 L-405 -79 L-451 -66 Z",
+          "parent": "route-to-rhythm",
+          "transform": {
+            "anchor": [
+              0,
+              0
+            ],
+            "position": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    0,
+                    0
+                  ],
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.46,
+                  "v": [
+                    -12.959999999999999,
+                    -31.2
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    -54,
+                    -130
+                  ],
+                  "ease": "easyEase"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.39,
+                  "v": 100,
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": 100,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "scale": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    8,
+                    8
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 1.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "backOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "linear"
+                }
+              ]
+            },
+            "rotation": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.4,
+                  "v": 32,
+                  "ease": "easyEase"
+                }
+              ]
+            }
+          },
+          "fill": "#F2E5CB",
+          "id": "fragment-02",
+          "inPoint": 1.12,
+          "outPoint": 2.4
+        },
+        {
+          "type": "shape",
+          "name": "paper shard 01",
+          "shape": "path",
+          "path": "M-490 -100 L-430 -125 L-450 -64 Z",
+          "parent": "route-to-rhythm",
+          "transform": {
+            "anchor": [
+              0,
+              0
+            ],
+            "position": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    0,
+                    0
+                  ],
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.46,
+                  "v": [
+                    -25.2,
+                    -20.16
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    -105,
+                    -84
+                  ],
+                  "ease": "easyEase"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.39,
+                  "v": 100,
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": 100,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "scale": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": [
+                    8,
+                    8
+                  ],
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 1.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "backOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": [
+                    100,
+                    100
+                  ],
+                  "ease": "linear"
+                }
+              ]
+            },
+            "rotation": {
+              "keyframes": [
+                {
+                  "t": 1.12,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.4,
+                  "v": -42,
+                  "ease": "easyEase"
+                }
+              ]
+            }
+          },
+          "fill": "#E0644F",
+          "id": "fragment-01",
+          "inPoint": 1.12,
+          "outPoint": 2.4
+        },
+        {
+          "type": "shape",
+          "name": "orbit-dash",
+          "shape": "path",
+          "path": "M-375 -20 C-270 -180 210 -190 410 -15",
+          "parent": "route-to-rhythm",
+          "transform": {
+            "anchor": [
+              0,
+              0
+            ],
+            "position": [
+              0,
+              0
+            ],
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.62,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.08,
+                  "v": 45,
+                  "ease": "expoOut"
+                },
+                {
+                  "t": 1.72,
+                  "v": 52,
+                  "ease": "easyEase"
+                },
+                {
+                  "t": 2.4,
+                  "v": 68,
+                  "ease": "linear"
+                }
+              ]
+            }
+          },
+          "stroke": "rgba(245,190,75,0.4500)",
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "id": "orbit-dash",
+          "inPoint": 0,
+          "outPoint": 2.4
+        },
+        {
+          "type": "shape",
+          "name": "golden-route",
+          "shape": "path",
+          "path": "M-1040 25 C-890 25 -840 -55 -695 -52 C-560 -48 -528 72 -396 70 C-270 68 -244 -50 -116 -48 C18 -46 45 62 178 60 C310 58 342 -58 473 -60 C613 -62 654 48 792 46 C876 45 940 -4 1040 -20",
+          "parent": "route-to-rhythm",
+          "transform": {
+            "anchor": [
+              0,
+              0
+            ],
+            "position": [
+              0,
+              0
+            ]
+          },
+          "stroke": "#F5BE4B",
+          "strokeWidth": 8,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "id": "golden-route",
+          "inPoint": 0,
+          "outPoint": 2.4,
+          "trim": {
+            "start": 0,
+            "end": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "v": 15,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.42,
+                  "v": 31,
+                  "ease": "easyEase"
+                },
+                {
+                  "t": 0.9,
+                  "v": 57,
+                  "ease": "easyEase"
+                },
+                {
+                  "t": 1.38,
+                  "v": 83,
+                  "ease": "easyEase"
+                },
+                {
+                  "t": 1.72,
+                  "v": 100,
+                  "ease": "easeOut"
+                },
+                {
+                  "t": 2.4,
+                  "v": 100,
+                  "ease": "linear"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "null",
+          "name": "route-to-rhythm",
+          "transform": {
+            "position": [
+              960,
+              540
+            ]
+          },
+          "id": "route-to-rhythm"
+        }
+      ]
+    }
+  ]
+}

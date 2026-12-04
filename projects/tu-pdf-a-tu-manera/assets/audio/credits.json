@@ -1,0 +1,34 @@
+{
+  "assets": [
+    {
+      "file": "shineblitz.ogg",
+      "title": "Shine Blitz",
+      "creator": "zesona (Chris Murphy)",
+      "source_url": "https://opengameart.org/content/shine-blitz",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "downloaded_on": "2026-12-02",
+      "changes": "Used as a 140 bpm energetic music bed; cut to the composition duration with a short end fade.",
+      "attribution": "Shine Blitz by Chris Murphy (zesona), CC0; attribution optional."
+    },
+    {
+      "file": "click.wav",
+      "title": "Click",
+      "creator": "qubodup",
+      "source_url": "https://opengameart.org/content/click",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "downloaded_on": "2026-12-02",
+      "changes": "None.",
+      "attribution": "CC0 / public domain."
+    },
+    {
+      "file": "voiceover-ptbr.wav",
+      "title": "Locução PT-BR para anuncio de partitura",
+      "creator": "Voz sintetizada generada para el proyecto partitura-ad-8s",
+      "source_project": "projects/partitura-ad-8s/assets/audio/voiceover-ptbr.wav",
+      "license": "Reutilización autorizada por el usuario",
+      "changes": "Reutilizada en tres segmentos con sus marcas de tiempo originales."
+    }
+  ]
+}

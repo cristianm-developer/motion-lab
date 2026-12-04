@@ -1,0 +1,13 @@
+{
+  "lang": "es",
+  "style": "Español latino neutro. Voz cálida, clara y cercana, con energía de anuncio breve sin sonar exagerada. Ritmo ágil y natural; pausa corta entre frases y énfasis ligero en Minha Pasta y en encontrar documentos.",
+  "lines": [
+    { "id": "vo-01", "text": "¿Otra vez buscando ese documento?" },
+    { "id": "vo-02", "text": "Guárdalo en Minha Pasta." },
+    { "id": "vo-03", "text": "Deja que la inteligencia artificial organice tu información." },
+    { "id": "vo-04", "text": "Busca por lo que recuerdas." },
+    { "id": "vo-05", "text": "Y ahí está, justo lo que buscabas." },
+    { "id": "vo-06", "text": "Guarda tus documentos. Encuéntralos cuando los necesites." }
+  ],
+  "bgm": { "mode": "none" }
+}

@@ -1,0 +1,1783 @@
+{
+  "elements": [
+    {
+      "id": "field",
+      "type": "rectangle",
+      "x": -1200,
+      "y": -1200,
+      "width": 6500,
+      "height": 3600,
+      "strokeColor": "#0B1734",
+      "backgroundColor": "#0B1734",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "opacity": 1,
+      "groupIds": [],
+      "angle": 0
+    },
+    {
+      "id": "route-halo",
+      "type": "line",
+      "x": 0,
+      "y": 240,
+      "width": 4140,
+      "height": 580,
+      "strokeColor": "#E6B64A",
+      "backgroundColor": "#E6B64A",
+      "fillStyle": "solid",
+      "strokeWidth": 24,
+      "opacity": 0.15,
+      "groupIds": [],
+      "angle": 0,
+      "points": [
+        [
+          0,
+          580
+        ],
+        [
+          1808,
+          82
+        ],
+        [
+          2070,
+          0
+        ],
+        [
+          2450,
+          295
+        ],
+        [
+          2900,
+          75
+        ],
+        [
+          3600,
+          205
+        ],
+        [
+          4140,
+          145
+        ]
+      ],
+      "endArrowhead": null
+    },
+    {
+      "id": "route-ink",
+      "type": "line",
+      "x": 0,
+      "y": 240,
+      "width": 4140,
+      "height": 580,
+      "strokeColor": "#FFD978",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 7,
+      "opacity": 1,
+      "groupIds": [],
+      "angle": 0,
+      "points": [
+        [
+          0,
+          580
+        ],
+        [
+          1808,
+          82
+        ],
+        [
+          2070,
+          0
+        ],
+        [
+          2450,
+          295
+        ],
+        [
+          2900,
+          75
+        ],
+        [
+          3600,
+          205
+        ],
+        [
+          4140,
+          145
+        ]
+      ],
+      "endArrowhead": null
+    },
+    {
+      "id": "route-core",
+      "type": "line",
+      "x": 0,
+      "y": 240,
+      "width": 4140,
+      "height": 580,
+      "strokeColor": "#FFF2D5",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1.4,
+      "opacity": 0.88,
+      "groupIds": [],
+      "angle": 0,
+      "points": [
+        [
+          0,
+          580
+        ],
+        [
+          1808,
+          82
+        ],
+        [
+          2070,
+          0
+        ],
+        [
+          2450,
+          295
+        ],
+        [
+          2900,
+          75
+        ],
+        [
+          3600,
+          205
+        ],
+        [
+          4140,
+          145
+        ]
+      ],
+      "endArrowhead": null
+    },
+    {
+      "id": "bird-back-wing",
+      "type": "diamond",
+      "x": 1535,
+      "y": 274,
+      "width": 224,
+      "height": 151,
+      "strokeColor": "#F4E7CA",
+      "backgroundColor": "#F4E7CA",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "opacity": 1,
+      "groupIds": [],
+      "angle": -0.12
+    },
+    {
+      "id": "bird-wing-fold",
+      "type": "diamond",
+      "x": 1586,
+      "y": 302,
+      "width": 142,
+      "height": 95,
+      "strokeColor": "#FFF2D5",
+      "backgroundColor": "#FFF2D5",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "opacity": 0.95,
+      "groupIds": [],
+      "angle": 0.1
+    },
+    {
+      "id": "bird-lower-wing",
+      "type": "diamond",
+      "x": 1664,
+      "y": 356,
+      "width": 95,
+      "height": 122,
+      "strokeColor": "#43C3C8",
+      "backgroundColor": "#43C3C8",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "opacity": 1,
+      "groupIds": [],
+      "angle": -0.1
+    },
+    {
+      "id": "bird-tail",
+      "type": "diamond",
+      "x": 1603,
+      "y": 364,
+      "width": 77,
+      "height": 38,
+      "strokeColor": "#E5533D",
+      "backgroundColor": "#E5533D",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "opacity": 1,
+      "groupIds": [],
+      "angle": -0.23
+    },
+    {
+      "id": "bird-body",
+      "type": "diamond",
+      "x": 1684,
+      "y": 310,
+      "width": 113,
+      "height": 69,
+      "strokeColor": "#F4E7CA",
+      "backgroundColor": "#F4E7CA",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "opacity": 1,
+      "groupIds": [],
+      "angle": -0.29
+    },
+    {
+      "id": "bird-neck-fold",
+      "type": "line",
+      "x": 1724,
+      "y": 319,
+      "width": 55,
+      "height": 22,
+      "strokeColor": "#FFF2D5",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "opacity": 1,
+      "groupIds": [],
+      "angle": -0.29,
+      "points": [
+        [
+          0,
+          22
+        ],
+        [
+          55,
+          2
+        ]
+      ],
+      "endArrowhead": null
+    },
+    {
+      "id": "bird-beak",
+      "type": "line",
+      "x": 1774,
+      "y": 313,
+      "width": 34,
+      "height": 9,
+      "strokeColor": "#FFD978",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "opacity": 1,
+      "groupIds": [],
+      "angle": 0,
+      "points": [
+        [
+          0,
+          9
+        ],
+        [
+          34,
+          0
+        ]
+      ],
+      "endArrowhead": null
+    },
+    {
+      "id": "bird-eye",
+      "type": "ellipse",
+      "x": 1761,
+      "y": 322,
+      "width": 5,
+      "height": 5,
+      "strokeColor": "#0B1734",
+      "backgroundColor": "#0B1734",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "opacity": 1,
+      "groupIds": [],
+      "angle": 0
+    },
+    {
+      "id": "bird-fold-1",
+      "type": "line",
+      "x": 1560,
+      "y": 284,
+      "width": 160,
+      "height": 109,
+      "strokeColor": "#FFF2D5",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "opacity": 0.95,
+      "groupIds": [],
+      "angle": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          160,
+          109
+        ]
+      ],
+      "endArrowhead": null
+    },
+    {
+      "id": "bird-fold-2",
+      "type": "line",
+      "x": 1644,
+      "y": 382,
+      "width": 65,
+      "height": 43,
+      "strokeColor": "#FFF2D5",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1.8,
+      "opacity": 0.9,
+      "groupIds": [],
+      "angle": 0,
+      "points": [
+        [
+          0,
+          43
+        ],
+        [
+          65,
+          0
+        ]
+      ],
+      "endArrowhead": null
+    },
+    {
+      "id": "bird-glint",
+      "type": "ellipse",
+      "x": 1791,
+      "y": 312,
+      "width": 11,
+      "height": 11,
+      "strokeColor": "#FFD978",
+      "backgroundColor": "#FFD978",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "opacity": 0.9,
+      "groupIds": [],
+      "angle": 0
+    },
+    {
+      "id": "node-one-outer",
+      "type": "ellipse",
+      "x": 1997,
+      "y": 167,
+      "width": 146,
+      "height": 146,
+      "strokeColor": "#E6B64A",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "opacity": 0.27,
+      "groupIds": [],
+      "angle": 0
+    },
+    {
+      "id": "node-one-middle",
+      "type": "ellipse",
+      "x": 2022,
+      "y": 192,
+      "width": 96,
+      "height": 96,
+      "strokeColor": "#FFD978",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "opacity": 0.44,
+      "groupIds": [],
+      "angle": 0
+    },
+    {
+      "id": "node-one-ring",
+      "type": "ellipse",
+      "x": 2042,
+      "y": 212,
+      "width": 56,
+      "height": 56,
+      "strokeColor": "#FFD978",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "opacity": 0.8,
+      "groupIds": [],
+      "angle": 0
+    },
+    {
+      "id": "node-one-core",
+      "type": "ellipse",
+      "x": 2059,
+      "y": 229,
+      "width": 22,
+      "height": 22,
+      "strokeColor": "#FFD978",
+      "backgroundColor": "#FFD978",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "opacity": 1,
+      "groupIds": [],
+      "angle": 0
+    },
+    {
+      "id": "node-one-heart",
+      "type": "ellipse",
+      "x": 2066,
+      "y": 236,
+      "width": 8,
+      "height": 8,
+      "strokeColor": "#FFF2D5",
+      "backgroundColor": "#FFF2D5",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "opacity": 1,
+      "groupIds": [],
+      "angle": 0
+    },
+    {
+      "id": "node-two-outer",
+      "type": "ellipse",
+      "x": 2377,
+      "y": 462,
+      "width": 146,
+      "height": 146,
+      "strokeColor": "#E6B64A",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "opacity": 0.27,
+      "groupIds": [],
+      "angle": 0
+    },
+    {
+      "id": "node-two-middle",
+      "type": "ellipse",
+      "x": 2402,
+      "y": 487,
+      "width": 96,
+      "height": 96,
+      "strokeColor": "#FFD978",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "opacity": 0.44,
+      "groupIds": [],
+      "angle": 0
+    },
+    {
+      "id": "node-two-ring",
+      "type": "ellipse",
+      "x": 2422,
+      "y": 507,
+      "width": 56,
+      "height": 56,
+      "strokeColor": "#FFD978",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "opacity": 0.8,
+      "groupIds": [],
+      "angle": 0
+    },
+    {
+      "id": "node-two-core",
+      "type": "ellipse",
+      "x": 2439,
+      "y": 524,
+      "width": 22,
+      "height": 22,
+      "strokeColor": "#FFD978",
+      "backgroundColor": "#FFD978",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "opacity": 1,
+      "groupIds": [],
+      "angle": 0
+    },
+    {
+      "id": "node-two-heart",
+      "type": "ellipse",
+      "x": 2446,
+      "y": 531,
+      "width": 8,
+      "height": 8,
+      "strokeColor": "#FFF2D5",
+      "backgroundColor": "#FFF2D5",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "opacity": 1,
+      "groupIds": [],
+      "angle": 0
+    },
+    {
+      "id": "node-three-outer",
+      "type": "ellipse",
+      "x": 2827,
+      "y": 242,
+      "width": 146,
+      "height": 146,
+      "strokeColor": "#E6B64A",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "opacity": 0.27,
+      "groupIds": [],
+      "angle": 0
+    },
+    {
+      "id": "node-three-middle",
+      "type": "ellipse",
+      "x": 2852,
+      "y": 267,
+      "width": 96,
+      "height": 96,
+      "strokeColor": "#FFD978",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "opacity": 0.44,
+      "groupIds": [],
+      "angle": 0
+    },
+    {
+      "id": "node-three-ring",
+      "type": "ellipse",
+      "x": 2872,
+      "y": 287,
+      "width": 56,
+      "height": 56,
+      "strokeColor": "#FFD978",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "opacity": 0.8,
+      "groupIds": [],
+      "angle": 0
+    },
+    {
+      "id": "node-three-core",
+      "type": "ellipse",
+      "x": 2889,
+      "y": 304,
+      "width": 22,
+      "height": 22,
+      "strokeColor": "#FFD978",
+      "backgroundColor": "#FFD978",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "opacity": 1,
+      "groupIds": [],
+      "angle": 0
+    },
+    {
+      "id": "node-three-heart",
+      "type": "ellipse",
+      "x": 2896,
+      "y": 311,
+      "width": 8,
+      "height": 8,
+      "strokeColor": "#FFF2D5",
+      "backgroundColor": "#FFF2D5",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "opacity": 1,
+      "groupIds": [],
+      "angle": 0
+    }
+  ],
+  "keyframes": [
+    {
+      "targetId": "route-halo",
+      "property": "drawProgress",
+      "time": 0,
+      "value": 0.467,
+      "easing": "linear"
+    },
+    {
+      "targetId": "route-halo",
+      "property": "drawProgress",
+      "time": 2400,
+      "value": 1,
+      "easing": "easeInOut"
+    },
+    {
+      "targetId": "route-ink",
+      "property": "drawProgress",
+      "time": 0,
+      "value": 0.467,
+      "easing": "linear"
+    },
+    {
+      "targetId": "route-ink",
+      "property": "drawProgress",
+      "time": 2400,
+      "value": 1,
+      "easing": "easeInOut"
+    },
+    {
+      "targetId": "route-core",
+      "property": "drawProgress",
+      "time": 0,
+      "value": 0.467,
+      "easing": "linear"
+    },
+    {
+      "targetId": "route-core",
+      "property": "drawProgress",
+      "time": 2400,
+      "value": 1,
+      "easing": "easeInOut"
+    },
+    {
+      "targetId": "bird-back-wing",
+      "property": "translateX",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-back-wing",
+      "property": "translateY",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-back-wing",
+      "property": "translateX",
+      "time": 350,
+      "value": 250,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-back-wing",
+      "property": "translateY",
+      "time": 350,
+      "value": -82,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-back-wing",
+      "property": "translateX",
+      "time": 1000,
+      "value": 660,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-back-wing",
+      "property": "translateY",
+      "time": 1000,
+      "value": 213,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-back-wing",
+      "property": "translateX",
+      "time": 1650,
+      "value": 1095,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-back-wing",
+      "property": "translateY",
+      "time": 1650,
+      "value": -7,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-back-wing",
+      "property": "translateX",
+      "time": 2400,
+      "value": 1720,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-back-wing",
+      "property": "translateY",
+      "time": 2400,
+      "value": 110,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-wing-fold",
+      "property": "translateX",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-wing-fold",
+      "property": "translateY",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-wing-fold",
+      "property": "translateX",
+      "time": 350,
+      "value": 250,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-wing-fold",
+      "property": "translateY",
+      "time": 350,
+      "value": -82,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-wing-fold",
+      "property": "translateX",
+      "time": 1000,
+      "value": 660,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-wing-fold",
+      "property": "translateY",
+      "time": 1000,
+      "value": 213,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-wing-fold",
+      "property": "translateX",
+      "time": 1650,
+      "value": 1095,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-wing-fold",
+      "property": "translateY",
+      "time": 1650,
+      "value": -7,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-wing-fold",
+      "property": "translateX",
+      "time": 2400,
+      "value": 1720,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-wing-fold",
+      "property": "translateY",
+      "time": 2400,
+      "value": 110,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-lower-wing",
+      "property": "translateX",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-lower-wing",
+      "property": "translateY",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-lower-wing",
+      "property": "translateX",
+      "time": 350,
+      "value": 250,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-lower-wing",
+      "property": "translateY",
+      "time": 350,
+      "value": -82,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-lower-wing",
+      "property": "translateX",
+      "time": 1000,
+      "value": 660,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-lower-wing",
+      "property": "translateY",
+      "time": 1000,
+      "value": 213,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-lower-wing",
+      "property": "translateX",
+      "time": 1650,
+      "value": 1095,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-lower-wing",
+      "property": "translateY",
+      "time": 1650,
+      "value": -7,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-lower-wing",
+      "property": "translateX",
+      "time": 2400,
+      "value": 1720,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-lower-wing",
+      "property": "translateY",
+      "time": 2400,
+      "value": 110,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-tail",
+      "property": "translateX",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-tail",
+      "property": "translateY",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-tail",
+      "property": "translateX",
+      "time": 350,
+      "value": 250,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-tail",
+      "property": "translateY",
+      "time": 350,
+      "value": -82,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-tail",
+      "property": "translateX",
+      "time": 1000,
+      "value": 660,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-tail",
+      "property": "translateY",
+      "time": 1000,
+      "value": 213,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-tail",
+      "property": "translateX",
+      "time": 1650,
+      "value": 1095,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-tail",
+      "property": "translateY",
+      "time": 1650,
+      "value": -7,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-tail",
+      "property": "translateX",
+      "time": 2400,
+      "value": 1720,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-tail",
+      "property": "translateY",
+      "time": 2400,
+      "value": 110,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-body",
+      "property": "translateX",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-body",
+      "property": "translateY",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-body",
+      "property": "translateX",
+      "time": 350,
+      "value": 250,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-body",
+      "property": "translateY",
+      "time": 350,
+      "value": -82,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-body",
+      "property": "translateX",
+      "time": 1000,
+      "value": 660,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-body",
+      "property": "translateY",
+      "time": 1000,
+      "value": 213,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-body",
+      "property": "translateX",
+      "time": 1650,
+      "value": 1095,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-body",
+      "property": "translateY",
+      "time": 1650,
+      "value": -7,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-body",
+      "property": "translateX",
+      "time": 2400,
+      "value": 1720,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-body",
+      "property": "translateY",
+      "time": 2400,
+      "value": 110,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-neck-fold",
+      "property": "translateX",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-neck-fold",
+      "property": "translateY",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-neck-fold",
+      "property": "translateX",
+      "time": 350,
+      "value": 250,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-neck-fold",
+      "property": "translateY",
+      "time": 350,
+      "value": -82,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-neck-fold",
+      "property": "translateX",
+      "time": 1000,
+      "value": 660,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-neck-fold",
+      "property": "translateY",
+      "time": 1000,
+      "value": 213,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-neck-fold",
+      "property": "translateX",
+      "time": 1650,
+      "value": 1095,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-neck-fold",
+      "property": "translateY",
+      "time": 1650,
+      "value": -7,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-neck-fold",
+      "property": "translateX",
+      "time": 2400,
+      "value": 1720,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-neck-fold",
+      "property": "translateY",
+      "time": 2400,
+      "value": 110,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-beak",
+      "property": "translateX",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-beak",
+      "property": "translateY",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-beak",
+      "property": "translateX",
+      "time": 350,
+      "value": 250,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-beak",
+      "property": "translateY",
+      "time": 350,
+      "value": -82,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-beak",
+      "property": "translateX",
+      "time": 1000,
+      "value": 660,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-beak",
+      "property": "translateY",
+      "time": 1000,
+      "value": 213,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-beak",
+      "property": "translateX",
+      "time": 1650,
+      "value": 1095,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-beak",
+      "property": "translateY",
+      "time": 1650,
+      "value": -7,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-beak",
+      "property": "translateX",
+      "time": 2400,
+      "value": 1720,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-beak",
+      "property": "translateY",
+      "time": 2400,
+      "value": 110,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-eye",
+      "property": "translateX",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-eye",
+      "property": "translateY",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-eye",
+      "property": "translateX",
+      "time": 350,
+      "value": 250,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-eye",
+      "property": "translateY",
+      "time": 350,
+      "value": -82,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-eye",
+      "property": "translateX",
+      "time": 1000,
+      "value": 660,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-eye",
+      "property": "translateY",
+      "time": 1000,
+      "value": 213,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-eye",
+      "property": "translateX",
+      "time": 1650,
+      "value": 1095,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-eye",
+      "property": "translateY",
+      "time": 1650,
+      "value": -7,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-eye",
+      "property": "translateX",
+      "time": 2400,
+      "value": 1720,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-eye",
+      "property": "translateY",
+      "time": 2400,
+      "value": 110,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-fold-1",
+      "property": "translateX",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-fold-1",
+      "property": "translateY",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-fold-1",
+      "property": "translateX",
+      "time": 350,
+      "value": 250,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-fold-1",
+      "property": "translateY",
+      "time": 350,
+      "value": -82,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-fold-1",
+      "property": "translateX",
+      "time": 1000,
+      "value": 660,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-fold-1",
+      "property": "translateY",
+      "time": 1000,
+      "value": 213,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-fold-1",
+      "property": "translateX",
+      "time": 1650,
+      "value": 1095,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-fold-1",
+      "property": "translateY",
+      "time": 1650,
+      "value": -7,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-fold-1",
+      "property": "translateX",
+      "time": 2400,
+      "value": 1720,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-fold-1",
+      "property": "translateY",
+      "time": 2400,
+      "value": 110,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-fold-2",
+      "property": "translateX",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-fold-2",
+      "property": "translateY",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-fold-2",
+      "property": "translateX",
+      "time": 350,
+      "value": 250,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-fold-2",
+      "property": "translateY",
+      "time": 350,
+      "value": -82,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-fold-2",
+      "property": "translateX",
+      "time": 1000,
+      "value": 660,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-fold-2",
+      "property": "translateY",
+      "time": 1000,
+      "value": 213,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-fold-2",
+      "property": "translateX",
+      "time": 1650,
+      "value": 1095,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-fold-2",
+      "property": "translateY",
+      "time": 1650,
+      "value": -7,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-fold-2",
+      "property": "translateX",
+      "time": 2400,
+      "value": 1720,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-fold-2",
+      "property": "translateY",
+      "time": 2400,
+      "value": 110,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-glint",
+      "property": "translateX",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-glint",
+      "property": "translateY",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-glint",
+      "property": "translateX",
+      "time": 350,
+      "value": 250,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-glint",
+      "property": "translateY",
+      "time": 350,
+      "value": -82,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-glint",
+      "property": "translateX",
+      "time": 1000,
+      "value": 660,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-glint",
+      "property": "translateY",
+      "time": 1000,
+      "value": 213,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-glint",
+      "property": "translateX",
+      "time": 1650,
+      "value": 1095,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-glint",
+      "property": "translateY",
+      "time": 1650,
+      "value": -7,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-glint",
+      "property": "translateX",
+      "time": 2400,
+      "value": 1720,
+      "easing": "linear"
+    },
+    {
+      "targetId": "bird-glint",
+      "property": "translateY",
+      "time": 2400,
+      "value": 110,
+      "easing": "linear"
+    },
+    {
+      "targetId": "node-one-outer",
+      "property": "opacity",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "node-one-outer",
+      "property": "opacity",
+      "time": 350,
+      "value": 0.3,
+      "easing": "easeOut"
+    },
+    {
+      "targetId": "node-one-outer",
+      "property": "opacity",
+      "time": 530,
+      "value": 0.22,
+      "easing": "easeInOut"
+    },
+    {
+      "targetId": "node-one-middle",
+      "property": "opacity",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "node-one-middle",
+      "property": "opacity",
+      "time": 350,
+      "value": 0.55,
+      "easing": "easeOut"
+    },
+    {
+      "targetId": "node-one-middle",
+      "property": "opacity",
+      "time": 530,
+      "value": 0.35,
+      "easing": "easeInOut"
+    },
+    {
+      "targetId": "node-one-ring",
+      "property": "opacity",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "node-one-ring",
+      "property": "opacity",
+      "time": 350,
+      "value": 0.9,
+      "easing": "easeOut"
+    },
+    {
+      "targetId": "node-one-ring",
+      "property": "opacity",
+      "time": 530,
+      "value": 0.72,
+      "easing": "easeInOut"
+    },
+    {
+      "targetId": "node-two-outer",
+      "property": "opacity",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "node-two-outer",
+      "property": "opacity",
+      "time": 1000,
+      "value": 0.3,
+      "easing": "easeOut"
+    },
+    {
+      "targetId": "node-two-outer",
+      "property": "opacity",
+      "time": 1180,
+      "value": 0.22,
+      "easing": "easeInOut"
+    },
+    {
+      "targetId": "node-two-middle",
+      "property": "opacity",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "node-two-middle",
+      "property": "opacity",
+      "time": 1000,
+      "value": 0.55,
+      "easing": "easeOut"
+    },
+    {
+      "targetId": "node-two-middle",
+      "property": "opacity",
+      "time": 1180,
+      "value": 0.35,
+      "easing": "easeInOut"
+    },
+    {
+      "targetId": "node-two-ring",
+      "property": "opacity",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "node-two-ring",
+      "property": "opacity",
+      "time": 1000,
+      "value": 0.9,
+      "easing": "easeOut"
+    },
+    {
+      "targetId": "node-two-ring",
+      "property": "opacity",
+      "time": 1180,
+      "value": 0.72,
+      "easing": "easeInOut"
+    },
+    {
+      "targetId": "node-three-outer",
+      "property": "opacity",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "node-three-outer",
+      "property": "opacity",
+      "time": 1650,
+      "value": 0.3,
+      "easing": "easeOut"
+    },
+    {
+      "targetId": "node-three-outer",
+      "property": "opacity",
+      "time": 1830,
+      "value": 0.22,
+      "easing": "easeInOut"
+    },
+    {
+      "targetId": "node-three-middle",
+      "property": "opacity",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "node-three-middle",
+      "property": "opacity",
+      "time": 1650,
+      "value": 0.55,
+      "easing": "easeOut"
+    },
+    {
+      "targetId": "node-three-middle",
+      "property": "opacity",
+      "time": 1830,
+      "value": 0.35,
+      "easing": "easeInOut"
+    },
+    {
+      "targetId": "node-three-ring",
+      "property": "opacity",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "node-three-ring",
+      "property": "opacity",
+      "time": 1650,
+      "value": 0.9,
+      "easing": "easeOut"
+    },
+    {
+      "targetId": "node-three-ring",
+      "property": "opacity",
+      "time": 1830,
+      "value": 0.72,
+      "easing": "easeInOut"
+    },
+    {
+      "targetId": "node-one-core",
+      "property": "opacity",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "node-one-core",
+      "property": "opacity",
+      "time": 350,
+      "value": 1,
+      "easing": "easeOut"
+    },
+    {
+      "targetId": "node-one-heart",
+      "property": "opacity",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "node-one-heart",
+      "property": "opacity",
+      "time": 350,
+      "value": 1,
+      "easing": "easeOut"
+    },
+    {
+      "targetId": "node-one-core",
+      "property": "scaleX",
+      "time": 350,
+      "value": 0.65,
+      "easing": "easeOut",
+      "scaleOrigin": "center"
+    },
+    {
+      "targetId": "node-one-core",
+      "property": "scaleX",
+      "time": 530,
+      "value": 1,
+      "easing": "easeOut",
+      "scaleOrigin": "center"
+    },
+    {
+      "targetId": "node-one-core",
+      "property": "scaleY",
+      "time": 350,
+      "value": 0.65,
+      "easing": "easeOut",
+      "scaleOrigin": "center"
+    },
+    {
+      "targetId": "node-one-core",
+      "property": "scaleY",
+      "time": 530,
+      "value": 1,
+      "easing": "easeOut",
+      "scaleOrigin": "center"
+    },
+    {
+      "targetId": "node-two-core",
+      "property": "opacity",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "node-two-core",
+      "property": "opacity",
+      "time": 1000,
+      "value": 1,
+      "easing": "easeOut"
+    },
+    {
+      "targetId": "node-two-heart",
+      "property": "opacity",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "node-two-heart",
+      "property": "opacity",
+      "time": 1000,
+      "value": 1,
+      "easing": "easeOut"
+    },
+    {
+      "targetId": "node-two-core",
+      "property": "scaleX",
+      "time": 1000,
+      "value": 0.65,
+      "easing": "easeOut",
+      "scaleOrigin": "center"
+    },
+    {
+      "targetId": "node-two-core",
+      "property": "scaleX",
+      "time": 1180,
+      "value": 1,
+      "easing": "easeOut",
+      "scaleOrigin": "center"
+    },
+    {
+      "targetId": "node-two-core",
+      "property": "scaleY",
+      "time": 1000,
+      "value": 0.65,
+      "easing": "easeOut",
+      "scaleOrigin": "center"
+    },
+    {
+      "targetId": "node-two-core",
+      "property": "scaleY",
+      "time": 1180,
+      "value": 1,
+      "easing": "easeOut",
+      "scaleOrigin": "center"
+    },
+    {
+      "targetId": "node-three-core",
+      "property": "opacity",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "node-three-core",
+      "property": "opacity",
+      "time": 1650,
+      "value": 1,
+      "easing": "easeOut"
+    },
+    {
+      "targetId": "node-three-heart",
+      "property": "opacity",
+      "time": 0,
+      "value": 0,
+      "easing": "linear"
+    },
+    {
+      "targetId": "node-three-heart",
+      "property": "opacity",
+      "time": 1650,
+      "value": 1,
+      "easing": "easeOut"
+    },
+    {
+      "targetId": "node-three-core",
+      "property": "scaleX",
+      "time": 1650,
+      "value": 0.65,
+      "easing": "easeOut",
+      "scaleOrigin": "center"
+    },
+    {
+      "targetId": "node-three-core",
+      "property": "scaleX",
+      "time": 1830,
+      "value": 1,
+      "easing": "easeOut",
+      "scaleOrigin": "center"
+    },
+    {
+      "targetId": "node-three-core",
+      "property": "scaleY",
+      "time": 1650,
+      "value": 0.65,
+      "easing": "easeOut",
+      "scaleOrigin": "center"
+    },
+    {
+      "targetId": "node-three-core",
+      "property": "scaleY",
+      "time": 1830,
+      "value": 1,
+      "easing": "easeOut",
+      "scaleOrigin": "center"
+    }
+  ],
+  "duration": 2400,
+  "clipStart": 0,
+  "clipEnd": 2400,
+  "cameraFrame": {
+    "x": 960,
+    "y": 540,
+    "width": 1920,
+    "aspectRatio": "16:9"
+  }
+}

@@ -1,0 +1,27 @@
+# Minha Pasta — Storybook de continuidad
+
+**Propuesta:** una composición vertical continua de 18 segundos, 1080×1920. Las seis escenas son estados sucesivos del mismo espacio, no clips independientes.
+
+## Reglas de continuidad
+
+- No hay fundido, wipe ni transición entre escenas.
+- El fondo nocturno permanece durante todo el video.
+- El teléfono es un solo objeto compartido. Nunca desaparece ni vuelve a su posición inicial; se reposiciona con desplazamientos cortos.
+- Cada frase sale del encuadre antes de que entre la siguiente. Los elementos propios de cada beat entran y salen por separado.
+- Profundidad constante: texto, botones e indicadores delante; teléfono debajo; spline de luz, reflejos y brillos debajo de todo.
+- La spline es un trazo de fondo continuo: nace en un punto luminoso, se dibuja siguiendo su curva hasta el extremo y se borra desde el mismo origen. Los reflejos se desplazan sobre la curva con baja intensidad.
+
+## Seis beats
+
+| Tiempo | Mensaje | Distribución | Movimiento propio |
+|---|---|---|---|
+| 0–3 s | ¿Otra vez buscando ese documento? | Título arriba; teléfono abajo a la derecha; factura invade desde el borde izquierdo. | Título por palabras; filas escalonadas; factura desliza desde fuera; teléfono toma su anclaje inicial. |
+| 3–6 s | Guárdalo en Minha Pasta. | Teléfono abajo a la izquierda; archivo y acción de subir ocupan la derecha. | Archivo entra desde la derecha hacia la pantalla; ranura reacciona; botón escala al completar la carga. |
+| 6–9 s | La IA organiza tu información. | Teléfono abajo a la derecha; tres atributos de factura escalonados por la izquierda. | Etiquetas llegan desde direcciones distintas; indicador IA late; destello sigue la spline. |
+| 9–12 s | Busca por lo que recuerdas. | Teléfono abajo a la izquierda; consulta ocupa el espacio libre de la derecha. | Pregunta desliza desde fuera; cursor aparece; subrayado de búsqueda se dibuja. |
+| 12–15 s | Y ahí está. | Teléfono a la derecha; resultado documental y factura en primer plano a la izquierda. | Resultado escala desde el punto de búsqueda; factura sube desde abajo; marcador verde confirma. |
+| 15–18 s | Deja de buscar tus documentos. | Teléfono más pequeño a la izquierda; carpeta hero arriba a la derecha; CTA separado abajo. | Teléfono termina su desplazamiento; carpeta arma sus planos; botón aparece al final y permanece. |
+
+## Storybook visual
+
+Abrir [storybook/index.html](./index.html) para ver los seis encuadres y sus indicaciones de composición y movimiento.

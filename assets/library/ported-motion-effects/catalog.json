@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "rujilabs-motion-patterns",
+      "repository": "https://github.com/rujilabs/motion-patterns",
+      "license": "MIT; bundled fonts are OFL, not copied into these ports",
+      "localSource": "assets/library/motion-patterns",
+      "notes": "Review each pattern's meta.json relation and source before copying any upstream item."
+    },
+    {
+      "id": "jaydickinson-free-gsap-effects",
+      "repository": "https://github.com/jaydickinson/free-gsap-effects",
+      "license": "MIT",
+      "localSource": "assets/library/free-gsap-effects",
+      "notes": "Full repository stays available as an unmodified reference."
+    }
+  ],
+  "effects": [
+    {
+      "id": "light-sweep",
+      "source": "rujilabs-motion-patterns",
+      "sourceItem": "patterns/light-sweep",
+      "port": "assets/library/ported-motion-effects/effects.css + effects.js",
+      "tags": ["sheen", "reflection", "button", "logo", "card", "light"]
+    },
+    {
+      "id": "lens-flare-row",
+      "source": "rujilabs-motion-patterns",
+      "sourceItem": "patterns/lens-flare",
+      "port": "assets/library/ported-motion-effects/effects.css + effects.js",
+      "tags": ["lens flare", "light", "overlay", "cinematic"]
+    },
+    {
+      "id": "image-clip-reveal",
+      "source": "jaydickinson-free-gsap-effects",
+      "sourceItem": "image-clip-reveal",
+      "port": "assets/library/ported-motion-effects/effects.css + effects.js",
+      "tags": ["image", "reveal", "mask", "caption", "directional"]
+    },
+    {
+      "id": "spotlight-entrance",
+      "source": "jaydickinson-free-gsap-effects",
+      "sourceItem": "spotlight-background",
+      "port": "assets/library/ported-motion-effects/effects.css + effects.js",
+      "tags": ["spotlight", "stage", "headline", "entrance", "light"]
+    }
+  ],
+  "alreadyCovered": [
+    {"id": "light-leak", "coveredBy": "assets/library/opus-motion-library/catalog.json:light-leak-wash"},
+    {"id": "single-star-glint", "coveredBy": "assets/library/opus-motion-library/catalog.json:star-glint"},
+    {"id": "dim-to-spotlight", "coveredBy": "assets/library/opus-motion-library/catalog.json:spotlight-dim-focus"},
+    {"id": "basic-clip-path-reveal", "coveredBy": "hyperframes-animation/techniques.md#clip-path-reveal-masks"}
+  ],
+  "referenceOnly": [
+    {"id": "spotlight-webgl-pointer-follow", "source": "jaydickinson-free-gsap-effects/spotlight-background", "reason": "The upstream effect uses a live GSAP ticker, pointer interaction, WebGL and a remote Three.js example loader; the local entrance port is finite and seekable."},
+    {"id": "scroll-triggered-patterns", "source": "both repositories", "reason": "Scroll, hover, focus and input triggers must be translated into explicit timeline positions for video."},
+    {"id": "card-tilt-with-live-mirror-solver", "source": "rujilabs-motion-patterns/patterns/light-card-sheen", "reason": "Pointer-driven spring simulation is not deterministic when rendered by seeking; the temporal sheen port preserves the useful reflection sweep without the interaction loop."}
+  ]
+}

@@ -1,0 +1,74 @@
+/*
+ * Local, time-driven adaptations for this HyperFrames project.
+ * Source concepts: rujilabs/motion-patterns (MIT) and
+ * jaydickinson/free-gsap-effects (MIT). See THIRD_PARTY_NOTICES.md.
+ */
+
+/* A bounded sheen / foil reflection pass. The timed child, not the clip, moves. */
+[data-motion-effect="light-sweep"],
+[data-motion-effect="lens-flare-row"],
+[data-motion-effect="image-clip-reveal"],
+[data-motion-effect="spotlight-entrance"] { position: relative; }
+
+[data-fx-sheen] { position: absolute; inset: 0; overflow: clip; pointer-events: none; }
+[data-fx-sheen-band] {
+  position: absolute;
+  inset: -30% auto -30% -40%;
+  width: 34%;
+  background: linear-gradient(var(--fx-sheen-angle, 105deg), transparent 25%, var(--fx-sheen-color, rgb(255 255 255 / 0.52)) 50%, transparent 75%);
+  pointer-events: none;
+}
+[data-fx-sheen="foil"] [data-fx-sheen-band] {
+  width: 42%;
+  background: linear-gradient(var(--fx-sheen-angle, 105deg), transparent 22%, rgb(137 91 30 / 0.18) 39%, rgb(255 244 220 / 0.9) 50%, rgb(190 131 55 / 0.34) 59%, transparent 78%);
+}
+
+/* Compound lens flare: one lamp and a row of independently sized ghosts. */
+[data-fx-lens-flare] { position: absolute; inset: 0; overflow: clip; pointer-events: none; }
+[data-fx-flare-disc] {
+  position: absolute;
+  left: 50%; top: 50%;
+  width: var(--fx-flare-size, 5vmin);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--fx-flare-color, #ffd69a) 0, rgb(255 214 154 / 0.42) 36%, transparent 72%);
+  opacity: 0;
+  pointer-events: none;
+}
+[data-fx-flare-disc="source"] {
+  width: var(--fx-flare-size, 19vmin);
+  background: radial-gradient(circle, #fff 0 5%, var(--fx-flare-color, #ffd69a) 13%, rgb(255 214 154 / 0.3) 43%, transparent 72%);
+}
+[data-fx-flare-disc="streak"] {
+  width: min(55vw, 70vmin);
+  height: 2px;
+  aspect-ratio: auto;
+  border-radius: 0;
+  background: linear-gradient(90deg, transparent, var(--fx-flare-color, #ffd69a), transparent);
+}
+[data-fx-flare-disc="ring"] {
+  background: radial-gradient(circle, transparent 58%, var(--fx-flare-color, #ffd69a) 67%, transparent 73%);
+}
+
+/* Directional image entrance. No ScrollTrigger: GSAP timeline time drives it. */
+[data-fx-reveal] { overflow: clip; }
+[data-fx-reveal-image] { display: block; width: 100%; height: 100%; object-fit: cover; }
+[data-fx-reveal-caption] { overflow: clip; }
+[data-fx-reveal-copy] { display: inline-block; }
+
+/* CSS-rendered stage lights: a seekable entrance, without the upstream live WebGL loop. */
+[data-fx-spotlight] { position: absolute; inset: 0; overflow: clip; pointer-events: none; }
+[data-fx-spotlight-beam] {
+  position: absolute;
+  left: 50%; top: -2%;
+  width: min(54vw, 74vmin);
+  height: 120%;
+  transform-origin: 50% 0;
+  opacity: 0;
+  background: linear-gradient(to bottom, rgb(255 244 221 / 0.32), rgb(255 244 221 / 0.12) 35%, transparent 86%);
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+[data-fx-spotlight-beam="gel"] {
+  background: linear-gradient(to bottom, rgb(255 89 142 / 0.32), rgb(255 89 142 / 0.12) 35%, transparent 86%);
+}

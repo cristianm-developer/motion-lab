@@ -1,0 +1,13 @@
+{
+  "name": "spark-to-bird",
+  "private": true,
+  "scripts": {
+    "dev": "mografy dev",
+    "check": "mografy check",
+    "review": "mografy review",
+    "export": "mografy export"
+  },
+  "devDependencies": {
+    "mografy": "^0.1.4"
+  }
+}

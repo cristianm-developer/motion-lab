@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "mografy": {
+      "source": "mografy/mografy",
+      "commit": "56ce796daf466a224803fe2de1256f98d86d1cc2",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/mografy/SKILL.md",
+      "computedHash": "228d107b89a4762864d75f2474885ea6d59b42210975fc42e669a2183eabc0af"
+    }
+  }
+}

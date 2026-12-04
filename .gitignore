@@ -1,0 +1,64 @@
+# Credentials and local configuration
+.env*
+!.env.example
+.codex/
+.DS_Store
+
+# Separate nested checkout, maintained outside this motion lab
+Cadra/
+
+# Dependencies and Python environments, including vendored tools
+node_modules/
+**/node_modules/
+.venv/
+.venv-*/
+**/.venv/
+**/.venv-*/
+.venv-kokoro/
+
+# Local state and caches
+.local-data/
+**/.local-data/
+.hyperframes/
+.thumbnails/
+.waveform-cache/
+
+# Rendered output is reproducible from the editable project files
+renders/
+**/renders/
+
+# Generated Flair packages are local outputs. Projects that use a specific
+# package keep that package inside the project folder beside its composition.
+assets/generated/
+evals/flair/generated/
+evals/flair/last-generated-path.txt
+
+# Large external catalogs are fetched from their upstream Git repositories.
+# Keep the reference index and locally authored ports in this folder.
+assets/library/flair/
+assets/library/free-gsap-effects/
+assets/library/icons/
+assets/library/motion-patterns/
+assets/library/nyxmix/
+assets/library/opus-motion-library/
+assets/library/opus-motion-library-source/
+assets/library/whisperx/
+assets/library/motion-assets-index.json
+
+# This demo fetches its Opus runtime from the upstream repository when needed.
+projects/minha-pasta-promo-continuo/assets/library/opus-motion-library/
+
+# Keep only the audio files referenced by the root demo composition.
+# Imported personal media, generated audio, caches and local provenance stay out.
+.media/*
+!.media/audio/
+.media/audio/*
+!.media/audio/bgm/
+!.media/audio/sfx/
+.media/audio/bgm/*
+.media/audio/sfx/*
+!.media/audio/bgm/bgm_001.wav
+!.media/audio/sfx/sfx_002.mp3
+!.media/audio/sfx/sfx_003.mp3
+!.media/audio/sfx/sfx_004.mp3
+!.media/audio/sfx/sfx_005.mp3

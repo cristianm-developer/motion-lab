@@ -1,0 +1,14 @@
+{
+  "name": "tu-pdf-a-tu-manera",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node ../../.agents/skills/hyperframes/scripts/plugin-cli.mjs --cli-version 0.10.10 preview --background",
+    "check": "node ../../.agents/skills/hyperframes/scripts/plugin-cli.mjs --cli-version 0.10.10 check",
+    "render": "node ../../.agents/skills/hyperframes/scripts/plugin-cli.mjs --cli-version 0.10.10 render",
+    "publish": "node ../../.agents/skills/hyperframes/scripts/plugin-cli.mjs --cli-version 0.10.10 publish"
+  },
+  "dependencies": {
+    "gsap": "3.15.0"
+  }
+}

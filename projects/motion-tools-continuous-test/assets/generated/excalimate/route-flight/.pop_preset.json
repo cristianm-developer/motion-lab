@@ -1,0 +1,1 @@
+{"preset":{"name":"pop","targetIds":["node-one-middle","node-two-middle","node-three-middle"],"timing":{"startMs":350,"durationMs":220,"staggerMs":650,"startMode":"absolute"}}}

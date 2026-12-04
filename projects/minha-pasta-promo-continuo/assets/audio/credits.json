@@ -1,0 +1,80 @@
+{
+  "assets": [
+    {
+      "file": "tema.wav",
+      "title": "Trilha enviada pelo usuário",
+      "creator": "Arquivo fornecido pelo usuário",
+      "sourcePage": null,
+      "license": "Material fornecido pelo usuário; licença não verificada de forma independente.",
+      "use": "Trilha principal. Reprodução a 0,88x para acompanhar os 18 segundos, com volume reduzido e fades de entrada e saída."
+    },
+    {
+      "file": "sfx/click_001.ogg",
+      "title": "Click 001",
+      "creator": "Kenney",
+      "sourcePage": "https://opengameart.org/content/interface-sounds",
+      "license": "CC0 1.0 Universal",
+      "licenseSource": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Toque do envio do documento, em 3,02 s. Crédito opcional."
+    },
+    {
+      "file": "sfx/drop_001.ogg",
+      "title": "Drop 001",
+      "creator": "Kenney",
+      "sourcePage": "https://opengameart.org/content/interface-sounds",
+      "license": "CC0 1.0 Universal",
+      "licenseSource": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Entrada do arquivo enviado, em 3,72 s. Crédito opcional."
+    },
+    {
+      "file": "sfx/select_003.ogg",
+      "title": "Select 003",
+      "creator": "Kenney",
+      "sourcePage": "https://opengameart.org/content/interface-sounds",
+      "license": "CC0 1.0 Universal",
+      "licenseSource": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Ativação das etiquetas e do processamento por IA, em 6,28 s. Crédito opcional."
+    },
+    {
+      "file": "sfx/open_001.ogg",
+      "title": "Open 001",
+      "creator": "Kenney",
+      "sourcePage": "https://opengameart.org/content/interface-sounds",
+      "license": "CC0 1.0 Universal",
+      "licenseSource": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Abertura do cartão de busca, em 9,16 s. Crédito opcional."
+    },
+    {
+      "file": "sfx/glass_001.ogg",
+      "title": "Glass 001",
+      "creator": "Kenney",
+      "sourcePage": "https://opengameart.org/content/interface-sounds",
+      "license": "CC0 1.0 Universal",
+      "licenseSource": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Realce do resultado encontrado, em 12,05 s. Crédito opcional."
+    },
+    {
+      "file": "sfx/confirmation_004.ogg",
+      "title": "Confirmation 004",
+      "creator": "Kenney",
+      "sourcePage": "https://opengameart.org/content/interface-sounds",
+      "license": "CC0 1.0 Universal",
+      "licenseSource": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Confirmação da pasta salva, em 15,06 s. Crédito opcional."
+    }
+  ],
+  "effects": [
+    {
+      "name": "star-glint",
+      "source": "Opus Motion Library local",
+      "license": "MIT",
+      "use": "Pequenos brilhos dourados no fechamento, controlados pelo timeline seekable do HyperFrames."
+    },
+    {
+      "name": "light-sweep",
+      "source": "Adaptação local de rujilabs/motion-patterns",
+      "license": "MIT",
+      "use": "Passes de luz no piso, recibo e botão final."
+    }
+  ]
+}

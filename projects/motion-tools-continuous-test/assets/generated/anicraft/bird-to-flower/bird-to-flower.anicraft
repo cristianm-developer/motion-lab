@@ -1,0 +1,1678 @@
+{
+  "format": "anicraft",
+  "version": 3,
+  "generator": "AniCraft 0.2.1",
+  "paths": [
+    "M-0.0000006993822 -16L4.9497476 -4.9497476L16 0L4.949748 4.9497476L-0.0000006993822 16L-4.9497476 4.9497476L-16 0.0000024159328L-4.9497466 -4.949748Z",
+    "M365 0C365 201.58394 201.58394 365 0 365C-201.58394 365 -365 201.58394 -365 0C-365 -201.58394 -201.58394 -365 0 -365C201.58394 -365 365 -201.58394 365 0Z",
+    "M0 -7L7 0L0 7L-7 0L0 -7Z",
+    "M0 -32L29 0L0 32L-29 0L0 -32Z",
+    "M-85 -50L60 22L85 50L-3 13L-85 -50Z",
+    "M0 -56.5L45 56.5L0 31.5L-45 56.5L0 -56.5Z",
+    "M-87 17.5L18 -48.5L87 -24.5L43 48.5L-87 17.5Z",
+    "M0 -32L58 0L0 32L-58 0L0 -32Z",
+    "M-278.5 -2.5L-146.5 10.5L-186.5 -127.5L-41.5 -55.5L27.5 -31.5L73.5 -85.5L153.5 -89.5L278.5 -55.5L173.5 -22.5L148.5 14.5L203.5 82.5L93.5 64.5L25.5 127.5L-16.5 41.5L-134.5 52.5L-239.5 32.5L-278.5 -2.5Z",
+    "M0 -260L100 -195L205 -185L190 -75L260 0L190 75L205 185L100 175L0 260L-100 175L-205 185L-190 75L-260 0L-190 -75L-205 -185L-100 -195L0 -260Z"
+  ],
+  "document": {
+    "stage": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "background": {
+        "r": 0.043137256,
+        "g": 0.09019608,
+        "b": 0.2,
+        "a": 1.0
+      }
+    },
+    "scenes": [
+      {
+        "name": "Scene 1",
+        "timeline": {
+          "layers": [
+            {
+              "id": 11,
+              "name": "06 | Orbit spark",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.5411765,
+                "b": 0.39607844,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 4,
+                  "elements": [
+                    {
+                      "id": 12,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          960.0,
+                          175.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 0,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.827451,
+                              "b": 0.48235294,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9490196,
+                              "b": 0.78431374,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": "Linear"
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 4,
+                  "duration": 5,
+                  "elements": [
+                    {
+                      "id": 12,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          1100.0,
+                          203.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 0,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.827451,
+                              "b": 0.48235294,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9490196,
+                              "b": 0.78431374,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": "Linear"
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 9,
+                  "duration": 4,
+                  "elements": [
+                    {
+                      "id": 12,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          1218.0,
+                          282.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 0,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.827451,
+                              "b": 0.48235294,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9490196,
+                              "b": 0.78431374,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": "Linear"
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 13,
+                  "duration": 5,
+                  "elements": [
+                    {
+                      "id": 12,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          1297.0,
+                          400.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 0,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.827451,
+                              "b": 0.48235294,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9490196,
+                              "b": 0.78431374,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": "Linear"
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 18,
+                  "duration": 4,
+                  "elements": [
+                    {
+                      "id": 12,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          1325.0,
+                          540.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 0,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.827451,
+                              "b": 0.48235294,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9490196,
+                              "b": 0.78431374,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": "Linear"
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 22,
+                  "duration": 5,
+                  "elements": [
+                    {
+                      "id": 12,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          1297.0,
+                          680.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 0,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.827451,
+                              "b": 0.48235294,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9490196,
+                              "b": 0.78431374,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": "Linear"
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 27,
+                  "duration": 4,
+                  "elements": [
+                    {
+                      "id": 12,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          1218.0,
+                          798.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 0,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.827451,
+                              "b": 0.48235294,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9490196,
+                              "b": 0.78431374,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": "Linear"
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 31,
+                  "duration": 5,
+                  "elements": [
+                    {
+                      "id": 12,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          1100.0,
+                          877.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 0,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.827451,
+                              "b": 0.48235294,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9490196,
+                              "b": 0.78431374,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": "Linear"
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 36,
+                  "duration": 4,
+                  "elements": [
+                    {
+                      "id": 12,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          960.0,
+                          905.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 0,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.827451,
+                              "b": 0.48235294,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9490196,
+                              "b": 0.78431374,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": "Linear"
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 40,
+                  "duration": 4,
+                  "elements": [
+                    {
+                      "id": 12,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          820.0,
+                          877.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 0,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.827451,
+                              "b": 0.48235294,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9490196,
+                              "b": 0.78431374,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": "Linear"
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 44,
+                  "duration": 5,
+                  "elements": [
+                    {
+                      "id": 12,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          702.0,
+                          798.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 0,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.827451,
+                              "b": 0.48235294,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9490196,
+                              "b": 0.78431374,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": "Linear"
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 49,
+                  "duration": 4,
+                  "elements": [
+                    {
+                      "id": 12,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          623.0,
+                          680.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 0,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.827451,
+                              "b": 0.48235294,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9490196,
+                              "b": 0.78431374,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": "Linear"
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 53,
+                  "duration": 5,
+                  "elements": [
+                    {
+                      "id": 12,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          595.0,
+                          540.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 0,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.827451,
+                              "b": 0.48235294,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9490196,
+                              "b": 0.78431374,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": "Linear"
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 58,
+                  "duration": 4,
+                  "elements": [
+                    {
+                      "id": 12,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          623.0,
+                          400.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 0,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.827451,
+                              "b": 0.48235294,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9490196,
+                              "b": 0.78431374,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": "Linear"
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 62,
+                  "duration": 5,
+                  "elements": [
+                    {
+                      "id": 12,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          702.0,
+                          282.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 0,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.827451,
+                              "b": 0.48235294,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9490196,
+                              "b": 0.78431374,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": "Linear"
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 67,
+                  "duration": 4,
+                  "elements": [
+                    {
+                      "id": 12,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          820.0,
+                          203.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 0,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.827451,
+                              "b": 0.48235294,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9490196,
+                              "b": 0.78431374,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": "Linear"
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 71,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 12,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          960.0,
+                          175.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 0,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.827451,
+                              "b": 0.48235294,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9490196,
+                              "b": 0.78431374,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 9,
+              "name": "05 | Golden orbit",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.3019608,
+                "g": 0.8156863,
+                "b": 0.88235295,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 71,
+                  "elements": [
+                    {
+                      "id": 10,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          960.0,
+                          540.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 1,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 0.54509807,
+                              "g": 0.44313726,
+                              "b": 0.24705882,
+                              "a": 1.0
+                            },
+                            "width": 3.0,
+                            "style": {
+                              "cap": "round",
+                              "join": "round",
+                              "miter_limit": 3.0,
+                              "dash": {
+                                "kind": "dashed",
+                                "lengths": [
+                                  4.0,
+                                  10.0
+                                ],
+                                "offset": 0.0
+                              }
+                            }
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                },
+                {
+                  "start": 71,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 10,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          960.0,
+                          540.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 1,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 0.54509807,
+                              "g": 0.44313726,
+                              "b": 0.24705882,
+                              "a": 1.0
+                            },
+                            "width": 3.0,
+                            "style": {
+                              "cap": "round",
+                              "join": "round",
+                              "miter_limit": 3.0,
+                              "dash": {
+                                "kind": "dashed",
+                                "lengths": [
+                                  4.0,
+                                  10.0
+                                ],
+                                "offset": 0.0
+                              }
+                            }
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 7,
+              "name": "04 | Eye to flower heart",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.7294118,
+                "g": 0.40784314,
+                "b": 0.78431374,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 71,
+                  "elements": [
+                    {
+                      "id": 8,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          1073.0,
+                          476.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 2,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.9411765,
+                              "g": 0.7411765,
+                              "b": 0.37254903,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.90588236,
+                              "b": 0.65882355,
+                              "a": 1.0
+                            },
+                            "width": 1.5
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": "Linear",
+                    "kind": "Shape"
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 71,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 16,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          960.0,
+                          540.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 3,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.9411765,
+                              "g": 0.7411765,
+                              "b": 0.37254903,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.90588236,
+                              "b": 0.65882355,
+                              "a": 1.0
+                            },
+                            "width": 1.5
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 5,
+              "name": "03 | Cyan wing facet",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.8352941,
+                "b": 0.2901961,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 71,
+                  "elements": [
+                    {
+                      "id": 6,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          815.0,
+                          460.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 4,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.43529412,
+                              "g": 0.76862746,
+                              "b": 0.84705883,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.7254902,
+                              "g": 0.9254902,
+                              "b": 0.94509804,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": "Linear",
+                    "kind": "Shape"
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 71,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 15,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          960.0,
+                          468.5
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 5,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.43529412,
+                              "g": 0.76862746,
+                              "b": 0.84705883,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.7254902,
+                              "g": 0.9254902,
+                              "b": 0.94509804,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "name": "02 | Vermilion fold",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.4,
+                "g": 0.73333335,
+                "b": 0.41568628,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 71,
+                  "elements": [
+                    {
+                      "id": 4,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          857.0,
+                          530.5
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 6,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.93333334,
+                              "g": 0.39607844,
+                              "b": 0.3019608,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.6901961,
+                              "b": 0.57254905,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": "Linear",
+                    "kind": "Shape"
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 71,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 14,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          960.0,
+                          540.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 7,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.93333334,
+                              "g": 0.39607844,
+                              "b": 0.3019608,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.6901961,
+                              "b": 0.57254905,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 1,
+              "name": "01 | Folded bird to flower",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 71,
+                  "elements": [
+                    {
+                      "id": 2,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          916.5,
+                          537.5
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 8,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.9607843,
+                              "g": 0.93333334,
+                              "b": 0.8627451,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.7921569,
+                              "g": 0.8352941,
+                              "b": 0.84705883,
+                              "a": 1.0
+                            },
+                            "width": 3.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": "Linear",
+                    "kind": "Shape"
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 71,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 13,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          960.0,
+                          540.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 9,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.9607843,
+                              "g": 0.93333334,
+                              "b": 0.8627451,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.7921569,
+                              "g": 0.8352941,
+                              "b": 0.84705883,
+                              "a": 1.0
+                            },
+                            "width": 3.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "library": [],
+    "next_id": 17
+  }
+}

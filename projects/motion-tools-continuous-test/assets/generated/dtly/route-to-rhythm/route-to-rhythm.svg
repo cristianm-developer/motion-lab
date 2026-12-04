@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <!-- This vector source supplies the editable route and paper-cut fragments. -->
+  <path id="golden-route" d="M -80 565 C 70 565 120 485 265 488 C 400 492 432 612 564 610 C 690 608 716 490 844 492 C 978 494 1005 602 1138 600 C 1270 598 1302 482 1433 480 C 1573 478 1614 588 1752 586 C 1836 585 1900 536 2000 520" fill="none" stroke="#F5BE4B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle id="spark-halo" cx="245" cy="489" r="38" fill="#F5BE4B" fill-opacity="0.12"/>
+  <circle id="spark-middle" cx="245" cy="489" r="17" fill="#F5BE4B" fill-opacity="0.32"/>
+  <circle id="spark-core" cx="245" cy="489" r="8" fill="#FFF0C7"/>
+  <path id="orbit-dash" d="M 585 520 C 690 360 1170 350 1370 525" fill="none" stroke="#F5BE4B" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="3 15" stroke-linecap="round"/>
+  <path id="fragment-01" d="M 470 440 L 530 415 L 510 476 Z" fill="#E0644F"/>
+  <path id="fragment-02" d="M 506 430 L 555 461 L 509 474 Z" fill="#F2E5CB"/>
+  <path id="fragment-03" d="M 675 486 L 714 443 L 721 498 Z" fill="#55B9BE"/>
+  <path id="fragment-04" d="M 698 504 L 738 486 L 717 530 Z" fill="#F5BE4B"/>
+  <path id="fragment-05" d="M 894 418 L 941 448 L 889 466 Z" fill="#F2E5CB"/>
+  <path id="fragment-06" d="M 926 455 L 980 431 L 962 484 Z" fill="#E0644F"/>
+  <path id="fragment-07" d="M 1115 491 L 1164 448 L 1168 508 Z" fill="#F5BE4B"/>
+  <path id="fragment-08" d="M 1139 517 L 1189 501 L 1168 548 Z" fill="#55B9BE"/>
+  <path id="fragment-09" d="M 1314 435 L 1360 413 L 1347 467 Z" fill="#E0644F"/>
+  <path id="fragment-10" d="M 1345 461 L 1397 448 L 1376 494 Z" fill="#F2E5CB"/>
+  <path id="fragment-11" d="M 1480 553 L 1526 527 L 1517 581 Z" fill="#55B9BE"/>
+  <path id="fragment-12" d="M 1508 571 L 1558 560 L 1530 605 Z" fill="#F5BE4B"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 540">
+ <defs><filter id="shadow"><feDropShadow dx="0" dy="15" stdDeviation="12" flood-opacity=".32"/></filter></defs>
+ <g filter="url(#shadow)" transform="rotate(-4 210 270)"><path d="M38 20H382V496l-24 18-26-18-25 18-24-18-26 18-25-18-26 18-25-18-26 18-24-18-26 18-27-18V20Z" fill="#f6efe3"/>
+ <text x="66" y="92" font-family="Arial" font-size="33" font-weight="700" fill="#101513">Factura de luz</text>
+ <path d="m110 158-28 70h34l-14 55 66-86h-38l25-39z" fill="#eda540"/>
+ <rect x="194" y="160" width="144" height="13" rx="6" fill="#a5a29b"/><rect x="194" y="189" width="119" height="10" rx="5" fill="#cbc5bb"/><rect x="80" y="324" width="260" height="12" rx="6" fill="#beb8ad"/><rect x="80" y="358" width="220" height="10" rx="5" fill="#d1cbc1"/><rect x="80" y="395" width="260" height="10" rx="5" fill="#d1cbc1"/><rect x="80" y="438" width="186" height="10" rx="5" fill="#d1cbc1"/></g></svg>

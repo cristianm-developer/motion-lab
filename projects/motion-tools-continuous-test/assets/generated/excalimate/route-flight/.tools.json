@@ -1,0 +1,1723 @@
+{
+  "result": {
+    "tools": [
+      {
+        "name": "read_me",
+        "description": "Returns the V2 action-first workflow, project/element reference, managed-content rules, low-level animation compatibility, and safe persistence guidance. Call this first.",
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {}
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "get_examples",
+        "description": "Returns action-first examples for scene creation, deterministic auto animation, presets, action sequences, and low-level compatibility.",
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {}
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "create_scene",
+        "description": "Create or replace the Excalidraw scene with the given elements.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "elements": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": {}
+                  },
+                  "maxItems": 2000
+                },
+                {
+                  "type": "string",
+                  "maxLength": 10485760
+                }
+              ],
+              "description": "Nested Excalidraw elements array; legacy JSON strings are deprecated."
+            }
+          },
+          "required": [
+            "elements"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "add_elements",
+        "description": "Add elements to the existing scene.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "elements": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": {}
+                  },
+                  "maxItems": 2000
+                },
+                {
+                  "type": "string",
+                  "maxLength": 10485760
+                }
+              ],
+              "description": "Nested elements array; legacy JSON strings are deprecated."
+            }
+          },
+          "required": [
+            "elements"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "remove_elements",
+        "description": "Remove elements by their IDs.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 256
+              },
+              "maxItems": 2000,
+              "description": "Array of element IDs to remove"
+            }
+          },
+          "required": [
+            "ids"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "update_elements",
+        "description": "Update properties of existing elements.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "updates": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 256
+                      }
+                    },
+                    "required": [
+                      "id"
+                    ],
+                    "additionalProperties": true
+                  },
+                  "maxItems": 2000
+                },
+                {
+                  "type": "string",
+                  "maxLength": 10485760
+                }
+              ],
+              "description": "Nested array of {id, ...properties}; legacy JSON strings are deprecated."
+            }
+          },
+          "required": [
+            "updates"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "get_scene",
+        "description": "Return the current scene elements as JSON.",
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {}
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "clear_scene",
+        "description": "Clear all elements and all animation tracks. Resets the scene to a blank canvas.",
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {}
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "delete_items",
+        "description": "Delete specific elements and all their animation tracks. Batch operation.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 256
+              },
+              "maxItems": 2000,
+              "description": "Element IDs to delete"
+            }
+          },
+          "required": [
+            "ids"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "add_keyframe",
+        "description": "Add a keyframe to an animation track. Auto-creates the track if it doesn't exist.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "targetId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256,
+              "description": "Element or group ID"
+            },
+            "property": {
+              "type": "string",
+              "enum": [
+                "opacity",
+                "translateX",
+                "translateY",
+                "scaleX",
+                "scaleY",
+                "rotation",
+                "drawProgress"
+              ],
+              "description": "Animatable property"
+            },
+            "time": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 86400000,
+              "description": "Time in milliseconds"
+            },
+            "value": {
+              "type": "number",
+              "minimum": -1000000000000,
+              "maximum": 1000000000000,
+              "description": "Property value at this time"
+            },
+            "easing": {
+              "type": "string",
+              "enum": [
+                "linear",
+                "easeIn",
+                "easeOut",
+                "easeInOut",
+                "easeInQuad",
+                "easeOutQuad",
+                "easeInOutQuad",
+                "easeInCubic",
+                "easeOutCubic",
+                "easeInOutCubic",
+                "easeInBack",
+                "easeOutBack",
+                "easeInOutBack",
+                "easeInElastic",
+                "easeOutElastic",
+                "easeInBounce",
+                "easeOutBounce",
+                "step"
+              ],
+              "description": "Easing to next keyframe"
+            }
+          },
+          "required": [
+            "targetId",
+            "property",
+            "time",
+            "value"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "add_keyframes_batch",
+        "description": "Add multiple keyframes at once. For scaleX/scaleY keyframes, include a \"scaleOrigin\" field per keyframe to control where scaling anchors from (auto-adds translate compensation). Origins: center, top-left, top-right, bottom-left, bottom-right, top, bottom, left, right.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "keyframes": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "targetId": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 256
+                      },
+                      "property": {
+                        "type": "string",
+                        "enum": [
+                          "opacity",
+                          "translateX",
+                          "translateY",
+                          "scaleX",
+                          "scaleY",
+                          "rotation",
+                          "drawProgress"
+                        ]
+                      },
+                      "time": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 86400000
+                      },
+                      "value": {
+                        "type": "number",
+                        "minimum": -1000000000000,
+                        "maximum": 1000000000000
+                      },
+                      "easing": {
+                        "type": "string",
+                        "enum": [
+                          "linear",
+                          "easeIn",
+                          "easeOut",
+                          "easeInOut",
+                          "easeInQuad",
+                          "easeOutQuad",
+                          "easeInOutQuad",
+                          "easeInCubic",
+                          "easeOutCubic",
+                          "easeInOutCubic",
+                          "easeInBack",
+                          "easeOutBack",
+                          "easeInOutBack",
+                          "easeInElastic",
+                          "easeOutElastic",
+                          "easeInBounce",
+                          "easeOutBounce",
+                          "step"
+                        ]
+                      },
+                      "scaleOrigin": {
+                        "type": "string",
+                        "enum": [
+                          "center",
+                          "top-left",
+                          "top-right",
+                          "bottom-left",
+                          "bottom-right",
+                          "top",
+                          "bottom",
+                          "left",
+                          "right"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "targetId",
+                      "property",
+                      "time",
+                      "value"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "maxItems": 2000
+                },
+                {
+                  "type": "string",
+                  "maxLength": 10485760
+                }
+              ],
+              "description": "Array of {targetId, property, time, value, easing?, scaleOrigin?}; legacy JSON strings are deprecated"
+            }
+          },
+          "required": [
+            "keyframes"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "remove_keyframe",
+        "description": "Remove a keyframe by track and keyframe ID.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "trackId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256,
+              "description": "Track ID"
+            },
+            "keyframeId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256,
+              "description": "Keyframe ID"
+            }
+          },
+          "required": [
+            "trackId",
+            "keyframeId"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "create_sequence",
+        "description": "Create a reveal sequence — elements appear one after another with configurable timing.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "elementIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 256
+              },
+              "minItems": 1,
+              "maxItems": 2000,
+              "description": "Element IDs in reveal order"
+            },
+            "property": {
+              "type": "string",
+              "enum": [
+                "opacity",
+                "drawProgress"
+              ],
+              "default": "opacity",
+              "description": "Property to animate"
+            },
+            "startTime": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 86400000,
+              "default": 0,
+              "description": "When sequence starts (ms)"
+            },
+            "delay": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 86400000,
+              "default": 300,
+              "description": "Delay between each reveal (ms)"
+            },
+            "duration": {
+              "type": "number",
+              "minimum": 50,
+              "maximum": 86400000,
+              "default": 500,
+              "description": "Duration of each reveal (ms)"
+            }
+          },
+          "required": [
+            "elementIds"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "set_clip_range",
+        "description": "Set the export clip start and end times.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "start": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 86400000,
+              "description": "Clip start time (ms)"
+            },
+            "end": {
+              "type": "number",
+              "minimum": 100,
+              "maximum": 86400000,
+              "description": "Clip end time (ms)"
+            }
+          },
+          "required": [
+            "start",
+            "end"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "get_timeline",
+        "description": "Return the current animation timeline as JSON.",
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {}
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "clear_animation",
+        "description": "Clear all animation tracks.",
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {}
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "add_scale_animation",
+        "description": "Add scale keyframes with a specific origin (edge/corner/center). Auto-computes translate compensation to keep the origin point fixed during scaling.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "targetId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256,
+              "description": "Element ID"
+            },
+            "origin": {
+              "type": "string",
+              "enum": [
+                "center",
+                "top-left",
+                "top-right",
+                "bottom-left",
+                "bottom-right",
+                "top",
+                "bottom",
+                "left",
+                "right"
+              ],
+              "description": "Scale origin point"
+            },
+            "keyframes": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "time": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 86400000
+                      },
+                      "scaleX": {
+                        "type": "number",
+                        "minimum": -1000000000000,
+                        "maximum": 1000000000000
+                      },
+                      "scaleY": {
+                        "type": "number",
+                        "minimum": -1000000000000,
+                        "maximum": 1000000000000
+                      },
+                      "easing": {
+                        "type": "string",
+                        "enum": [
+                          "linear",
+                          "easeIn",
+                          "easeOut",
+                          "easeInOut",
+                          "easeInQuad",
+                          "easeOutQuad",
+                          "easeInOutQuad",
+                          "easeInCubic",
+                          "easeOutCubic",
+                          "easeInOutCubic",
+                          "easeInBack",
+                          "easeOutBack",
+                          "easeInOutBack",
+                          "easeInElastic",
+                          "easeOutElastic",
+                          "easeInBounce",
+                          "easeOutBounce",
+                          "step"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "time"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "maxItems": 2000
+                },
+                {
+                  "type": "string",
+                  "maxLength": 10485760
+                }
+              ],
+              "description": "Array of {time, scaleX, scaleY, easing?}; legacy JSON strings are deprecated"
+            }
+          },
+          "required": [
+            "targetId",
+            "origin",
+            "keyframes"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "set_camera_frame",
+        "description": "Set the camera frame position, size, and aspect ratio. Also creates initial keyframes at time 0 for translateX, translateY, scaleX, scaleY so the camera starts at this position.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "x": {
+              "type": "number",
+              "description": "Camera center X (scene coords)"
+            },
+            "y": {
+              "type": "number",
+              "description": "Camera center Y (scene coords)"
+            },
+            "width": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "Camera width (scene units)"
+            },
+            "aspectRatio": {
+              "type": "string",
+              "enum": [
+                "16:9",
+                "4:3",
+                "1:1",
+                "3:2"
+              ],
+              "description": "Aspect ratio"
+            }
+          },
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "add_camera_keyframe",
+        "description": "Add a keyframe for camera pan/zoom animation.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "property": {
+              "type": "string",
+              "enum": [
+                "translateX",
+                "translateY",
+                "scaleX",
+                "scaleY"
+              ],
+              "description": "Camera property"
+            },
+            "time": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 86400000,
+              "description": "Time in ms"
+            },
+            "value": {
+              "type": "number",
+              "minimum": -1000000000000,
+              "maximum": 1000000000000,
+              "description": "Value"
+            },
+            "easing": {
+              "type": "string",
+              "enum": [
+                "linear",
+                "easeIn",
+                "easeOut",
+                "easeInOut",
+                "easeInQuad",
+                "easeOutQuad",
+                "easeInOutQuad",
+                "easeInCubic",
+                "easeOutCubic",
+                "easeInOutCubic",
+                "easeInBack",
+                "easeOutBack",
+                "easeInOutBack",
+                "easeInElastic",
+                "easeOutElastic",
+                "easeInBounce",
+                "easeOutBounce",
+                "step"
+              ]
+            }
+          },
+          "required": [
+            "property",
+            "time",
+            "value"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "add_camera_keyframes_batch",
+        "description": "Add multiple camera keyframes at once. Properties: translateX, translateY, scaleX, scaleY.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "keyframes": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "property": {
+                        "type": "string",
+                        "enum": [
+                          "translateX",
+                          "translateY",
+                          "scaleX",
+                          "scaleY",
+                          "x",
+                          "y",
+                          "panX",
+                          "panY",
+                          "zoom",
+                          "scale"
+                        ]
+                      },
+                      "time": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 86400000
+                      },
+                      "value": {
+                        "type": "number",
+                        "minimum": -1000000000000,
+                        "maximum": 1000000000000
+                      },
+                      "easing": {
+                        "type": "string",
+                        "enum": [
+                          "linear",
+                          "easeIn",
+                          "easeOut",
+                          "easeInOut",
+                          "easeInQuad",
+                          "easeOutQuad",
+                          "easeInOutQuad",
+                          "easeInCubic",
+                          "easeOutCubic",
+                          "easeInOutCubic",
+                          "easeInBack",
+                          "easeOutBack",
+                          "easeInOutBack",
+                          "easeInElastic",
+                          "easeOutElastic",
+                          "easeInBounce",
+                          "easeOutBounce",
+                          "step"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "property",
+                      "time",
+                      "value"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "maxItems": 2000
+                },
+                {
+                  "type": "string",
+                  "maxLength": 10485760
+                }
+              ],
+              "description": "Array of camera keyframes; legacy JSON strings are deprecated"
+            }
+          },
+          "required": [
+            "keyframes"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "upsert_action_sequence",
+        "description": "Upsert deterministic managed animation actions. Nested action objects are compiled by @excalimate/animation-core; customized and unmanaged keyframes are never silently replaced.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "sequence": {
+              "type": "object",
+              "properties": {
+                "actions": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 256
+                      },
+                      "type": {
+                        "type": "string",
+                        "enum": [
+                          "fade",
+                          "slide",
+                          "draw",
+                          "pop",
+                          "sequence",
+                          "cameraMove",
+                          "smartTransition"
+                        ]
+                      },
+                      "preset": {
+                        "$ref": "#/properties/sequence/properties/actions/items/properties/id"
+                      },
+                      "targetIds": {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/properties/sequence/properties/actions/items/properties/id"
+                        },
+                        "minItems": 1,
+                        "maxItems": 2000
+                      },
+                      "timing": {
+                        "type": "object",
+                        "properties": {
+                          "startMs": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 86400000
+                          },
+                          "durationMs": {
+                            "type": "number",
+                            "minimum": 1,
+                            "maximum": 86400000
+                          },
+                          "staggerMs": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 86400000
+                          },
+                          "startMode": {
+                            "type": "string",
+                            "enum": [
+                              "absolute",
+                              "afterPrevious",
+                              "withPrevious"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "startMs",
+                          "durationMs",
+                          "staggerMs",
+                          "startMode"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "easing": {
+                        "type": "string",
+                        "enum": [
+                          "linear",
+                          "easeIn",
+                          "easeOut",
+                          "easeInOut",
+                          "easeInQuad",
+                          "easeOutQuad",
+                          "easeInOutQuad",
+                          "easeInCubic",
+                          "easeOutCubic",
+                          "easeInOutCubic",
+                          "easeInBack",
+                          "easeOutBack",
+                          "easeInOutBack",
+                          "easeInElastic",
+                          "easeOutElastic",
+                          "easeInBounce",
+                          "easeOutBounce",
+                          "step"
+                        ]
+                      },
+                      "parameters": {
+                        "type": "object",
+                        "properties": {
+                          "direction": {
+                            "type": "string",
+                            "enum": [
+                              "left",
+                              "right",
+                              "up",
+                              "down"
+                            ]
+                          },
+                          "distance": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1000000000000
+                          },
+                          "from": {
+                            "type": "number",
+                            "minimum": -1000000000000,
+                            "maximum": 1000000000000
+                          },
+                          "to": {
+                            "type": "number",
+                            "minimum": -1000000000000,
+                            "maximum": 1000000000000
+                          },
+                          "property": {
+                            "type": "string",
+                            "enum": [
+                              "opacity",
+                              "translateX",
+                              "translateY",
+                              "scaleX",
+                              "scaleY",
+                              "rotation",
+                              "drawProgress"
+                            ]
+                          },
+                          "x": {
+                            "type": "number",
+                            "minimum": -1000000000000,
+                            "maximum": 1000000000000
+                          },
+                          "y": {
+                            "type": "number",
+                            "minimum": -1000000000000,
+                            "maximum": 1000000000000
+                          },
+                          "scale": {
+                            "type": "number",
+                            "minimum": -1000000000000,
+                            "maximum": 1000000000000,
+                            "exclusiveMinimum": 0
+                          },
+                          "rotation": {
+                            "type": "number",
+                            "minimum": -1000000000000,
+                            "maximum": 1000000000000
+                          }
+                        },
+                        "additionalProperties": false
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "targetIds",
+                      "timing"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "minItems": 1,
+                  "maxItems": 2000
+                }
+              },
+              "required": [
+                "actions"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "sequence"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "get_action_sequence",
+        "description": "Return the V2 managed-action authoring sequence and its document/timeline revisions.",
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {}
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "apply_animation_preset",
+        "description": "Apply a deterministic managed animation preset to an explicit target scope.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "preset": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "enum": [
+                    "fade",
+                    "draw",
+                    "pop",
+                    "slide-left",
+                    "slide-right",
+                    "slide-up",
+                    "slide-down"
+                  ]
+                },
+                "targetIds": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 256
+                  },
+                  "minItems": 1,
+                  "maxItems": 2000
+                },
+                "timing": {
+                  "type": "object",
+                  "properties": {
+                    "startMs": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 86400000
+                    },
+                    "durationMs": {
+                      "type": "number",
+                      "minimum": 1,
+                      "maximum": 86400000
+                    },
+                    "staggerMs": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 86400000
+                    },
+                    "startMode": {
+                      "type": "string",
+                      "enum": [
+                        "absolute",
+                        "afterPrevious",
+                        "withPrevious"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "startMs",
+                    "durationMs",
+                    "staggerMs",
+                    "startMode"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "name",
+                "targetIds",
+                "timing"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "preset"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "create_camera_move",
+        "description": "Create a deterministic managed camera move for the V2 camera-frame target.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "move": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 256
+                },
+                "x": {
+                  "type": "number",
+                  "minimum": -1000000000000,
+                  "maximum": 1000000000000
+                },
+                "y": {
+                  "type": "number",
+                  "minimum": -1000000000000,
+                  "maximum": 1000000000000
+                },
+                "scale": {
+                  "type": "number",
+                  "minimum": -1000000000000,
+                  "maximum": 1000000000000,
+                  "exclusiveMinimum": 0
+                },
+                "rotation": {
+                  "type": "number",
+                  "minimum": -1000000000000,
+                  "maximum": 1000000000000
+                },
+                "timing": {
+                  "type": "object",
+                  "properties": {
+                    "startMs": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 86400000
+                    },
+                    "durationMs": {
+                      "type": "number",
+                      "minimum": 1,
+                      "maximum": 86400000
+                    },
+                    "staggerMs": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 86400000
+                    },
+                    "startMode": {
+                      "type": "string",
+                      "enum": [
+                        "absolute",
+                        "afterPrevious",
+                        "withPrevious"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "startMs",
+                    "durationMs",
+                    "staggerMs",
+                    "startMode"
+                  ],
+                  "additionalProperties": false
+                },
+                "easing": {
+                  "type": "string",
+                  "enum": [
+                    "linear",
+                    "easeIn",
+                    "easeOut",
+                    "easeInOut",
+                    "easeInQuad",
+                    "easeOutQuad",
+                    "easeInOutQuad",
+                    "easeInCubic",
+                    "easeOutCubic",
+                    "easeInOutCubic",
+                    "easeInBack",
+                    "easeOutBack",
+                    "easeInOutBack",
+                    "easeInElastic",
+                    "easeOutElastic",
+                    "easeInBounce",
+                    "easeOutBounce",
+                    "step"
+                  ]
+                }
+              },
+              "required": [
+                "timing"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "move"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "auto_animate",
+        "description": "Analyze an explicit local scene scope with the shared deterministic topology analyzer and compile its managed recipe. No scene content leaves the process.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "scope": {
+              "type": "object",
+              "properties": {
+                "elementIds": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 256
+                  },
+                  "minItems": 1,
+                  "maxItems": 2000
+                }
+              },
+              "required": [
+                "elementIds"
+              ],
+              "additionalProperties": false
+            },
+            "style": {
+              "type": "object",
+              "properties": {
+                "intensity": {
+                  "type": "string",
+                  "enum": [
+                    "subtle",
+                    "balanced",
+                    "energetic"
+                  ]
+                }
+              },
+              "required": [
+                "intensity"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "scope",
+            "style"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "validate_project",
+        "description": "Validate the current project or a supplied project object with the shared V2 codec. V1 documents are migrated before validation.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "input": {
+              "type": "object",
+              "properties": {
+                "project": {
+                  "type": "object",
+                  "additionalProperties": {}
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "create_animated_scene",
+        "description": "Create a complete animated scene in one call: elements + keyframes + sequences + camera + clip range. Preferred over calling create_scene, add_keyframes_batch, create_sequence separately. Only elements is required — all other fields are optional.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "elements": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": {}
+                  },
+                  "maxItems": 2000
+                },
+                {
+                  "type": "string",
+                  "maxLength": 10485760
+                }
+              ],
+              "description": "Nested Excalidraw elements array; legacy JSON strings are deprecated."
+            },
+            "keyframes": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "targetId": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 256
+                      },
+                      "property": {
+                        "type": "string",
+                        "enum": [
+                          "opacity",
+                          "translateX",
+                          "translateY",
+                          "scaleX",
+                          "scaleY",
+                          "rotation",
+                          "drawProgress"
+                        ]
+                      },
+                      "time": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 86400000
+                      },
+                      "value": {
+                        "type": "number",
+                        "minimum": -1000000000000,
+                        "maximum": 1000000000000
+                      },
+                      "easing": {
+                        "type": "string",
+                        "enum": [
+                          "linear",
+                          "easeIn",
+                          "easeOut",
+                          "easeInOut",
+                          "easeInQuad",
+                          "easeOutQuad",
+                          "easeInOutQuad",
+                          "easeInCubic",
+                          "easeOutCubic",
+                          "easeInOutCubic",
+                          "easeInBack",
+                          "easeOutBack",
+                          "easeInOutBack",
+                          "easeInElastic",
+                          "easeOutElastic",
+                          "easeInBounce",
+                          "easeOutBounce",
+                          "step"
+                        ]
+                      },
+                      "scaleOrigin": {
+                        "type": "string",
+                        "enum": [
+                          "center",
+                          "top-left",
+                          "top-right",
+                          "bottom-left",
+                          "bottom-right",
+                          "top",
+                          "bottom",
+                          "left",
+                          "right"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "targetId",
+                      "property",
+                      "time",
+                      "value"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "maxItems": 2000
+                },
+                {
+                  "type": "string",
+                  "maxLength": 10485760
+                }
+              ],
+              "description": "Array of {targetId, property, time, value, easing?, scaleOrigin?}; legacy JSON strings are deprecated."
+            },
+            "sequences": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "elementIds": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 256
+                        },
+                        "minItems": 1,
+                        "maxItems": 2000
+                      },
+                      "property": {
+                        "type": "string",
+                        "enum": [
+                          "opacity",
+                          "drawProgress"
+                        ]
+                      },
+                      "startTime": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 86400000
+                      },
+                      "delay": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 86400000
+                      },
+                      "duration": {
+                        "type": "number",
+                        "minimum": 50,
+                        "maximum": 86400000
+                      }
+                    },
+                    "required": [
+                      "elementIds"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "maxItems": 2000
+                },
+                {
+                  "type": "string",
+                  "maxLength": 10485760
+                }
+              ],
+              "description": "Array of reveal sequences; legacy JSON strings are deprecated."
+            },
+            "duration": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 86400000,
+              "description": "Timeline duration in ms (default: 30000)"
+            },
+            "clipStart": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 86400000,
+              "description": "Clip start time in ms (default: 0)"
+            },
+            "clipEnd": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 86400000,
+              "description": "Clip end time in ms"
+            },
+            "cameraFrame": {
+              "type": "object",
+              "properties": {
+                "x": {
+                  "type": "number"
+                },
+                "y": {
+                  "type": "number"
+                },
+                "width": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "aspectRatio": {
+                  "type": "string",
+                  "enum": [
+                    "16:9",
+                    "4:3",
+                    "1:1",
+                    "3:2"
+                  ]
+                }
+              },
+              "additionalProperties": false,
+              "description": "Camera frame position and size"
+            }
+          },
+          "required": [
+            "elements"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "are_items_in_line",
+        "description": "Check if the given items are aligned horizontally or vertically (within a tolerance).",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Element IDs to check"
+            },
+            "axis": {
+              "type": "string",
+              "enum": [
+                "horizontal",
+                "vertical"
+              ],
+              "description": "Alignment axis"
+            },
+            "tolerance": {
+              "type": "number",
+              "description": "Max deviation in scene units (default 10)"
+            }
+          },
+          "required": [
+            "ids",
+            "axis"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "is_camera_centered",
+        "description": "Check if the camera is centered on the scene content (horizontally, vertically, or both).",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "axis": {
+              "type": "string",
+              "enum": [
+                "horizontal",
+                "vertical",
+                "both"
+              ],
+              "description": "Which axis to check"
+            },
+            "time": {
+              "type": "number",
+              "minimum": 0,
+              "default": 0,
+              "description": "Time in ms to check at"
+            },
+            "tolerance": {
+              "type": "number",
+              "description": "Max deviation (default 20)"
+            }
+          },
+          "required": [
+            "axis"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "items_visible_in_camera",
+        "description": "Check what percentage of items are visible in the camera frame at a given time.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "time": {
+              "type": "number",
+              "minimum": 0,
+              "default": 0,
+              "description": "Time in ms"
+            }
+          },
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "animations_of_item",
+        "description": "Returns a timeline description of all animations an item goes through.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "targetId": {
+              "type": "string",
+              "description": "Element ID"
+            }
+          },
+          "required": [
+            "targetId"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "save_checkpoint",
+        "description": "Save current scene + animation state to a checkpoint.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "description": "Checkpoint ID (auto-generated if omitted)"
+            }
+          },
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "load_checkpoint",
+        "description": "Load scene + animation state from a checkpoint.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "description": "Checkpoint ID"
+            }
+          },
+          "required": [
+            "id"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "list_checkpoints",
+        "description": "List all saved checkpoints.",
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {}
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "share_project",
+        "description": "Deprecated: direct MCP uploads are unavailable because the share Worker intentionally rejects originless writes and no authenticated server-to-server contract exists.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "baseUrl": {
+              "type": "string",
+              "format": "uri",
+              "maxLength": 2048,
+              "description": "Deprecated compatibility input; no upload is attempted."
+            },
+            "shareApi": {
+              "type": "string",
+              "format": "uri",
+              "maxLength": 2048,
+              "description": "Deprecated compatibility input; no upload is attempted."
+            }
+          },
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      }
+    ]
+  },
+  "jsonrpc": "2.0",
+  "id": 5
+}

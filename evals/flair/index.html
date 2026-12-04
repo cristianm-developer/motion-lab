@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flair → HyperFrames · Generador de assets</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./generator-priority.css">
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">FLUJO LOCAL DE MOTION GRAPHICS</p>
+      <h1>Flair → assets → HyperFrames</h1>
+      <p class="intro">Flair genera capas visuales animadas y exporta un paquete listo para integrar. HyperFrames coloca esas capas en la timeline, ensambla escenas y renderiza el video final.</p>
+    </header>
+
+    <section class="generator" aria-labelledby="generator-title">
+      <div class="section-heading"><div><p class="eyebrow">PASO 1 · GENERAR ASSETS</p><h2 id="generator-title">Crea capas visuales animadas</h2><p>Combina shaders, vectores, brillos y copy. Scrub o reproduce la vista previa; exporta un paquete con código, runtime local y guía de integración para HyperFrames.</p></div></div>
+      <div class="generator-controls">
+        <label>Shader de fondo<select id="gen-background"></select></label>
+        <label>Vector animado<select id="gen-vector"></select></label>
+        <label>Overlay de luz<select id="gen-overlay"></select></label>
+        <label>Duración (s)<input id="gen-duration" type="number" min="1" max="60" step="0.5" value="6"></label>
+        <label>Resolución<select id="gen-size"><option value="1280x720">1280 × 720 · HD</option><option value="1920x1080">1920 × 1080 · Full HD</option><option value="1080x1920">1080 × 1920 · vertical</option><option value="1080x1080">1080 × 1080 · cuadrado</option></select></label>
+        <label>FPS<select id="gen-fps"><option>30</option><option>24</option><option>60</option></select></label>
+        <label>Título<input id="gen-title" maxlength="90" value="Ideas que cobran vida"></label>
+        <label>Subtítulo<input id="gen-subtitle" maxlength="140" value="Una escena animada con Flair y HyperFrames"></label>
+        <label>Color de acento<input id="gen-accent" type="color" value="#a99bff"></label>
+      </div>
+      <div class="generator-actions"><button id="gen-play" class="secondary" disabled>▶ Reproducir</button><label class="scrub-label">Tiempo <input id="gen-time" type="range" min="0" max="6" value="0" step="0.033"><output id="gen-time-label">0.00 s</output></label><button id="gen-create" disabled>Exportar paquete de assets</button></div>
+      <div class="generator-stage" id="gen-stage"><canvas id="gen-bg-canvas"></canvas><canvas id="gen-overlay-canvas"></canvas><div id="gen-vector-layer"></div><div class="gen-copy"><h3 id="gen-title-preview"></h3><p id="gen-subtitle-preview"></p></div><span id="gen-stage-note">Cargando efectos locales…</span></div>
+      <p id="gen-status" role="status">Preparando el catálogo para la previsualización…</p>
+    </section>
+
+    <section class="pipeline" aria-label="Flujo de producción">
+      <div><span>01</span><strong>Flair</strong><small>genera el paquete</small></div><b aria-hidden="true">→</b>
+      <div><span>02</span><strong>HyperFrames</strong><small>integra y anima en timeline</small></div><b aria-hidden="true">→</b>
+      <div><span>03</span><strong>Video</strong><small>check y render local</small></div>
+    </section>
+
+    <details class="evaluation-details">
+      <summary>Evaluación técnica del catálogo · herramienta secundaria</summary>
+      <section class="controls" aria-label="Configuración de la prueba">
+        <label>Shader de fondo<select id="shader"></select></label>
+        <label>Efecto vectorial<select id="vector"></select></label>
+        <label>Transición<select id="transition"></select></label>
+        <label>Overlay para alfa<select id="alpha"></select></label>
+        <label>Resolución<select id="resolution"><option value="320x180">320 × 180 · rápida</option><option value="640x360" selected>640 × 360 · HD de prueba</option><option value="1280x720">1280 × 720</option><option value="1920x1080">1920 × 1080 · render final</option></select></label>
+        <button id="run">Ejecutar evaluación</button>
+        <button id="download" class="secondary" disabled>Descargar informe JSON</button>
+        <p id="status" role="status">Cargando catálogo local…</p>
+      </section>
+      <section class="previews" aria-label="Previsualización de cuadros">
+        <article><h2>Shader</h2><canvas id="shader-preview" width="640" height="360"></canvas><p id="shader-caption">—</p></article>
+        <article><h2>Vector SVG</h2><div id="vector-preview" class="vector-preview"></div><p id="vector-caption">—</p></article>
+        <article><h2>Transición con medios locales</h2><canvas id="transition-preview" width="640" height="360"></canvas><p id="transition-caption">—</p></article>
+        <article><h2>Canal alfa</h2><canvas id="alpha-preview" width="640" height="360"></canvas><p id="alpha-caption">—</p></article>
+      </section>
+      <section class="results">
+        <h2>Resultados</h2>
+        <div id="summary" class="summary">Ejecuta la evaluación para generar resultados.</div>
+        <div class="table-wrap"><table><thead><tr><th>Prueba</th><th>Resultado</th><th>Detalle</th></tr></thead><tbody id="results"></tbody></table></div>
+        <details><summary>Log técnico</summary><pre id="log"></pre></details>
+      </section>
+      <footer><span id="version">Flair local</span><span>La evaluación se ejecuta localmente; el informe solo se guarda al descargar el JSON.</span></footer>
+    </details>
+  </main>
+  <script type="module" src="./app.js"></script>
+  <script type="module" src="./generator.js"></script>
+</body>
+</html>

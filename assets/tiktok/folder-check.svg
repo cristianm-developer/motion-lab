@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 420">
+ <defs><linearGradient id="folder" x2="0" y2="1"><stop stop-color="#ffc46a"/><stop offset="1" stop-color="#b76523"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+ <path d="M52 104a34 34 0 0 1 34-34h116l57 53h195a34 34 0 0 1 34 34v190a34 34 0 0 1-34 34H86a34 34 0 0 1-34-34V104Z" fill="url(#folder)" stroke="#ffe2ae" stroke-width="9" filter="url(#glow)"/>
+ <path d="M52 172h436v174a35 35 0 0 1-35 35H87a35 35 0 0 1-35-35V172Z" fill="#efa844" fill-opacity=".74" stroke="#ffe8c6" stroke-width="6"/>
+ <circle cx="425" cy="330" r="62" fill="#145d38" stroke="#baf6bb" stroke-width="10"/><path d="m395 330 22 23 43-48" fill="none" stroke="#e7ffe0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

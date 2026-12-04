@@ -1,0 +1,3 @@
+interface:
+  display_name: "Excalimate"
+  short_description: "Create and animate diagrams with Excalimate"
