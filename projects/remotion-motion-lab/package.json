@@ -1,0 +1,38 @@
+{
+  "name": "remotion-motion-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts MotionLab renders/motion-lab.mp4",
+    "sync:hyperframes": "node scripts/sync-hyperframes-media.mjs",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@animxyz/core": "^0.6.7",
+    "@mojs/core": "^1.7.1",
+    "@react-spring/web": "^10.1.2",
+    "@react-three/fiber": "^9.5.0",
+    "@remotion/cli": "4.0.541",
+    "@remotion/lottie": "4.0.541",
+    "@remotion/three": "4.0.541",
+    "animejs": "^5.0.0",
+    "flubber": "^0.4.2",
+    "kute.js": "^2.2.6",
+    "lottie-web": "^5.13.0",
+    "matter-js": "^0.20.0",
+    "motion": "^12.23.24",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "remotion": "4.0.541",
+    "three": "^0.182.0"
+  },
+  "devDependencies": {
+    "@types/flubber": "^0.4.0",
+    "@types/matter-js": "^0.20.2",
+    "@types/react": "^19.2.7",
+    "@types/three": "^0.182.0",
+    "typescript": "^5.9.3"
+  }
+}

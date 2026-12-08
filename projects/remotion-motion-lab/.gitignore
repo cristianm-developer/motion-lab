@@ -1,0 +1,10 @@
+node_modules/
+.agents/skills/
+.claude/skills/
+
+renders/*
+dist/*
+!dist/remotion-motion-lab.zip
+
+hyperframes/.hyperframes/
+hyperframes/assets/motion-lab.mp4
